@@ -115,5 +115,5 @@ function start(){const S=window.SHOW,o=O[S.open]||{},fx=u=>{const m=/^x-(.+)\.we
  if(e){let n=0;$('#dv').onclick=()=>{n++;shower(e.fx,e.n||60);$('#dv').textContent=e.done;INVITE.stop()}}
  S.ready&&S.ready({shower,burst:INVITE.burst});
 }
-window.MAHAL={start};
+window.MAHAL={start,O,cloth,clothRun,pol,ease,rnd,pick,fit,sprite,flower,$};
 })();
