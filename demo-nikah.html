@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nikah demo</title>
+<meta name="claude:search" content="An animated Islamic wedding e-invitation. Guests light a pierced brass lantern, a carved door opens onto an emerald and gold card with a mosque, palms and white flowers, and the page scrolls by itself through the ayah, countdown, programme and duas. Also called a nikah card, shaadi card or digital wedding invite.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ayaan Khan weds Zoya Siddiqui. Nikah: Monday, 15 March 2027, 8:00 PM, after Isha.">
+<meta name="theme-color" content="#03251b">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Amiri:wght@400;700&family=El+Messiri:wght@500;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap">
+<style>
+:root{color-scheme:light;--night:#071a26;--teal:#0a4650;--iv:#fbf0df;--ink:#2b1418;--rose:#a3142f;--gold:#f0c878}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--night)}
+body{margin:0;color:var(--ink);font:500 18px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+body.shut{overflow:hidden;height:100vh}
+h1,h2,h3{font-family:"El Messiri",Georgia,serif;font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(31px,5.4vw,44px)}p{margin:0}
+.ar{font-family:Amiri,"Traditional Arabic",serif;direction:rtl}
+a,button{font:inherit;color:inherit}svg{display:block}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+#scene{position:fixed;inset:0;width:100%;height:100%;height:100lvh;z-index:-1;background:var(--night) center/cover}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="shut">
+<canvas id="scene" hidden></canvas><div id="bg" aria-hidden="true"></div>
+
+<style>
+#gate{position:fixed;inset:0;z-index:20;border:0;padding:0;background:none;width:100%;cursor:pointer;overflow:hidden;transition:opacity .8s 2.2s}
+#box{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);transform-origin:50% 64%;perspective:1500px;perspective-origin:50% 55%;transition:transform 2.3s .9s cubic-bezier(.55,0,.6,1)}
+#box img{position:absolute;display:block}
+#box .full{inset:0;width:100%;height:100%}
+#dk{transition:opacity 1.9s}
+.lit #dk{opacity:0;animation:strike 1.9s}
+@keyframes strike{0%{opacity:1}12%{opacity:.35}18%{opacity:.9}30%{opacity:.3}38%{opacity:.65}100%{opacity:0}}
+#lf{transform-origin:0 50%}#rt{transform-origin:100% 50%}
+.leaf{transition:transform 2.6s cubic-bezier(.5,0,.25,1)}
+.open #lf{transform:rotateY(82deg)}.open #rt{transform:rotateY(-82deg)}
+.open #box{transform:translate(-50%,-50%) scale(3.3)}
+#gate.open{opacity:0;pointer-events:none}#gate.gone{display:none}
+#ask{position:absolute;left:50%;bottom:max(4.5vh,22px);transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);background:#071a26e0;color:#fff;border:1px solid var(--gold);border-radius:99px;padding:12px 26px;font:600 20px/1.2 "El Messiri",serif;transition:opacity .5s;animation:pu 2.4s ease-in-out infinite}
+.lit #ask{opacity:0}
+@keyframes pu{50%{box-shadow:0 0 0 10px #f0c87822}}
+</style>
+<button id="gate" aria-label="Light the lantern and open the invitation"><span id="box"><img id="lf" class="leaf" alt=""><img id="rt" class="leaf" alt=""><img id="fr" class="full" alt=""><img id="dk" class="full" alt=""></span><span id="ask">Tap to light the fanoos</span></button>
+
+<style>
+main{position:relative}
+#hero{height:100vh;height:100svh;min-height:540px;position:relative;text-align:center;color:#fff;transition:opacity 1.2s 1.2s}
+.shut #hero{opacity:0}
+#hero .t{padding:clamp(10px,2.6vh,28px) 14px 0;text-shadow:0 2px 14px #04121ccc}
+#hero .u{font:500 clamp(21px,3.5vh,36px)/2 "Noto Nastaliq Urdu",Amiri,serif;direction:rtl;color:var(--gold)}
+#hero h1{font-size:clamp(30px,4.7vh,54px);line-height:1.08}
+#hero h1 i{display:block;font:500 clamp(16px,2.2vh,22px)/1.25 "Alegreya Sans",sans-serif;color:var(--gold)}
+#say{position:absolute;inset:auto 16px 78px;font-size:17px;text-shadow:0 1px 6px #021018,0 0 14px #021018;pointer-events:none}
+#say b{display:block;font:600 22px/1.4 "El Messiri",serif}
+#pet i{position:fixed;top:-30px;z-index:5;width:15px;height:20px;border-radius:80% 10% 70% 30%;background:linear-gradient(140deg,#d8324c,#7c0b20);pointer-events:none;animation:fall linear 1 both}
+@keyframes fall{to{transform:translate(var(--dx),112vh) rotate(640deg) rotateY(500deg)}}
+@media(min-width:800px){#hero h1 span{display:inline}#hero h1 i{display:inline;font-size:26px;padding:0 10px}}
+</style>
+<main>
+<section id="hero">
+  <div id="hc"><div id="ct"><span class="ar" lang="ar">نكاح مبارك</span><span class="cu" lang="ur">ایان و زویا</span><h1><b>Ayaan Khan</b> <i>weds</i> <b>Zoya Siddiqui</b></h1><em>Monday, 15 March 2027</em></div></div>
+</section>
+
+<style>
+.pan{position:relative;width:min(100% - 24px,820px);margin:clamp(90px,24vh,220px) auto 0;text-align:center}
+.pan>.cap{width:100%;height:clamp(70px,14vw,130px);margin-bottom:-1px}
+.pan>.b{position:relative;background:var(--c,var(--iv));padding:8px clamp(18px,6vw,64px) 48px;}
+.pan>.hem{width:100%;height:60px}
+.bis{font-size:clamp(30px,6vw,50px);line-height:1.6;color:var(--rose)}
+.ay{font-size:clamp(24px,4.4vw,35px);line-height:2;margin:10px 0}
+small{font-size:15px}
+.nm{font:600 clamp(32px,7vw,54px)/1.15 "El Messiri",serif;color:var(--rose);margin-top:6px}
+.w{font:500 24px/1.8 "El Messiri",serif}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:8px 26px;border:0;border-radius:99px;background:var(--rose);color:#fff;font-weight:700;text-decoration:none;cursor:pointer}
+</style>
+<section id="dawat" class="pan"><div class="b">
+  <p class="ar bis" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+  <p class="ar ay" lang="ar">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</p>
+  <p>Among His signs is that He created spouses for you from among yourselves, so that you may find peace in them, and He placed love and mercy between you. In this are signs for people who reflect.</p>
+  <small>Meaning of Surah Ar-Rum, 30:21</small>
+  <p style="margin:40px 0 22px">Assalamu alaikum. With gratitude to Allah, our families invite you to join us and give your duas at the nikah of</p>
+  <p class="nm">Ayaan Khan</p><p>Son of Imran Khan</p>
+  <p class="w">weds</p>
+  <p class="nm" style="margin-top:0">Zoya Siddiqui</p><p>Daughter of Faisal Siddiqui</p>
+</div></section>
+
+<style>
+#count{--c:#04311f}
+#count .b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 40px;align-items:center;text-align:left}
+#count svg.mo{width:min(100%,260px);margin:auto;overflow:visible;filter:drop-shadow(0 0 26px #ffe6b066)}
+#days{font:600 clamp(80px,17vw,132px)/1 "El Messiri",serif;color:var(--gold)}
+#hms{font-size:22px;font-variant-numeric:tabular-nums}
+@media(max-width:600px){#count .b{grid-template-columns:1fr;text-align:center}#count svg.mo{width:190px}}
+</style>
+<section id="count" class="pan"><div class="b">
+  <svg class="mo" viewBox="-105 -105 210 210" role="img" aria-label="A moon that fills as the nikah approaches"><defs><radialGradient id="mg" cx=".55" cy=".45"><stop offset="0" stop-color="#fff8e8"/><stop offset=".8" stop-color="#f3dcb0"/><stop offset="1" stop-color="#c9a878"/></radialGradient><filter id="mn" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="5" seed="8"/><feColorMatrix values="0 0 0 0 .42  0 0 0 0 .32  0 0 0 0 .2  1.9 0 0 0 -.82"/><feComposite in2="SourceGraphic" operator="in"/></filter><filter id="bl"><feGaussianBlur stdDeviation="5"/></filter><mask id="ph"><rect x="-105" y="-105" width="210" height="210" fill="#222"/><path id="lit" fill="#fff" filter="url(#bl)"/></mask></defs><g mask="url(#ph)"><circle r="98" fill="url(#mg)"/><circle r="98" filter="url(#mn)"/></g></svg>
+  <div><h2>Until the nikah</h2><p id="days">0</p><p id="hms"></p><p style="margin-top:14px">The moon fills a little each day and will be full on the nikah night, insha'Allah.</p><p id="hij" style="margin-top:8px"></p></div>
+</div></section>
+
+<style>
+#prog ol{list-style:none;margin:30px 0 0;padding:0;text-align:left}
+#prog li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid #d9b99a}
+#prog time{text-align:center;line-height:1.1}
+#prog time b{display:block;font:600 44px/1 "El Messiri",serif;color:var(--rose)}
+#prog h3{font-size:26px}
+#prog li a{display:inline-block;padding:9px 0;text-underline-offset:4px;font-size:16px}
+#prog li.big{background:var(--rose);color:#fff;border:0;border-radius:18px;padding:22px 18px;margin-inline:-18px}
+#prog li.big+li{border:0}#prog li.big b{color:var(--gold)}#prog li.big h3{font-size:36px}#prog li.big p{font-size:20px}
+#road{width:100%;margin-top:20px}
+#go{offset-path:path("M70 92C150 130 210 40 300 78S450 120 530 92");animation:go 9s ease-in-out infinite alternate;offset-rotate:0deg}
+@keyframes go{from{offset-distance:2%}to{offset-distance:98%}}
+</style>
+<section id="prog" class="pan"><div class="b">
+  <h2>The blessed days</h2>
+  <svg id="road" viewBox="0 0 600 170" role="img" aria-label="The barat travels from Hyderabad to Lucknow"><path d="M70 92C150 130 210 40 300 78S450 120 530 92" fill="none" stroke="#e3b968" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/><g id="ends"></g><g id="go"><path d="M0-34V-22M-6-22H6L11-10H-11ZM-11-10H11L13 4 7 15H-7L-13 4Z" fill="#b5823c" stroke="#7b5222" stroke-width="1.5"/><path d="M-7-7H7L8 4 4 11H-4L-8 4Z" fill="#ffd27f"/></g><g font-family="El Messiri,serif" font-weight="600" font-size="30" fill="#f6ead2" text-anchor="middle"><text x="76" y="156">Hyderabad</text><text x="530" y="156">Lucknow</text></g></svg>
+  <ol id="ev"></ol>
+</div></section>
+
+<style>
+#dua .ar{font-size:clamp(25px,4.8vw,36px);line-height:1.9;color:var(--rose)}
+form{display:grid;gap:16px;max-width:520px;margin:30px auto 0;text-align:left}
+label{font-weight:700;display:grid;gap:6px}
+input,textarea{font:inherit;font-weight:500;color:var(--ink);background:#fff;border:2px solid #c79a7d;border-radius:12px;padding:11px 14px;width:100%}
+fieldset{border:0;padding:0;margin:0;display:flex;gap:10px;flex-wrap:wrap}legend{font-weight:700;padding:0 0 6px}
+fieldset label{display:block;flex:1 1 130px}fieldset input{position:absolute;opacity:0;width:1px}
+fieldset span{display:grid;place-items:center;min-height:48px;padding:4px 12px;border:2px solid #c79a7d;border-radius:12px;background:#fff;cursor:pointer}
+fieldset :checked+span{background:var(--teal);border-color:var(--teal);color:#fff}
+fieldset :focus-visible+span{outline:3px solid var(--rose);outline-offset:2px}
+footer{margin-top:clamp(90px,50vh,460px);background:#0a3a46;color:#fff6e6;text-align:center;padding:44px 20px 110px}
+footer button{background:none;border:0;text-decoration:underline;text-underline-offset:5px;min-height:44px;cursor:pointer}footer small{display:block}
+#nav{position:fixed;z-index:10;bottom:max(12px,env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);display:flex;background:#071a26f2;color:#fff6e6;border:1px solid #f0c87899;border-radius:99px;padding:4px;max-width:calc(100% - 16px)}
+#nav a,#nav button{display:grid;place-items:center;min-height:44px;padding:0 clamp(9px,2.8vw,18px);font-size:16px;text-decoration:none;border:0;background:none;border-radius:99px;cursor:pointer;white-space:nowrap}
+#nav button{background:var(--rose)}#nav{transition:opacity .8s 2.6s}.shut #nav{visibility:hidden;opacity:0}
+#auto{position:fixed;z-index:10;right:12px;bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 62px);min-height:44px;padding:0 16px;border-radius:99px;border:1px solid #f0c87899;background:#071a26e6;color:#fff6e6;font-size:15px;cursor:pointer;transition:opacity .8s 2.6s}
+.shut #auto{visibility:hidden;opacity:0}
+</style>
+<section id="dua" class="pan"><div class="b">
+  <h2>Remember us in your duas</h2>
+  <p class="ar" lang="ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+  <p>May Allah bless you, shower His blessings upon you, and join you together in goodness.</p>
+  <form id="f">
+    <label>Your name and family<input id="nm" autocomplete="name"></label>
+    <fieldset><legend>Will you join us?</legend><label><input type="radio" name="r" id="r1" value="Insha'Allah, we will attend" checked><span>Insha'Allah, yes</span></label><label><input type="radio" name="r" id="r2" value="We can't attend, but you are in our duas"><span>Can't, with duas</span></label></fieldset>
+    <label>Your dua for the couple<textarea id="ms" rows="3"></textarea></label>
+    <a class="btn" id="wa" href="https://wa.me/" target="_blank" rel="noopener">Send on WhatsApp</a>
+  </form>
+</div></section>
+<footer><h2>Jazakum Allahu khayran</h2><p>Your presence and your duas are the greatest gift.</p><button id="again">Close the door and open it again</button><small>Recitation: Mishary Rashid Alafasy, from everyayah.com</small></footer>
+</main>
+<style>
+#scene{display:none}
+#bg{position:fixed;inset:0;height:100vh;height:100lvh;z-index:-1;background:#04311f var(--card) 50% 0/100% 100% no-repeat}
+#bg i{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffe9b0;box-shadow:0 0 9px 3px #ffd97a99;opacity:0;animation:ch 4.5s ease-in-out infinite}
+@keyframes ch{50%{opacity:1}}
+#hero{height:100vh;height:100lvh;min-height:0}
+#hc{position:absolute;left:50%;top:0;height:100%;width:100vw;transform:translateX(-50%);container-type:inline-size;color:#f8ecd0}
+@media(min-aspect-ratio:57/100){#hc{width:50vh;width:50lvh}#bg{background-size:auto 100%;background-repeat:repeat-x}#bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#021a11f2,#021a1199 calc(50% - 26vh),#0000 calc(50% - 25vh),#0000 calc(50% + 25vh),#021a1199 calc(50% + 26vh),#021a11f2)}}
+#ct{position:absolute;left:18%;right:18%;top:32%;height:38%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#ct .ar{font-size:9.6cqw;line-height:1.35;color:#f3d692}#ct .cu{font:500 5cqw/2.2 "Noto Nastaliq Urdu",serif;direction:rtl;color:#f3d692}
+#hero #ct h1{font-size:7cqw;line-height:1.2;text-shadow:0 2px 8px #0008}#ct h1 b{display:block;font-weight:600;white-space:nowrap}#hero #ct h1 i{display:block;font:500 4.4cqw/1.5 "Alegreya Sans",sans-serif;padding:0;color:#f3d692}
+#ct em{font:500 4.7cqw/1.3 "Alegreya Sans",sans-serif;margin-top:2.4cqw;color:#f3d692}
+.pan{filter:drop-shadow(0 14px 26px #000c)}
+:root{--iv:#04311f;--ink:#f6ead2;--rose:#f0cf86;--teal:#0b5a43}
+body{color:var(--ink)}
+.pan{margin-top:clamp(56px,13vh,120px)}.pan>.hem{display:none}
+.pan>.b{border:solid transparent;border-width:0 clamp(20px,4.4vw,32px) clamp(20px,4.4vw,32px);border-image:var(--card) 103 round;padding:8px clamp(14px,5vw,52px) 0}
+.pan .foot{display:block;width:calc(100% + 2*clamp(14px,5vw,52px));max-width:none;margin:26px calc(-1*clamp(14px,5vw,52px)) 0;-webkit-mask:linear-gradient(#0000,#000 18%);mask:linear-gradient(#0000,#000 18%)}
+#count .foot{grid-column:1/-1}
+.crest{display:block;width:min(100%,430px);margin:-14px auto 6px;-webkit-mask:radial-gradient(52% 60% at 50% 45%,#000 70%,#0000);mask:radial-gradient(52% 60% at 50% 45%,#000 70%,#0000)}
+.btn,#nav button{background:linear-gradient(#f3d692,#cf9c45);color:#2a1a05}
+#nav,#auto{background:#03251bf2;color:#f6ead2}footer{background:#032a20;color:#f6ead2;margin-top:clamp(60px,26vh,240px)}footer h2{color:#f0cf86}
+input,textarea,fieldset span{background:#fffaf0;color:#1c2a22;border-color:#cf9c45}fieldset :checked+span{background:#cf9c45;border-color:#f3d692;color:#1f1404}
+h2,h3{color:#f0cf86}#prog li{border-color:#cf9c4566}
+#prog li.big{background:linear-gradient(150deg,#f5dc9f,#cf9c45);color:#23160a}#prog li.big b,#prog li.big h3{color:#4d1220}
+:focus-visible{outline-color:#fff3d4}
+#pet i{background:linear-gradient(140deg,#fff,#eadfc8)!important}#auto{bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 60px)}
+</style>
+<nav id="nav"><a href="#dawat">Dawat</a><a href="#prog">Programme</a><a href="#dua">Duas</a><button id="snd">Play surah</button></nav>
+<button id="auto">Stop scroll</button>
+<div id="pet" aria-hidden="true"></div>
+
+<script src="images.js"></script>
+<script src="card.js"></script>
+<script>
+{
+/* ========= CHANGE DETAILS HERE ========= */
+const WHATSAPP='';   // number for RSVPs: country code + number, digits only, e.g. 91XXXXXXXXXX
+const COUPLE='Ayaan Khan weds Zoya Siddiqui';
+const NIKAH='2027-03-15T20:00:00+05:30';
+const SURAH=['https://everyayah.com/data/Alafasy_128kbps/030021.mp3','https://cdn.islamic.network/quran/audio/128/ar.alafasy/3430.mp3'];
+const EVENTS=[   // day, name, time shown, note, start (only when the time is fixed), hours
+ ['2027-03-13','Haldi','',''],
+ ['2027-03-14','Mehndi','',''],
+ ['2027-03-14','Milad-un-Nabi','',''],
+ ['2027-03-15','Barat departure','5:00 PM','Hyderabad to Lucknow','17:00',3],
+ ['2027-03-15','Nikah','8:00 PM, after Isha prayer','','20:00',2],
+ ['2027-03-16','Barat returns','6:00 AM','','06:00',2],
+ ['2027-03-19','Walima','','']];
+/* ======================================= */
+const IMG=window.NIKAH_IMAGES,CARD=window.NIKAH_CARD;
+document.documentElement.style.setProperty('--card',`url(${CARD.full})`);document.getElementById('bg').innerHTML=[[50,8],[50,27],[14,21],[86,22],[10,46],[91,55],[12,66],[89,72],[27,82],[72,85],[50,74],[20,93],[81,94],[33,34],[68,33]].map(([x,y],i)=>`<i style="left:${x}%;top:${y}%;animation-delay:-${(i*1.37)%4.5}s"></i>`).join('');
+document.querySelectorAll('.pan>.b').forEach(b=>b.insertAdjacentHTML('beforeend',`<img class="foot" alt="" src="${CARD.foot}">`));document.querySelector('#dawat .b').insertAdjacentHTML('afterbegin',`<img class="crest" alt="" src="${CARD.crest}">`);
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches,tz='Asia/Kolkata';
+const fd=(d,o)=>new Intl.DateTimeFormat('en-IN',{timeZone:tz,...o}).format(new Date(d));
+
+/* panels: arch top and tiled hem */
+const pt=(r,a)=>(r*Math.cos(a)).toFixed(1)+','+(r*Math.sin(a)).toFixed(1),star=(R,r,o=0)=>Array.from({length:16},(_,i)=>pt(i%2?r:R,o+i*Math.PI/8)).join(' ');
+document.querySelectorAll('.pan').forEach((p,i)=>{const dark=p.id=='count',c=dark?'#04311f':'#04311f';
+ p.insertAdjacentHTML('afterbegin',`<svg class="cap" viewBox="0 0 800 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130V96C60 92 92 74 120 70 190 66 220 46 262 42 320 38 372 22 400 2 428 22 480 38 538 42 580 46 610 66 680 70 708 74 740 92 800 96V130Z" fill="${c}"/><path d="M10 130V104C66 100 96 82 124 78 194 74 224 54 266 50 324 46 374 30 400 12 426 30 476 46 534 50 576 54 606 74 676 78 704 82 734 100 790 104V130" fill="none" stroke="#c9993f" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`);
+ p.insertAdjacentHTML('beforeend',`<svg class="hem" aria-hidden="true"><defs><pattern id="g${i}" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#f3e3cb"/><g transform="translate(30 30)"><polygon points="${star(29.5,22.5)}" fill="#0f6f78"/><polygon points="${star(18,13.8,Math.PI/8)}" fill="#0a2f45"/><polygon points="${star(9,5)}" fill="#e3b35c"/></g>${[[0,0],[60,0],[0,60],[60,60]].map(q=>`<circle cx="${q[0]}" cy="${q[1]}" r="7" fill="#a3142f"/>`).join('')}</pattern></defs><rect width="100%" height="60" fill="url(#g${i})"/></svg>`)});
+
+/* scene: courtyard with water that really ripples */
+const cv=$('scene'),tall=()=>innerWidth/innerHeight<=.8;
+let gl,pr,U={},kind='',tex=[],ready=0,rip=[],mixv=0;
+const load=s=>new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=j;i.src=s});
+const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0,1);}';
+const FS=`precision highp float;uniform sampler2D A,B;uniform vec2 R;uniform float T,M,S;uniform vec4 K[6];
+void main(){vec2 f=gl_FragCoord.xy/R;f.y=1.-f.y;float a=R.x/R.y;vec2 u=f;if(a<S){u.x=.5+(f.x-.5)*a/S;}else{u.y=.5+(f.y-.5)*S/a+.5*0.;}
+float v=u.y-.635;vec2 o=vec2(0.);float w=0.;
+if(v>.03){float d=1.73/(v*1.1);float X=(u.x-.5)*1.1*S*d;w=smoothstep(3.08,2.98,abs(X))*smoothstep(48.,40.,d)*smoothstep(2.9,3.1,d);
+if(w>0.){o.y+=sin(d*9.+T*1.1+sin(X*2.+T*.6)*1.4)*.0011+sin(d*21.-T*1.7+X*3.)*.0005;o.x+=sin(X*8.+d*3.+T*.9)*.0007;
+for(int i=0;i<6;i++){float t=T-K[i].z;if(K[i].w>.5&&t<7.){vec2 q=vec2(X-K[i].x,(d-K[i].y)*.8);float r=length(q);float z=r-t*1.15;float h=sin(z*15.)*exp(-z*z*5.)*exp(-t*.55);o+=normalize(q+1e-4)*vec2(1.,.7)*h*.013;}}}}
+vec2 c=u+o*w;vec3 n=texture2D(A,c).rgb,g=texture2D(B,c).rgb;
+float l=smoothstep(.55,1.,n.r)*smoothstep(.05,.4,n.r-n.b);n*=1.+l*.10*sin(T*7.+floor(u.x*9.)*2.3)*sin(T*3.1+floor(u.y*7.));
+gl_FragColor=vec4(mix(n,g,M)+dot(o,vec2(2.,9.))*w,1.);}`;
+const init=()=>{try{gl=cv.getContext('webgl',{antialias:false,alpha:false});if(!gl)return;const sh=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);gl.attachShader(pr,x)};pr=gl.createProgram();sh(gl.VERTEX_SHADER,VS);sh(gl.FRAGMENT_SHADER,FS);gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS)){gl=null;return}gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(pr,0,'p');gl.vertexAttribPointer(gl.getAttribLocation(pr,'p'),2,gl.FLOAT,false,0,0);for(const n of['A','B','R','T','M','S','K'])U[n]=gl.getUniformLocation(pr,n);gl.uniform1i(U.B,1)}catch{gl=null}};
+const ASP={tall:.6,wide:1760/990};
+const pick=async()=>{const k=tall()?'tall':'wide',q=IMG[k];
+ const bx=$('box'),w=innerWidth,h=innerHeight,A=ASP[k],bw=Math.max(w,h*A);bx.style.width=bw+'px';bx.style.height=bw/A+'px';
+ const c=Math.min(devicePixelRatio||1,k=='tall'?2:1.25);cv.width=cv.clientWidth*c;cv.height=cv.clientHeight*c;
+ if(k==kind)return;kind=k;$('dk').src=q.dark;$('fr').src=q.frame;
+ for(const[e,s,r]of[['lf',q.left,q.lr],['rt',q.right,q.rr]]){const m=$(e);m.src=s;m.style.cssText=`left:${r[0]}%;top:${r[1]}%;width:${r[2]}%;height:${r[3]}%`}
+ if(!gl)return;
+ const im=await Promise.all([load(q.night),load(q.dawn)]);if(kind!=k)return;
+ im.forEach((x,i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,tex[i]??=gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,x);for(const[p,v]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,p,v)});ready=1;draw(performance.now())};
+const now=()=>performance.now()/1e3;
+const draw=()=>{if(!ready)return;gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(U.R,cv.width,cv.height);gl.uniform1f(U.T,now());gl.uniform1f(U.M,mixv);gl.uniform1f(U.S,ASP[kind]);const k=new Float32Array(24);rip.forEach((r,i)=>k.set([r[0],r[1],r[2],1],i*4));gl.uniform4fv(U.K,k);gl.drawArrays(gl.TRIANGLES,0,3)};
+const aim=()=>{const m=document.documentElement.scrollHeight-innerHeight,p=m>0?scrollY/m:0;return Math.min(1,Math.max(0,(p-.12)/.72))};
+let last=0;const loop=t=>{requestAnimationFrame(loop);if(document.hidden||t-last<30)return;last=t;mixv+=(aim()-mixv)*.12;if(!still||Math.abs(aim()-mixv)>.002||rip.length)draw()};
+pick().catch(()=>{});addEventListener('resize',()=>{pick().then(draw).catch(()=>{})});requestAnimationFrame(loop);
+/* surah */
+const au=new Audio;au.preload='none';let si=0,want=false;
+const lab=()=>$('snd').textContent=au.paused?'Play surah':'Pause';
+const play=()=>{want=true;if(!au.src)au.src=SURAH[si];au.play().then(lab).catch(()=>lab())};
+au.onerror=()=>{if(si<SURAH.length-1){si++;au.src=SURAH[si];if(want)play()}else{$('snd').textContent='No audio here'}};
+au.onended=()=>{want=false;lab()};au.onpause=lab;
+$('snd').onclick=()=>{if(au.paused){if(si&&au.error){si=0;au.src=SURAH[0]}play()}else{want=false;au.pause()}};
+
+/* auto scroll: starts after the door opens, waits while a guest touches or types, then carries on */
+const SPEED=130; // pixels per second
+let run=false,hold=0,pos=0,was=0;
+const alab=()=>$('auto').textContent=run?'Stop scroll':'Auto scroll';
+const wait=ms=>hold=Math.max(hold,performance.now()+ms);
+const roll=t=>{requestAnimationFrame(roll);const dt=Math.min(.05,(t-was)/1e3);was=t;if(!run||!opened)return;
+ if(t<hold||$('f').contains(document.activeElement)){pos=scrollY;return}
+ if(Math.abs(scrollY-pos)>4)pos=scrollY;
+ const end=document.documentElement.scrollHeight-innerHeight;pos=Math.min(end,pos+SPEED*dt);scrollTo({top:pos,behavior:'instant'});if(pos>=end-1){run=false;alab()}};
+for(const e of['wheel','touchstart','touchmove','pointerdown','keydown'])addEventListener(e,x=>{if(x.target!==$('auto'))wait(2200)},{passive:true});
+$('auto').onclick=()=>{run=!run;if(run){hold=0;document.activeElement?.blur?.();if(scrollY>=document.documentElement.scrollHeight-innerHeight-4)scrollTo({top:0,behavior:'instant'});pos=scrollY}alab()};
+const startRoll=()=>{if(still)return alab();run=true;hold=0;pos=scrollY;alab()};
+
+/* door */
+const g=$('gate');let opened=false,tm=[];
+const petals=()=>{if(still)return;$('pet').innerHTML=Array.from({length:22},()=>`<i style="left:${Math.random()*100}%;--dx:${(Math.random()*160-80)|0}px;animation-duration:${6+Math.random()*6}s;animation-delay:${Math.random()*4}s;scale:${.6+Math.random()*.7}"></i>`).join('')};
+const enter=q=>{if(opened)return;opened=true;const k=(f,t)=>tm.push(setTimeout(f,q||still?0:t));g.classList.add('lit');k(()=>{g.classList.add('open');document.body.classList.remove('shut');petals()},1700);k(()=>{g.classList.add('gone');if(!q){startRoll();wait(2400)}else{run=false;alab()}},4900)}
+requestAnimationFrame(roll);
+g.onclick=()=>{if(!opened)play();enter()};
+$('again').onclick=()=>{tm.forEach(clearTimeout);tm=[];run=false;scrollTo({top:0,behavior:'instant'});au.pause();au.currentTime=0;g.classList.remove('gone');g.getBoundingClientRect();g.classList.remove('open','lit');opened=false;document.body.classList.add('shut');g.focus()};
+
+/* countdown */
+const target=+new Date(NIKAH);
+const tick=()=>{const s=Math.max(0,Math.floor((target-Date.now())/1e3));$('days').textContent=Math.floor(s/86400);$('hms').textContent=s?`days, ${Math.floor(s/3600)%24} hr ${Math.floor(s/60)%60} min ${s%60} sec`:'Alhamdulillah, the day has come';
+ const f=Math.max(.08,1-s/86400/120),r=Math.abs(1-2*f)*100;$('lit').setAttribute('d',`M0-100A100 100 0 0 1 0 100A${r.toFixed(1)} 100 0 0 ${f<.5?0:1} 0-100Z`)};
+tick();setInterval(tick,1000);
+try{$('hij').textContent='Islamic date: about '+new Intl.DateTimeFormat('en-u-ca-islamic-umalqura',{timeZone:tz,day:'numeric',month:'long',year:'numeric'}).format(target)+', subject to moon sighting.'}catch{}
+
+/* programme */
+const ac=(x,y,c)=>`<g transform="translate(${x} ${y})"><path d="M-34 40V-2C-34-22-14-28 0-44 14-28 34-22 34-2V40Z" fill="${c}"/><path d="M-20 40V4C-20-8-9-13 0-24 9-13 20-8 20 4V40Z" fill="#ffd99a"/></g>`;
+$('ends').innerHTML=ac(48,88,'#0f6f78')+ac(552,88,'#a3142f');
+const z=d=>d.toISOString().replace(/[-:]|\.\d+/g,'');
+$('ev').innerHTML=EVENTS.map(([d,n,t,x,s,h])=>{const D=d+'T12:00:00+05:30',st=s&&new Date(`${d}T${s}:00+05:30`),nx=new Date(+new Date(D)+864e5).toISOString().slice(0,10),q=new URLSearchParams({action:'TEMPLATE',text:`${n}: ${COUPLE}`,dates:s?z(st)+'/'+z(new Date(+st+h*36e5)):(d+'/'+nx).replace(/-/g,''),details:x});
+ return`<li${n=='Nikah'?' class="big"':''}><time datetime="${d}"><b>${+d.slice(8)}</b>March<br>${fd(D,{weekday:'short'})}</time><div><h3>${n}</h3>${t?`<p>${t}</p>`:''}${x?`<p>${x}</p>`:''}<a href="https://calendar.google.com/calendar/render?${q.toString().replace(/&/g,'&amp;')}" target="_blank" rel="noopener">Add to Google Calendar</a></div></li>`}).join('');
+
+/* RSVP */
+const wa=()=>{const r=document.querySelector('[name=r]:checked').value;$('wa').href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(`Assalamu alaikum!\n${COUPLE}\n${r}.\n${$('ms').value.trim()||'Barakallahu lakuma wa baraka alaikuma wa jama\'a bainakuma fi khair.'}\n${$('nm').value.trim()}`.trim())};
+$('f').addEventListener('input',wa);$('f').addEventListener('submit',e=>e.preventDefault());wa();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({n:$('nm').value,m:$('ms').value,r:$('r2').checked,o:opened}));
+const back=d=>{if(!d)return;$('nm').value=d.n||'';$('ms').value=d.m||'';if(d.r)$('r2').checked=true;wa();if(d.o)enter(true)};
+hot?.ready?hot.ready(back):back(hot?.data);
+}
+</script>
+</body>
+</html>
