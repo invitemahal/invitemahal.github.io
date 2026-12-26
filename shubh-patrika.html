@@ -61,6 +61,7 @@ body{background:var(--bg) url(c-kagad.webp)}
 .sheet .dn{position:absolute;left:0;right:0;bottom:15.4%;text-align:center;font:700 14px var(--bf);color:var(--acc2)}
 @media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(c-mez.webp) center/cover;filter:blur(34px) brightness(.5)}.mez{width:var(--u)}.ask.a{font-size:calc(var(--u)*.054)}}
 </style>
+<style>:root{--op:#33180a}</style>
 </head>
 <body>
 <header id="intro">
@@ -86,7 +87,7 @@ body{background:var(--bg) url(c-kagad.webp)}
 <main id="inv"></main>
 <script src="inv.js"></script>
 <script>
-window.INV={
+window.INV={wide:'w-patra',
  demo:true,home:'index.html',lang:'mr',
  whatsapp:'',             // ghar walon ka number: 91 + number
  music:'patrika.mp3',
@@ -109,5 +110,6 @@ document.getElementById('tap').onclick=()=>{
  try{const ac=new(window.AudioContext||webkitAudioContext)(),t=ac.currentTime;for(const[o,v,f]of[[0,.9,2600],[.035,.6,1500],[.09,.35,3400]]){const b=ac.createBuffer(1,ac.sampleRate*.05,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.exp(-i/d.length*9);const s=ac.createBufferSource(),q=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;q.type='bandpass';q.frequency.value=f;g.gain.value=v;s.connect(q).connect(g).connect(ac.destination);s.start(t+o)}}catch(_){}
  navigator.vibrate?.(30);INVITE.go({delay:10500,speed:105})};
 </script>
+<script src="raksha.js" defer></script>
 </body>
 </html>

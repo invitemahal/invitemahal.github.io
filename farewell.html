@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<title>Aakhri Din · Batch of 2027</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Batch of 2027 ka farewell. Locker kholo, yaadein bahar aayengi.">
+<meta name="theme-color" content="#0d2b33">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<link rel="stylesheet" href="mahal.css">
+<style>:root{--op:#0d2b33;--bg:#f3f8f6;--ink:#17303a;--mut:#4f6871;--acc:#d1483a;--acc2:#1f7d84;--card:#fff;--line:#cfe0de;--hf:"Baloo 2",sans-serif;--hw:800;--dev:"Baloo 2",sans-serif}</style>
+</head>
+<body>
+<script src="inv.js"></script>
+<script src="x.js"></script>
+<script src="mahal.js"></script>
+<script>
+/* Yahan se naam, tareekh, jagah aur WhatsApp number badlo */
+window.INV={wide:'w-fw',demo:true,
+ home:"index.html",
+ lang:"hl",
+ whatsapp:"",
+ music:"m-fw.mp3",
+ title:"Aakhri Din, Saari Yaadein",
+ blessing:"Batch of 2027",
+ invite:"Canteen ki chai, last bench ki hansi aur woh proxy jo kabhi pakdi nahi gayi. Ek shaam un sab ke naam.",
+ solo:{name:"Batch of 2027",
+ full:"Hum Milte Rahenge",
+ kick:"Teen saal, ek parivaar",
+ photo:"x-fw-3.webp",
+ text:"Alag shehron mein jayenge, par group ka naam wahi rahega."},
+ events:[{k:"sangeet",
+ n:"Farewell Shaam",
+ desc:"Stage, gaane, titles aur teachers ke liye ek surprise.",
+ d:"2027-04-10",
+ t:"17:00",
+ v:"College Auditorium, Pune",
+ main:true},{k:"reception",
+ n:"Dinner aur Dance",
+ desc:"Saree aur suit pehan kar aana, photo booth ready hai.",
+ d:"2027-04-10",
+ t:"20:00",
+ v:"Campus Lawns, Pune"},{k:"puja",
+ n:"Sunrise Chai",
+ desc:"Raat bhar jaagne walon ke liye.",
+ d:"2027-04-11",
+ t:"05:45",
+ v:"Hostel Terrace, Pune"}],
+ photos:[{src:"x-fw-2.webp",
+ cap:"Aakhri din"},{src:"x-fw-4.webp",
+ cap:"Terrace wali raat"}],
+ family:"Final Year ki taraf se",
+ closing:"Phir milenge, pakka.",
+ T:{title:"Farewell",
+ sk:"Ek raaz",
+ sh:"Kab hai? Ragad kar dekho",
+ cd:"Kitna waqt bacha hai",
+ eh:"Us din ka plan",
+ es:"Ek bhi cheez miss mat karna",
+ en:"Plan",
+ gk:"Camera roll se",
+ gh:"Yeh hum the",
+ rh:"Aa raha hai na?",
+ rs:"Bata de, chair rakhni hai",
+ yes:"Haan, pakka",
+ no:"Nahi aa paunga",
+ yn:"Aa rahe ho ya nahi",
+ rw:"Kahan kahan milega?",
+ rn:"Tera naam",
+ rp:"Jaise: Rohan, Mech B",
+ rc:"Kitne log",
+ ty:"Har yaad ke liye shukriya",
+ and_:"",
+ my:(n,g,b,k,e)=>`${n||'Main'} farewell mein aa raha hoon! Hum ${k} log.${e?'\nPlan: '+e:''}`,
+ mn:(n)=>`${n||'Main'} is baar nahi aa paunga, par dil wahin rahega. Video bhej dena!`},
+ extra:"<section class=\"sec rv\" id=\"s-slam\"><p class=\"kick\">Slam Book</p><h2>Ek panna mere naam</h2><p class=\"sub\">Likh do, warna baad mein bologe ki bataya nahi</p><div class=\"slam\"><label>Mera naam<input id=\"sl-n\" autocomplete=\"name\" placeholder=\"Jaise: Priya\"></label><label>Tujhe main kis naam se yaad rakhunga<input id=\"sl-k\" placeholder=\"Jaise: Canteen ka raja\"></label><label>Woh din jo kabhi nahi bhoolunga<textarea id=\"sl-d\" rows=\"3\" placeholder=\"Jaise: Jab poori class ne bunk kiya aur sir bhi aa gaye\"></textarea></label><div class=\"mood\" role=\"group\" aria-label=\"Aaj ka mood\"><button type=\"button\" aria-pressed=\"true\">Hansi</button><button type=\"button\" aria-pressed=\"false\">Aansu</button><button type=\"button\" aria-pressed=\"false\">Dono</button></div><button type=\"button\" class=\"btn\" id=\"sl-s\">Panna WhatsApp par bhejo</button></div></section>"};
+window.SHOW={open:"lock",
+ tag:"BATCH",
+ year:"2027",
+ snd:"kh-lock.mp3",
+ hd:"",
+ ask:"Locker mein kuch reh gaya hai.<br>Ek baar khol kar dekho.",
+ btn:"Locker kholo",
+ way:"Rasta dekho",
+ pop:"conf",
+ sc:[{i:"fw-2",
+ k:"conf",
+ h:[["p.g","Batch of 2027"],["h2","Aakhri Din"],["o"],["p.t","Saari yaadein, ek shaam"]]},{i:"fw-4",
+ k:"lamp",
+ e:0,
+ h:[["h2","Farewell Shaam"]]},{i:"fw-3",
+ k:"spark",
+ h:[["h3","Teachers, seniors, dost"],["p.t","Jinhone hamein hum banaya,<br>yeh shaam unke naam bhi"]]}],
+ end:{i:"fw-1",
+ k:"conf",
+ h:[["h3","Phir milenge"],["p.g","Ek aakhri baar,<br>saath mein topi uchhalo"]],
+ btn:"Confetti udao",
+ done:"Woohoo! Phir se?",
+ fx:"conf",
+ n:90}};
+const go=t=>window.open(INVITE.wa(t),'_blank','noopener');SHOW.ready=()=>{document.querySelectorAll('.mood button').forEach(b=>b.onclick=()=>document.querySelectorAll('.mood button').forEach(x=>x.setAttribute('aria-pressed',x==b)));document.getElementById('sl-s').onclick=e=>{const v=i=>document.getElementById(i).value.trim();INVITE.burst(e.target);go(`Slam Book\nNaam: ${v('sl-n')||'-'}\nTera naam: ${v('sl-k')||'-'}\nYaad: ${v('sl-d')||'-'}\nMood: ${document.querySelector('.mood [aria-pressed=true]').textContent}`)}};
+MAHAL.start();
+</script>
+<script src="raksha.js" defer></script>
+</body>
+</html>

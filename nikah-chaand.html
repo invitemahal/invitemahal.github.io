@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<title>Ayaan aur Zoya · Nikah</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Ayaan aur Zoya ke nikah ka dawatnama. Chaand nikalte hi jaali khulti hai.">
+<meta name="theme-color" content="#0a1f2b">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=El+Messiri:wght@600;700&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<link rel="stylesheet" href="mahal.css">
+<style>:root{--op:#0a1f2b;--bg:#f5f7ef;--ink:#0f2a26;--mut:#4d655d;--acc:#0f5a4c;--acc2:#a8791c;--card:#fdfefa;--line:#d8e0cb;--hf:"El Messiri",serif;--dev:"Amiri",serif}</style>
+</head>
+<body>
+<script src="inv.js"></script>
+<script src="x.js"></script>
+<script src="mahal.js"></script>
+<script>
+/* Yahan se naam, tareekh, jagah aur WhatsApp number badlo */
+window.INV={wide:'w-mu',demo:true,
+ home:"index.html",
+ lang:"hl",
+ whatsapp:"",
+ music:"m-mu.mp3",
+ blessing:"بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ",
+ title:"Dawat-e-Nikah",
+ invite:"Allah ke fazl-o-karam se, hamare bachchon ke nikah mein aap tashreef laayein aur nayi zindagi ke liye duaon se nawazein.",
+ couple:{groom:"Ayaan",
+ groomFull:"Ayaan Siddiqui",
+ groomP:"Janab Imran aur Mohtarma Nasreen Siddiqui ke farzand",
+ groomPhoto:"y-mu-g.webp",
+ bride:"Zoya",
+ brideFull:"Zoya Ansari",
+ brideP:"Janab Khalid aur Mohtarma Shabana Ansari ki dukhtar",
+ bridePhoto:"y-mu-b.webp"},
+ quote:"Do dil, ek dua.",
+ events:[{k:"mehendi",
+ n:"Mehndi",
+ desc:"Hari roshni, dholak aur mehndi ki khushboo.",
+ d:"2027-03-19",
+ t:"19:00",
+ v:"Siddiqui Manzil, Hyderabad"},{k:"nikah",
+ n:"Nikah",
+ desc:"Khutba, ijab-o-qubool aur dua.",
+ d:"2027-03-20",
+ t:"17:30",
+ v:"Jama Masjid Hall, Hyderabad",
+ main:true},{k:"reception",
+ n:"Walima",
+ desc:"Dastarkhwan aapka muntazir hai.",
+ d:"2027-03-21",
+ t:"20:00",
+ v:"Noor Mahal Lawns, Hyderabad"}],
+ photos:[{src:"x-mu-c.webp",
+ cap:"Hum dono"},{src:"x-mu-h.webp",
+ cap:"Mehndi"},{src:"x-mu-m.webp",
+ cap:"Nikah"},{src:"x-mu-r.webp",
+ cap:"Walima"}],
+ family:"Siddiqui aur Ansari khandaan",
+ closing:"خوش آمدید",
+ T:{title:"Nikah",
+ yes:"Haan, InshaAllah aayenge",
+ eh:"Taqreebaat",
+ es:"Aapki tashreef hamare liye izzat hai",
+ en:"Taqreeb",
+ cd:"Nikah mein baaki waqt",
+ rw:"Kin taqreebaat mein aayenge",
+ rp:"Jaise: Khan khandaan",
+ ty:"Hamari dua mein shaamil hone ka shukriya",
+ my:(n,g,b,k,e)=>`Assalamu alaikum!${n?` ${n} ki taraf se:`:''} ${g} aur ${b} ke nikah mein hum ${k} log InshaAllah aayenge.${e?'\nTaqreebaat: '+e:''}\nBahut mubarak!`,
+ mn:(n,g,b)=>`Assalamu alaikum!${n?` ${n} ki taraf se:`:''} ${g} aur ${b} ko nikah bahut mubarak. Is baar hum aa nahi paayenge, duaon mein yaad rakhiyega.`}};
+window.SHOW={open:"chaand",
+ hd:"بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ",
+ hl:"ar",
+ ask:"Chaand nikalne ko hai,<br>bas aapke ishaare ki der hai.",
+ btn:"Chaand dikhao",
+ way:"Rasta dekho",
+ sc:[{i:"mu-c",
+ k:"jas",
+ h:[["p.g","بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ"],["h2","Nikah Mubarak"],["o"],["h3","Ayaan <small style='font-size:.55em'>aur</small> Zoya"]]},{i:"mu-h",
+ k:"spark",
+ e:0,
+ h:[["h2","Mehndi"]]},{i:"mu-m",
+ k:"jas",
+ e:1,
+ h:[["h2","Nikah"]]},{i:"mu-r",
+ k:"spark",
+ e:2,
+ h:[["h2","Walima"]]}],
+ end:{i:"mu-e",
+ k:"jas",
+ h:[["h3","Dua mein<br>yaad rakhiye"],["p.g","Safed phoolon ke saath<br>apni dua bhejiye"]],
+ btn:"Dua bhejo",
+ done:"Aameen! Ek baar aur?",
+ fx:"jas"},
+ snd:"kh-hawa.mp3",
+ pop:"spark"};
+
+MAHAL.start();
+</script>
+<script src="raksha.js" defer></script>
+</body>
+</html>

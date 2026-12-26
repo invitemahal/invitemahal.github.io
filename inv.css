@@ -1,4 +1,4 @@
-/* InviteGhar shared invitation styles. Each design sets the variables below. */
+/* InviteMahal shared invitation styles. Each design sets the variables below. */
 :root{--bg:#fff8ee;--ink:#2a1508;--mut:#6d5240;--acc:#b0151e;--acc2:#d9a03a;--card:#fffdf8;--line:#e8d6bb;--hf:"Laila",serif;--hw:700;--bf:"Mukta",system-ui,sans-serif;--dev:"Tiro Devanagari Hindi",serif;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:auto}
@@ -109,3 +109,52 @@ p{margin:0}img{display:block;max-width:100%}
 .kick:lang(mr),.pc .role:lang(mr),.ev .no:lang(mr){letter-spacing:.02em;font-size:16px}
 :lang(mr) .kick,:lang(mr) .pc .role,:lang(mr) .ev .no{letter-spacing:.01em;font-size:16px;text-transform:none}
 .scr-in b:lang(mr){font-family:var(--bf);font-weight:700}
+.solo{width:min(420px,100%);aspect-ratio:4/5;object-fit:cover;object-position:50% 78%;border-radius:26px;margin:24px auto 0;box-shadow:0 18px 40px #0003;border:6px solid var(--card)}
+
+/* guest's own name, before the invitation opens */
+#naam{position:fixed;inset:0;z-index:90;display:grid;place-content:center;justify-items:center;gap:10px;padding:24px;text-align:center;background:radial-gradient(circle at 50% 45%,#6b1238,#22061a 74%);color:#f3cf86;cursor:pointer;transition:opacity .8s,transform .9s}
+#naam::before{content:"";position:absolute;inset:16px;border:1.5px solid #e9b65288;border-radius:22px;box-shadow:inset 0 0 0 6px #22061a55,inset 0 0 0 7px #e9b65244;pointer-events:none}
+#naam svg{width:min(260px,64vw)}#naam p{font:600 20px/1.4 var(--bf);color:#ffe9c0}#naam small{font:500 18px/1.4 var(--bf);color:#f1d7ac}
+#naam h1{font:700 clamp(38px,11.5vw,72px)/1.25 "Laila","Baloo 2","El Messiri",var(--hf);color:#ffe2a0;max-width:14ch;text-shadow:0 2px 24px #ffb84a66}#naam h1 span{display:inline-block;white-space:pre;opacity:0;animation:nm .8s cubic-bezier(.2,.8,.2,1) forwards}@keyframes nm{from{opacity:0;transform:translateY(24px) rotate(5deg);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+#naam.x{opacity:0;transform:scale(1.12);pointer-events:none}
+@media(prefers-reduced-motion:reduce){#naam h1 span{animation:none;opacity:1}}
+
+/* ---------- computer and phone: never a blank or white page, the painting stays behind everything ---------- */
+.bgd{--p1:color-mix(in srgb,var(--op,#2a0a1c) 84%,#0000);--p2:color-mix(in srgb,var(--op,#2a0a1c) 60%,#000 0%)}
+html.bgd{background:var(--op,#1b0a14)}html.bgd body{background:none}
+.bgd #wide{position:fixed;inset:-26px;z-index:-1;background:var(--w) 50% 50%/cover;transform:translate(var(--px,0),var(--py,0));transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.bgd #wide::after{content:"";position:absolute;inset:0;background:linear-gradient(#0a040833,#0a040833)}
+.bgd #inv{--ink:#fff4df;--mut:#f0dcbc;--acc:#ffd98a;--acc2:#f3bd5e;--card:#ffffff12;--line:#f3bd5e55;position:relative;z-index:2;background:none!important;color:var(--ink);display:grid;gap:18px;padding:26px 12px 30px}
+.bgd #inv>*{margin:0}
+.bgd .sec,.bgd #inv>.end{max-width:none;width:100%;border-radius:28px;position:relative;background:#2a0a1cd6;background:linear-gradient(170deg,color-mix(in srgb,color-mix(in srgb,var(--op,#2a0a1c) 88%,#7a3a2a) 80%,#0000),color-mix(in srgb,var(--op,#2a0a1c) 88%,#0000));box-shadow:inset 0 0 0 1.5px #e9b65299,inset 0 0 0 7px #0002,inset 0 0 0 8px #e9b65238,0 20px 50px #0009;padding:46px 20px}
+.bgd .sec::before,.bgd .sec::after{content:"";position:absolute;top:12px;width:clamp(58px,8vw,112px);aspect-ratio:1;background:url(w-kona.svg) center/contain no-repeat;pointer-events:none;opacity:.8}.bgd .sec::before{left:12px}.bgd .sec::after{right:12px;transform:scaleX(-1)}
+.bgd .rv{opacity:0}.bgd .rv.in{opacity:1}
+.bgd .sec>h2,.bgd #inv h3,.bgd .tyn,.bgd .end .fam{color:#ffdf9c;text-shadow:0 2px 14px #0008}.bgd .end .fam{color:#fff4df}
+.bgd #inv .btn{background:linear-gradient(#ffe7a8,#eea63c);color:#3b1206}.bgd #inv .btn.o{background:none;border-color:#f3bd5e;color:#ffdf9c}
+.bgd .ev{background:linear-gradient(165deg,#ffffff1c,#ffffff0a);border-color:#f3bd5e66;box-shadow:none}.bgd .ev .ic{background:linear-gradient(145deg,#ffe7a8,#e79a35);color:#4a1508}
+.bgd .cd div{background:linear-gradient(165deg,#ffffff1f,#ffffff0a);border-color:#f3bd5e77}.bgd .cd b{color:#ffdf9c}
+.bgd .pc .ph{border-color:#fff1cf;outline-color:#e9a63e}
+.bgd .scr-in{background:linear-gradient(160deg,#5b1a30,#2a0a1c);border-color:#f3bd5e}.bgd .scr-in b{color:#ffdf9c}
+.bgd .pol button{background:linear-gradient(150deg,#ffe7a8,#c98a2e 45%,#f6d488);padding:7px 7px 36px;border-radius:12px;box-shadow:0 14px 30px #0009}.bgd .pol button::before{display:none}.bgd .pol img{border-radius:7px}.bgd .pol small{color:#3b1206;font-size:16px}
+.bgd .rs,.bgd .slam{background:linear-gradient(165deg,#ffffff1c,#ffffff0a);border:1px solid #f3bd5e66;color:#fff4df;box-shadow:none}
+.bgd #inv input:not([type=checkbox]),.bgd #inv textarea,.bgd #inv select{background:#0000004d;border-color:#f3bd5e77;color:#fff8ea}.bgd #inv ::placeholder{color:#e3cba6;opacity:.85}
+.bgd .yn button,.bgd .mood button,.bgd .gst button,.bgd .rs .chk label{background:#0000003d;border-color:#f3bd5e77;color:#fff4df}.bgd .yn [aria-checked=true],.bgd .mood [aria-pressed=true]{background:linear-gradient(#ffe7a8,#eea63c);border-color:#ffe7a8;color:#3b1206}.bgd .rs .chk input{accent-color:#f0a63e}
+.bgd .end a{color:#ffdf9c}.bgd .solo{border-color:#f3d08a}
+/* computer only */
+.wd{--fr:0 0 0 6px #fff3d4,0 0 0 8px #c08a2c,0 0 0 13px #2c0a1ae0,0 0 0 15px #e9b652,0 36px 100px #000c}
+.wd #intro::before,.wd .stick::before{inset:0!important;background:var(--w) 50% 50%/cover!important;filter:brightness(.92)!important}
+.wd .sc{background:none}.wd .sc::before{display:none}
+.wd .sc>.win{top:3.4svh;bottom:3.4svh;height:auto;width:54svh;margin-left:-27svh;border-radius:30px;box-shadow:var(--fr)}
+.wd .sc>.win .tx{top:max(3.6svh,26px)}.wd .sc>.win .tx h2{font-size:calc(6svh*var(--ts,1));line-height:1.2}.wd .sc>.win .tx h3{font-size:4.7svh;line-height:1.2}.wd .sc>.win .tx .o{margin:3px auto 4px}.wd .sc>.win .tx .t{font-size:max(17px,2.35svh)}.wd .sc>.win .tx .v{font-size:max(16px,2.1svh)}.wd .sc>.win .tx .g{font-size:max(17px,2.3svh)}
+.wd #inv{grid-template-columns:minmax(0,1fr) minmax(0,1fr);width:min(1180px,100vw - 110px);max-width:none;margin:0 auto;padding:7svh 0 8svh;gap:30px}
+.wd #inv>*{grid-column:1/-1}.wd #inv>#s-sc{grid-column:1}.wd #inv>#s-cd{grid-column:2}
+.wd .sec{padding:54px 56px}.wd .sec>h2{font-size:clamp(38px,3.6vw,54px)}
+.wd .lead{font-size:22px;max-width:34em;margin-inline:auto}.wd #s-sc,.wd #s-cd{padding:44px;display:flex;flex-direction:column;align-items:center;justify-content:center}.wd #s-sc>h2,.wd #s-cd>h2{font-size:clamp(30px,2.6vw,38px)}.wd .scr{width:min(400px,100%)}.wd .cd{width:100%}
+.wd .pair{gap:30px;max-width:860px;margin-inline:auto;margin-top:30px}.wd .pc .ph{width:210px}.wd .pc h3{font-size:34px}.wd .pc .par{font-size:17px;max-width:22em}.wd .pair>.amp{margin-top:84px;font-size:62px}
+.wd .evs{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}.wd .ev{grid-template-columns:1fr;justify-items:center;text-align:center;align-content:start;padding:30px 22px 26px}.wd .ev .ic{width:74px;height:74px;border-radius:24px}.wd .ev .ic svg{width:42px;height:42px}.wd .ev .act{justify-content:center}.wd .ev>div{width:100%}.wd .ev h3{font-size:29px}
+.wd .evs:has(.ev:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.wd .evs:has(.ev:nth-child(4):last-child) .ev{padding:26px 14px 22px}
+.wd .pol{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 24px}.wd .pol button{width:228px}
+.wd .stage,.wd .stick .win{box-shadow:0 0 0 4px #e9b652,0 0 0 7px #2c0a1a,0 0 90px #000b}
+.wd .quote{font-size:23px}.wd .sec>.sub{font-size:20px}.wd .date{font-size:25px}.wd .ev .desc,.wd .ev .where{font-size:17px}
+.wd .rs,.wd .slam{max-width:700px;margin-inline:auto}.wd .ghar{max-width:720px}
+.wd #s-pair:has(.solo){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:48px;grid-template-rows:1fr auto auto auto auto 1fr}.wd #s-pair:has(.solo)>*{grid-column:1}.wd #s-pair:has(.solo)>.kick{grid-row:2;font-size:19px}.wd #s-pair:has(.solo)>h2{grid-row:3;font-size:clamp(46px,4.4vw,66px)}.wd #s-pair:has(.solo)>.orn{grid-row:4}.wd #s-pair:has(.solo)>.quote{grid-row:5;font-size:25px;line-height:1.5}.wd #s-pair .solo{grid-column:2;grid-row:1/7;margin:0 auto}

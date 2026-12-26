@@ -44,6 +44,7 @@ body{background:var(--bg) radial-gradient(#e8c3a233 1.2px,#0000 1.4px) 0 0/22px 
 .ev .ic{background:var(--acc2)}
 @media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(m-phool.webp) center/cover;filter:blur(34px)}.stage{width:calc(100svh*.5625)}}
 </style>
+<style>:root{--op:#14291a}</style>
 </head>
 <body>
 <header id="intro">
@@ -57,7 +58,7 @@ body{background:var(--bg) radial-gradient(#e8c3a233 1.2px,#0000 1.4px) 0 0/22px 
 <main id="inv"></main>
 <script src="inv.js"></script>
 <script>
-window.INV={
+window.INV={wide:'w-mehndi',
  demo:true,home:'index.html',whatsapp:'',music:'mehendi.mp3',
  lang:'mr',blessing:'॥ श्री गणेशाय नमः ॥',
  invite:'आमचे येथे श्री कुलस्वामिनीच्या कृपेने शुभविवाहाचे योजिले आहे. या मंगल प्रसंगी आपण सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत, ही नम्र विनंती.',
@@ -115,5 +116,6 @@ let tries=0;svg.addEventListener('click',e=>{if(!e.target.closest('.hid')&&++tri
 document.getElementById('hint').onclick=()=>{g.querySelector('text').style.cssText+='fill:#c0141e;font-size:17px';g.querySelector('.ring').setAttribute('stroke','#c0141e');g.querySelector('.ring').style.animation='ring 1.2s ease-out infinite'};
 })();
 </script>
+<script src="raksha.js" defer></script>
 </body>
 </html>

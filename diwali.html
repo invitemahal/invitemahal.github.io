@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<title>Diwali Milan · Agarwal parivaar</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Agarwal parivaar ka Diwali Milan. Ek diya jalao, saare jal uthenge.">
+<meta name="theme-color" content="#0f0820">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<link rel="stylesheet" href="mahal.css">
+<style>:root{--op:#0f0820;--bg:#fff7e6;--ink:#331606;--mut:#70502f;--acc:#b5301c;--acc2:#7a3fa0;--card:#fffdf6;--line:#f1dcb0;--hf:"Baloo 2",sans-serif;--hw:800;--dev:"Baloo 2",sans-serif}</style>
+</head>
+<body>
+<script src="inv.js"></script>
+<script src="x.js"></script>
+<script src="mahal.js"></script>
+<script>
+/* Yahan se naam, tareekh, jagah aur WhatsApp number badlo */
+window.INV={wide:'w-dw',demo:true,
+ home:"index.html",
+ lang:"hl",
+ whatsapp:"",
+ music:"m-diwali.mp3",
+ title:"Diwali Milan",
+ blessing:"Shubh Deepawali",
+ invite:"Diye sajne lage hain, mithai ka dabba khul chuka hai. Is Diwali phone par nahi, saamne baith kar milte hain.",
+ solo:{name:"Agarwal parivaar",
+ full:"Agarwal Parivaar",
+ kick:"Hamare ghar se",
+ photo:"x-dw-1.webp",
+ text:"Darwaza khula rahega, bas aa jaiye."},
+ events:[{k:"puja",
+ n:"Lakshmi Pujan",
+ desc:"Aarti ke baad garam halwa.",
+ d:"2027-10-29",
+ t:"18:30",
+ v:"Agarwal House, Lucknow",
+ main:true},{k:"reception",
+ n:"Dinner aur Mithai",
+ desc:"Diet kal se.",
+ d:"2027-10-29",
+ t:"20:00",
+ v:"Agarwal House, Lucknow"},{k:"sangeet",
+ n:"Taash aur Tambola",
+ desc:"Haarne wala chai banayega.",
+ d:"2027-10-29",
+ t:"21:30",
+ v:"Agarwal House, Lucknow"}],
+ photos:[],
+ family:"Agarwal parivaar",
+ closing:"Aapke aane se hi Diwali poori hogi",
+ T:{title:"Diwali Milan",
+ cd:"Diye jalne mein",
+ eh:"Shaam ka karyakram",
+ es:"Bina bataye bhi aa sakte hain",
+ en:"Karyakram",
+ sh:"Kis din? Ragad kar dekho",
+ rw:"Kab tak rukenge?",
+ ty:"Roshni baantne ke liye dhanyavaad",
+ my:(n,g,b,k,e)=>`Shubh Deepawali!${n?` ${n} ki taraf se:`:''} Hum ${k} log Diwali Milan mein aayenge.${e?'\n'+e:''}`,
+ mn:(n)=>`Shubh Deepawali!${n?` ${n} ki taraf se:`:''} Is baar nahi aa paayenge, aap sab ko dher saari shubhkamnayein.`}};
+window.SHOW={open:"diya",
+ snd:"kh-ghanti.mp3",
+ hd:"",
+ ask:"Bas ek diya jalao,<br>baaki khud jal uthenge.",
+ btn:"Diya jalao",
+ way:"Rasta dekho",
+ pop:"spark",
+ sc:[{i:"dw-1",
+ k:"spark",
+ h:[["p.g","Shubh Deepawali"],["h2","Diwali Milan"],["o"],["p.t","Agarwal parivaar ke ghar"]]},{i:"dw-2",
+ k:"lamp",
+ e:0,
+ h:[["h2","Lakshmi Pujan"]]}],
+ end:{i:"dw-2",
+ k:"lamp",
+ h:[["h3","Ek lantern<br>aapke naam ka"],["p.g","Aasman mein<br>apni dua chhodiye"]],
+ btn:"Lantern udao",
+ done:"Aasman roshan hai! Ek aur?",
+ fx:"lamp",
+ n:20}};
+
+MAHAL.start();
+</script>
+<script src="raksha.js" defer></script>
+</body>
+</html>

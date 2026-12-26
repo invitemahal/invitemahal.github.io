@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>InviteMahal · Marriage Biodata</title>
+<link rel="icon" href="w-logo.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Make your marriage biodata. 16 designs, 8 languages, for every faith and community. PDF and photo for ₹99.">
+<meta name="theme-color" content="#2c0718">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=Alegreya+Sans:wght@400;500;700&family=Mukta:wght@400;600;700&family=Laila:wght@700&family=Baloo+2:wght@700&family=Vesper+Libre:wght@700&family=Amiri:wght@400;700&family=Mukta+Vaani:wght@400;600;700&family=Mukta+Mahee:wght@400;600;700&family=Mukta+Malar:wght@400;600;700&family=Hind+Siliguri:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--m:#2c0718;--gold:#f0c169;--ink:#fbeed8;--mut:#dcc5a8;--line:#f0c16940;--box:#3d0b22d9}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--m);color:var(--ink);font:500 17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;z-index:-1;inset:0;background:url(s-1.webp) 50%/cover}
+h1,h2{font-family:"El Messiri",serif;margin:0;line-height:1.12;text-wrap:balance;color:#ffe3a6}p{margin:0}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(4vw,16px);background:#24061acc;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:9px;font:600 24px/1 "El Messiri",serif;color:#fff3dc;text-decoration:none}.logo em{font-style:normal;color:var(--gold)}
+.mn{display:flex;gap:4px;margin-left:auto;align-items:center}.mn a{padding:10px 12px;color:#ffe9bd;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}.mn a.ct{background:linear-gradient(#f3d692,#c9953e);color:#2a1606;border-radius:99px;padding:10px 20px;margin-left:6px}@media(max-width:700px){.mn a:not(.ct){display:none}}
+.top{padding:28px max(4vw,16px) 8px;max-width:1240px;margin:auto}.top h1{font-size:clamp(32px,5vw,54px)}.top p{color:var(--mut);max-width:42em;margin-top:8px;font-size:18px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,480px);gap:clamp(22px,4vw,52px);max-width:1240px;margin:auto;padding:18px max(4vw,16px) 120px;align-items:start}
+.pv{position:sticky;top:16px;order:2;display:grid;gap:12px}
+.pv .fr{border-radius:14px;overflow:hidden;box-shadow:0 0 0 2px #f0c16977,0 26px 60px #000a;aspect-ratio:1240/1754;margin:auto;width:min(100%,calc((100vh - 170px)*.707))}
+.pv canvas{width:100%;height:100%;display:block}
+.pg{display:flex;justify-content:center;gap:8px}
+section{padding:20px;margin-bottom:16px;border-radius:20px;background:var(--box);border:1px solid var(--line)}
+h2{font-size:25px;margin-bottom:12px}h2+.hint{margin:-6px 0 12px}.hint{color:var(--mut);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}.chips+.chips{margin-top:14px}
+.chips button,.pg button{min-height:44px;padding:6px 17px;border-radius:99px;border:1.5px solid #f0c16966;background:#ffffff0f;font:700 16px "Alegreya Sans","Mukta","Mukta Vaani","Mukta Mahee","Mukta Malar","Hind Siliguri","Amiri";cursor:pointer;color:var(--ink)}
+.chips [aria-pressed=true],.pg [aria-pressed=true]{background:linear-gradient(#f3d692,#c9953e);border-color:#f3d692;color:#2a1606}
+.ds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ds button{padding:0;border:3px solid #0000;border-radius:14px;overflow:hidden;background:#5a1734;cursor:pointer;font:700 15px/1.2 "Alegreya Sans";color:var(--ink)}
+.ds img{display:block;width:100%;aspect-ratio:1240/1754;object-fit:cover}.ds span{display:block;padding:7px 4px 9px}
+.ds [aria-pressed=true]{border-color:var(--gold)}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;align-items:end}.w{grid-column:1/-1}
+label{display:grid;gap:5px;font-weight:700;font-size:15.5px;color:#ffe9c4}
+input,textarea{font:500 17px/1.4 "Alegreya Sans","Mukta","Mukta Vaani","Mukta Mahee","Mukta Malar","Hind Siliguri","Amiri",sans-serif;color:#fff;background:#1d0410b8;border:1.5px solid #f0c1695c;border-radius:12px;padding:10px 13px;min-height:48px;width:100%}
+::placeholder{color:#cdb39a;opacity:1}textarea{min-height:74px;resize:vertical}input[type=file]{padding:9px;font-size:15px}
+input[type=range]{padding:0;min-height:36px;border:0;background:none;accent-color:var(--gold)}
+.ck{display:flex;align-items:center;gap:12px;min-height:48px;cursor:pointer}.ck input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--gold)}
+.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) 44px;gap:8px;margin-top:10px}.row button{border:0;background:none;color:#ffb8a8;font-size:24px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 20px;border-radius:99px;border:0;font:700 16.5px/1.2 "Alegreya Sans";cursor:pointer;text-decoration:none}
+.btn.wa{background:#157a40;color:#fff}.btn.o{background:#ffffff0f;border:1.5px solid var(--gold);color:#ffe9bd}.btn.y{background:linear-gradient(#f3d692,#c9953e);color:#2a1606}.btn[disabled]{opacity:.6;cursor:wait}.mt{margin-top:13px}
+.lk{border:0;background:none;padding:8px 0;font:700 15px "Alegreya Sans";color:#ffb8a8;cursor:pointer;text-align:left;min-height:42px}
+.bar{position:fixed;z-index:20;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:10px;padding:10px 12px max(10px,env(safe-area-inset-bottom));background:#24061af5;border-top:1px solid var(--line)}.bar .btn{flex:0 1 220px}
+#msg{position:fixed;z-index:30;left:50%;bottom:92px;transform:translateX(-50%);width:max-content;max-width:min(92vw,460px);padding:12px 18px;border-radius:14px;background:#ffe9bd;color:#2a1606;font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s}#msg.on{opacity:1}
+.up .btn{margin-top:14px}:focus-visible{outline:3px solid #ffe9bd;outline-offset:2px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);padding-bottom:104px}.pv{order:0;position:static}.pv .fr{width:min(88vw,400px)}.ds{display:flex;overflow-x:auto;margin:0 -20px;padding:4px 20px 12px;scroll-snap-type:x proximity}.ds button{flex:0 0 124px;scroll-snap-align:start}.bar .btn{flex:1;padding:8px 10px}section{padding:18px 16px}}
+@media(max-width:420px){.g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){body::before{background-image:url(s-1-m.webp)}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="index.html"><img src="w-logo.svg" alt="" width="40" height="40"><span>Invite<em>Mahal</em></span></a><nav class="mn" aria-label="Main menu"><a href="index.html">Home</a><a href="index.html#designs">Designs</a><a href="card.html">Create Card</a><a href="index.html#faq">FAQ</a><a class="ct" href="index.html#order">Contact Us</a></nav></header>
+<div class="top"><h1>Make your marriage biodata</h1><p>Fill in the details, add a photo, choose a design. See your full biodata here first. If you like it, order it on WhatsApp for ₹99 (30% off ₹141).</p></div>
+<main>
+ <div class="pv"><div class="fr"><canvas id="cv" width="1240" height="1754" role="img" aria-label="Your biodata"></canvas></div><div class="pg" id="pg" hidden></div></div>
+ <div>
+  <section><h2>Whose biodata?</h2><div class="chips" id="sex"><button data-s="b">Woman</button><button data-s="g">Man</button></div><div class="chips" id="com"></div></section>
+  <section><h2>Pick a design</h2><div class="ds" id="ds"></div><div class="chips mt" id="tone"><button data-t="d">Dark colours</button><button data-t="l">Light colours (for printing)</button></div></section>
+  <section><h2>Biodata language</h2><p class="hint">Headings will be in this language. Write your details in the same language.</p><div class="chips" id="lang"></div></section>
+  <section><h2>Photo</h2><label>Choose a photo (optional)<input id="im" type="file" accept="image/*"></label>
+   <div id="imo" hidden><label class="mt">Zoom photo<input id="pz" type="range" min="1" max="3" step=".02" value="1"></label><div class="g"><label>Left / right<input id="px" type="range" min="0" max="1" step=".01" value=".5"></label><label>Up / down<input id="py" type="range" min="0" max="1" step=".01" value=".25"></label></div><button class="lk" id="imx">Remove photo</button></div></section>
+  <div id="fm"></div>
+  <section><h2>Who are you sending it to?</h2><p class="hint">Type a name and "only for them" is printed on the biodata. If it is forwarded, you will know whose copy it was.</p><div class="g"><label class="w">Family name (optional)<input id="to" autocomplete="off" placeholder="Deshmukh family"></label></div>
+   <label class="ck mt"><input type="checkbox" id="hide">Hide the middle digits of the phone number</label></section>
+  <section class="up"><h2>Is the match fixed?</h2><p>Now send a royal invitation. The doors open, music plays, and guests RSVP right there.</p><a class="btn y" href="index.html#designs">See invitation designs</a></section>
+  <p class="hint">Your details reach us only when you send the order on WhatsApp.</p><button class="lk" id="wipe">Clear all details</button>
+ </div>
+</main>
+<div class="bar"><button class="btn y" id="buy">Order on WhatsApp · ₹99</button><button class="btn o" id="png" hidden>Get photo</button><button class="btn o" id="pdf" hidden>Get PDF</button><button class="btn wa" id="send" hidden>Share</button></div>
+<p id="msg" role="status"></p>
+<script src="taala.js"></script>
+<script src="biodata.js"></script>
+<script src="raksha.js"></script>
+</body>
+</html>

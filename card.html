@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="hi-Latn">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<title>InviteGhar Card Banao</title>
+<title>InviteMahal · Make a Card</title>
+<link rel="icon" href="w-logo.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Shaadi, sagai, nikah, birthday aur griha pravesh ka card khud banao. PNG ya PDF mein, har mehmaan ke naam ke saath, free.">
+<meta name="description" content="Make your own wedding, engagement, nikah, birthday or housewarming card. PNG and PDF, with every guest’s name.">
 <meta name="theme-color" content="#3d0b22">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=Alegreya+Sans:wght@400;500;700&family=Laila:wght@700&family=Baloo+2:wght@700&family=Vesper+Libre:wght@700&family=Mukta:wght@400;600;700&family=Great+Vibes&family=Amiri:wght@700&display=swap">
 <style>
@@ -13,7 +14,7 @@
 body{margin:0;background:var(--iv);color:var(--ink);font:500 17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2{font-family:"El Messiri",serif;margin:0;line-height:1.12;text-wrap:balance}p{margin:0}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(4vw,16px);border-bottom:1px solid var(--line)}
-.logo{display:flex;align-items:center;gap:9px;font:600 24px/1 "El Messiri",serif;color:var(--m);text-decoration:none}.logo svg{width:32px;height:32px}
+.logo{display:flex;align-items:center;gap:9px;font:600 24px/1 "El Messiri",serif;color:var(--m);text-decoration:none}.logo em{font-style:normal;color:#a9701c}
 header a.bk{font-weight:700;color:var(--m);padding:10px 0}
 .top{padding:26px max(4vw,16px) 8px;max-width:1240px;margin:auto}
 .top h1{font-size:clamp(32px,5vw,52px);color:var(--m)}.top p{color:var(--mut);max-width:44em;margin-top:8px;font-size:18px}
@@ -50,55 +51,79 @@ textarea{min-height:78px;resize:vertical}input[type=file]{padding:9px;font-size:
 :focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
 @media(max-width:860px){main{grid-template-columns:minmax(0,1fr);padding-bottom:104px}.pv{order:0;position:static}.pv .fr{width:min(72vw,300px)}.ds{display:flex;overflow-x:auto;margin:0 -16px;padding:4px 16px 12px;scroll-snap-type:x proximity}.ds button{flex:0 0 118px;scroll-snap-align:start}.bar .btn{flex:1;padding:8px 10px}}
 @media(max-width:420px){.g{grid-template-columns:minmax(0,1fr)}}
+.gr{margin-bottom:14px}.gr button{min-height:40px}
+@media(max-width:700px){.gr{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.gr button{flex:none}}
+.mn{display:flex;gap:4px;margin-left:auto;align-items:center}.mn a{padding:10px 12px;color:var(--m)!important;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}.mn a.ct{background:var(--m);color:#ffe9bd!important;border-radius:99px;padding:10px 20px;margin-left:6px}@media(max-width:700px){.mn a:not(.ct){display:none}}
+</style>
+<style>
+:root{color-scheme:dark;--iv:#2c0718;--iv2:#ffffff14;--ink:#fbeed8;--mut:#dcc5a8;--line:#f0c16940;--gold2:#ffe3a6}
+body{background:#2c0718}body::before{content:"";position:fixed;z-index:-1;inset:0;background:url(s-4.webp) 50%/cover}@media(max-width:860px){body::before{background-image:url(s-4-m.webp)}}
+h1,h2,h3,.top h1{color:#ffe3a6!important}header{background:#24061acc}.logo{color:#fff3dc!important}.logo em{color:#f0c169!important}.mn a{color:#ffe9bd!important}.mn a.ct{background:linear-gradient(#f3d692,#c9953e)!important;color:#2a1606!important}
+input,textarea,select{background:#1d0410d9!important;color:#fff!important;border-color:#f0c1695c!important}select option{background:#2c0718}::placeholder{color:#cdb39a!important}
+.chips button,.pg button,.ds button,.fn article,#gl li{background:#ffffff12!important;color:#fbeed8!important;border-color:#f0c16959}.chips [aria-pressed=true],.pg [aria-pressed=true]{background:linear-gradient(#f3d692,#c9953e)!important;color:#2a1606!important}.ds [aria-pressed=true]{border-color:#f0c169!important}
+.btn.o{border-color:#f0c169!important;color:#ffe9bd!important;background:#ffffff0f}.lk{color:#ffb8a8!important}.bar{background:#24061af5!important}#msg{background:#ffe9bd!important;color:#2a1606!important}.up{background:#ffffff12!important;border:1px solid var(--line)}.pv .fr{background:#1d0410}
 </style>
 </head>
 <body>
-<header><a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 37 17V37H3V17Z" fill="#e0a83c"/><path d="M20 3 37 17h-4L20 7 7 17H3Z" fill="#f6d488"/><rect x="10" y="19" width="20" height="14" rx="2" fill="#3d0b22"/><path d="M10 20 20 27 30 20" fill="none" stroke="#e0a83c" stroke-width="1.6"/></svg>InviteGhar</a><a class="bk" href="index.html">Saare designs</a></header>
-<div class="top"><h1>Card banao, sabko bhejo</h1><p>Naam aur tareekh bharo. Card PNG ya PDF mein milega, aur chaho to har mehmaan ke naam ka alag card.</p></div>
+<header><a class="logo" href="index.html"><img src="w-logo.svg" alt="" width="40" height="40"><span>Invite<em>Mahal</em></span></a><nav class="mn" aria-label="Main menu"><a href="index.html">Home</a><a href="index.html#designs">Designs</a><a href="biodata.html">Biodata</a><a href="index.html#faq">FAQ</a><a class="ct" href="index.html#order">Contact Us</a></nav></header>
+<div class="top"><h1>Make a card, send it to everyone</h1><p>Fill in the names and date and see your card at once. If you like it, order it on WhatsApp for ₹249 (30% off ₹355). You get both PNG and PDF.</p></div>
 <main>
- <div class="pv"><div class="fr"><canvas id="cv" width="1080" height="1920" role="img" aria-label="Aapka card"></canvas></div><div class="pg" id="pg" hidden><button data-p="0">Card</button><button data-p="1">Functions</button></div></div>
+ <div class="pv"><div class="fr"><canvas id="cv" width="1080" height="1920" role="img" aria-label="Your card"></canvas></div><div class="pg" id="pg" hidden><button data-p="0">Card</button><button data-p="1">Functions</button></div></div>
  <div>
-  <section><h2>Kis mauke ka card?</h2><div class="chips" id="occ"></div></section>
-  <section><h2>Card ki bhasha</h2><div class="chips" id="lang"></div></section>
-  <section><h2>Design chuno</h2><div class="ds" id="ds"></div></section>
-  <section><h2>Card par kya likhna hai</h2><div class="g">
+  <section><h2>Which occasion?</h2><div class="chips" id="occ"></div></section>
+  <section><h2>Card language</h2><div class="chips" id="lang"></div></section>
+  <section><h2>Pick a design</h2><div class="chips gr" id="gr"></div><div class="ds" id="ds"></div></section>
+  <section><h2>What to write on the card</h2><div class="g">
    <label><span id="l1"></span><input id="n1" autocomplete="off"></label><label id="w2"><span id="l2"></span><input id="n2" autocomplete="off"></label>
    <label><span id="l3"></span><input id="p1" autocomplete="off"></label><label id="w4"><span id="l4"></span><input id="p2" autocomplete="off"></label>
-   <label>Tareekh<input id="d" type="date"></label><label>Samay<input id="t" type="time"></label>
-   <label class="w">Jagah ka naam aur shehar<input id="v" autocomplete="off"></label>
-   <label class="w">Card ka title<input id="ti" autocomplete="off"></label>
-   <label class="w">Upar ki line (chaho to khaali chhodo)<input id="b" autocomplete="off"></label>
-   <label class="w">Nimantran ki line<textarea id="i"></textarea></label>
-   <label>RSVP ke liye phone number (chaho to)<input id="ph" type="tel" autocomplete="tel"></label><label>Photo (chaho to)<input id="im" type="file" accept="image/*"></label>
-  </div><button class="lk" id="imx" hidden>Photo hatao</button></section>
-  <section><h2>Aur functions</h2><p class="hint">Haldi, Mehendi, Reception jaise functions jodo. Yeh card ke doosre page par aayenge.</p><div class="fn" id="fn"></div><button class="btn o mt" id="fa">Function jodo</button></section>
-  <section><h2>Har mehmaan ke naam ka card</h2><p class="hint">Ek line mein ek naam likho. Har naam ka alag card banega.</p><label>Mehmaanon ke naam<textarea id="gs" rows="5" placeholder="Verma parivaar&#10;Sunita Maushi&#10;Rahul aur Neha"></textarea></label>
-   <ul id="gl"></ul><button class="btn y mt" id="zip" hidden>Sabke card ek ZIP mein lo</button></section>
-  <div class="up"><h2>Isse bhi khaas chahiye?</h2><p>3D animated invitation website: darwaza khulta hai, dhol bajta hai, aur mehmaan wahin se RSVP bhejte hain.</p><a class="btn y" href="index.html#designs">Live demo dekho</a></div>
+   <label>Date<input id="d" type="date"></label><label>Time<input id="t" type="time"></label>
+   <label class="w">Venue and city<input id="v" autocomplete="off"></label>
+   <label class="w">Card title<input id="ti" autocomplete="off"></label>
+   <label class="w">Top line (leave empty if you like)<input id="b" autocomplete="off"></label>
+   <label class="w">Invitation line<textarea id="i"></textarea></label>
+   <label>Phone number for RSVP (optional)<input id="ph" type="tel" autocomplete="tel"></label><label>Photo (optional)<input id="im" type="file" accept="image/*"></label>
+  </div><button class="lk" id="imx" hidden>Remove photo</button></section>
+  <section><h2>More functions</h2><p class="hint">Add functions like Haldi, Mehendi and Reception. They appear on page two of the card.</p><div class="fn" id="fn"></div><button class="btn o mt" id="fa">Add function</button></section>
+  <section><h2>A card for every guest’s name</h2><p class="hint">Write one name per line. Each name gets its own card.</p><label>Guest names<textarea id="gs" rows="5" placeholder="Verma family&#10;Sunita Maushi&#10;Rahul &amp; Neha"></textarea></label>
+   <ul id="gl"></ul><button class="btn y mt" id="zip" hidden>Get all cards in one ZIP</button></section>
+  <div class="up"><h2>Want something even more special?</h2><p>A 3D animated invitation website: doors open, the dhol plays, and guests RSVP right there.</p><a class="btn y" href="index.html#designs">See live demo</a></div>
  </div>
 </main>
-<div class="bar"><button class="btn o" id="png">PNG lo</button><button class="btn o" id="pdf">PDF lo</button><button class="btn wa" id="send">Bhejo</button></div>
+<div class="bar"><button class="btn y" id="buy">Order on WhatsApp · ₹249</button><button class="btn o" id="png" hidden>Get PNG</button><button class="btn o" id="pdf" hidden>Get PDF</button><button class="btn wa" id="send" hidden>Share</button></div>
 <p id="msg" role="status"></p>
+<script src="jodi.js"></script>
+<script src="taala.js"></script>
 <script>
 /* ======== DESIGNS: photo, kis mauke ke liye, likhne ki jagah z:[x,y,w,h] (1080 x 1920 par) ======== */
 const V='Vesper Libre',L='Laila',BA='Baloo 2',GV='Great Vibes';
 const DS=[
- {id:'jodi',n:'Marathi Jodi',src:'k-jodi.webp',occ:['shaadi'],z:[90,84,900,900],off:250,dark:1,row:1,f:[BA,GV],c:{h:'#ffdf97',n:'#ffffff',t:'#fff0da',a:'#ffd070'},scrim:[[0,'#5a1206f2'],[.40,'#5a1206cc'],[.56,'#5a120600']]},
- {id:'phool',n:'Phoolon Ki Mehfil',src:'k-phool.webp',occ:['shaadi','sagai','ghar','other'],z:[165,392,750,1090],f:[L,GV],c:{h:'#8a1018',n:'#8a1018',t:'#46200f',a:'#28602f'}},
- {id:'chhapai',n:'Juni Patrika',src:'k-chhapai.webp',occ:['shaadi','ghar','other','sagai'],z:[140,262,800,1250],f:[L,L],c:{h:'#a3121f',n:'#a3121f',t:'#3a130c',a:'#1d5a35'}},
+ {id:'raat',n:'Moonlight',src:'d-raat.webp',occ:['shaadi','other'],z:[90,60,900,690],dark:1,row:1,f:[BA,GV],c:{h:'#ffd884',n:'#ffffff',t:'#fff0d2',a:'#ffcf70'},scrim:[[0,'#050b22c0'],[.33,'#050b22a8'],[.46,'#050b2200']]},
+ {id:'sanjh',n:'Golden Dusk',src:'d-lagna.webp',occ:['shaadi'],z:[90,60,900,690],dark:1,row:1,f:[BA,GV],c:{h:'#ffe39a',n:'#ffffff',t:'#fff3dc',a:'#ffdf8a'},scrim:[[0,'#5a0f28d0'],[.33,'#6a1a1cb8'],[.46,'#6a1a1c00']]},
+ {id:'haldi',n:'Haldi Morning',src:'d-haldi.webp',occ:['shaadi','other'],z:[90,60,900,690],row:1,f:[BA,GV],c:{h:'#a3401a',n:'#8a1420',t:'#47200f',a:'#8a3a08'},scrim:[[0,'#fff3dbe6'],[.32,'#fff3dbd0'],[.45,'#fff3db00']]},
+ {id:'baag',n:'Floral Mandap',src:'k-baag.webp',occ:['sagai','shaadi'],z:[90,56,900,690],row:1,f:[V,GV],c:{h:'#8c2549',n:'#9a2450',t:'#3f2a26',a:'#7d4a12'}},
+ {id:'party',n:'Home Party',src:'k-party.webp',occ:['birthday'],z:[100,70,880,750],f:[BA,BA],c:{h:'#7a2a68',n:'#b0143f',t:'#4a2a18',a:'#9a4a08'}},
+ {id:'grih',n:'Home Blessing',src:'k-grih.webp',occ:['ghar'],z:[100,56,880,650],f:[V,V],c:{h:'#7a1a10',n:'#8a1420',t:'#40200d',a:'#7a3208'}},
+ {id:'daftar',n:'Office Opening',src:'k-daftar.webp',occ:['other'],z:[100,70,880,800],dark:1,f:[BA,BA],c:{h:'#ffd884',n:'#ffffff',t:'#e6e9ff',a:'#ffcf70'}},
+ {id:'jodi',n:'Marathi Couple',src:'k-jodi.webp',occ:['shaadi'],z:[90,84,900,900],off:250,dark:1,row:1,f:[BA,GV],c:{h:'#ffdf97',n:'#ffffff',t:'#fff0da',a:'#ffd070'},scrim:[[0,'#5a1206f2'],[.40,'#5a1206cc'],[.56,'#5a120600']]},
+ {id:'phool',n:'Flower Garden',src:'k-phool.webp',occ:['shaadi','sagai','ghar','other'],z:[165,392,750,1090],f:[L,GV],c:{h:'#8a1018',n:'#8a1018',t:'#46200f',a:'#28602f'}},
+ {id:'chhapai',n:'Vintage Letter',src:'k-chhapai.webp',occ:['shaadi','ghar','other','sagai'],z:[140,262,800,1250],f:[L,L],c:{h:'#a3121f',n:'#a3121f',t:'#3a130c',a:'#1d5a35'}},
  {id:'varat',n:'Dhol Tasha',src:'k-varat.webp',occ:['shaadi','other'],z:[80,60,920,800],dark:1,row:1,f:[BA,GV],c:{h:'#ffcf70',n:'#ffffff',t:'#ffeccb',a:'#ffc65a'},scrim:[[0,'#070a1cd9'],[.34,'#070a1cc4'],[.52,'#070a1c00']]},
- {id:'nikah',n:'Shahi Nikah',src:'k-nikah.webp',occ:['nikah'],z:[290,632,500,736],dark:1,f:[L,GV],c:{h:'#f3d188',n:'#ffe9b4',t:'#f7ecd2',a:'#f3d188'}},
- {id:'sagai',n:'Gulabi Baag',src:'k-sagai.webp',occ:['sagai','shaadi','nikah','other'],z:[165,392,750,1030],f:[V,GV],c:{h:'#8c2549',n:'#9a2450',t:'#4c2836',a:'#7d5312'}},
+ {id:'nikah',n:'Royal Nikah',src:'k-nikah.webp',occ:['nikah'],z:[290,632,500,736],dark:1,f:[L,GV],c:{h:'#f3d188',n:'#ffe9b4',t:'#f7ecd2',a:'#f3d188'}},
+ {id:'sagai',n:'Rose Garden',src:'k-sagai.webp',occ:['sagai','shaadi','nikah','other'],z:[165,392,750,1030],f:[V,GV],c:{h:'#8c2549',n:'#9a2450',t:'#4c2836',a:'#7d5312'}},
  {id:'bday',n:'Balloon Party',src:'k-bday.webp',occ:['birthday'],z:[232,440,616,740],f:[BA,BA],c:{h:'#123f63',n:'#b0143f',t:'#173349',a:'#b0143f'}},
- {id:'ghar',n:'Naya Ghar',src:'k-ghar.webp',occ:['ghar'],z:[110,452,860,545],f:[V,V],c:{h:'#7a1a10',n:'#7a1a10',t:'#40200d',a:'#7a3208'}}];
-const OCC=[['shaadi','Shaadi'],['sagai','Sagai'],['nikah','Nikah'],['birthday','Birthday'],['ghar','Griha Pravesh'],['other','Kuch aur']];
+ {id:'ghar',n:'New Home',src:'k-ghar.webp',occ:['ghar'],z:[110,452,860,545],f:[V,V],c:{h:'#7a1a10',n:'#7a1a10',t:'#40200d',a:'#7a3208'}}];
+/* har rivaaj ki jodi: upar aasman mein likhai */
+const BL={Punjabi:{mr:'वाहेगुरु जी की किरपा नाल',hi:'वाहेगुरु जी की किरपा नाल',hl:'Waheguru Ji Ki Kirpa Naal',en:'Waheguru Ji Ki Kirpa Naal'},Christian:{mr:'देवाच्या आशीर्वादाने',hi:'प्रभु के आशीर्वाद से',hl:'Prabhu ke aashirwad se',en:'With the blessings of God'},Buddhist:{mr:'॥ नमो बुद्धाय ॥',hi:'॥ नमो बुद्धाय ॥',hl:'Namo Buddhaya',en:'Namo Buddhaya'},Kashmiri:{mr:'',hi:'',hl:'',en:''}};
+const TI={haldi:{mr:'हळद समारंभ',hi:'हल्दी की रस्म',hl:'Haldi Ki Rasm',en:'Haldi Ceremony'},mehendi:{mr:'मेहंदी समारंभ',hi:'मेहंदी की रस्म',hl:'Mehendi Ki Rasm',en:'Mehendi Ceremony'},sangeet:{mr:'संगीत संध्या',hi:'संगीत संध्या',hl:'Sangeet Night',en:'Sangeet Night'}};
+DS.unshift(...JODI.map(j=>({id:'j-'+j.id,n:j.n,g:j.g,bl:BL[j.g],src:`j-${j.id}.webp`,occ:j.o=='nikah'?['nikah']:j.o?[j.o]:j.g=='Kashmiri'?['shaadi','nikah','sagai']:['shaadi','sagai'],z:[84,56,912,j.z||650],row:1,dark:j.d,f:[BA,GV],c:j.d?{h:'#ffe09a',n:'#ffffff',t:'#fff3dc',a:'#ffd884'}:{h:'#8a1420',n:'#7d1026',t:'#3b1a12',a:'#8a3f0a'},ti:TI[j.id],scrim:[[0,j.s+(j.d?'d4':'e8')],[.30,j.s+(j.d?'a8':'c4')],[.41,j.s+'00']]})));
+const OCC=[['shaadi','Wedding'],['sagai','Engagement'],['nikah','Nikah'],['birthday','Birthday'],['ghar','Housewarming'],['other','Something else']];
 const LG=[['mr','मराठी'],['hi','हिंदी'],['hl','Hinglish'],['en','English']];
 const G='॥ श्री गणेशाय नमः ॥',BIS='بسم الله الرحمن الرحيم';
 /* [upar ki line, title, nimantran] */
 const TX={
 mr:{shaadi:[G,'शुभविवाह','या मंगल प्रसंगी आपण सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत, ही नम्र विनंती.'],sagai:[G,'साखरपुडा','आमच्या नव्या नात्याच्या सुरुवातीला आपली उपस्थिती आणि आशीर्वाद हवेत.'],nikah:[BIS,'निकाह','या मुबारक प्रसंगी आपण सहकुटुंब येऊन दुआ द्याव्यात, ही विनंती.'],birthday:['','वाढदिवसाचे निमंत्रण','केक, मजा आणि खूप साऱ्या आठवणी! वाढदिवसाला नक्की या.'],ghar:[G,'गृहप्रवेश','आमच्या नव्या घरी आपले स्वागत आहे. पूजा आणि स्नेहभोजनास अवश्य यावे.'],other:['','आग्रहाचे निमंत्रण','या आनंदाच्या क्षणी आपली उपस्थिती हवीच.']},
 hi:{shaadi:[G,'शुभ विवाह','इस मंगल अवसर पर आप सपरिवार पधारकर वर-वधू को अपना आशीर्वाद दें।'],sagai:[G,'सगाई समारोह','हमारे नए रिश्ते की शुरुआत पर आपका साथ और आशीर्वाद चाहिए।'],nikah:[BIS,'निकाह','इस मुबारक मौके पर आप तशरीफ़ लाएँ और अपनी दुआओं से नवाज़ें।'],birthday:['','जन्मदिन का न्योता','केक, मस्ती और ढेर सारी यादें! जन्मदिन पर ज़रूर आइए।'],ghar:[G,'गृह प्रवेश','हमारे नए घर में आपका स्वागत है। पूजा और भोजन के लिए सपरिवार पधारें।'],other:['','सादर निमंत्रण','इस खुशी के मौके पर आपकी मौजूदगी हमारे लिए खास है।']},
-hl:{shaadi:[G,'Shubh Vivah','Is khushi ke mauke par aap saparivaar aaiye aur hamein apna aashirwad dijiye.'],sagai:[G,'Hamari Sagai','Hamare naye rishte ki shuruaat par aapka saath chahiye.'],nikah:[BIS,'Nikah','Is mubarak mauke par tashreef laaiye aur apni duaon se nawaziye.'],birthday:['','Birthday Party','Cake, masti aur dher saari yaadein! Zaroor aana.'],ghar:[G,'Griha Pravesh','Hamare naye ghar mein aapka swagat hai. Pooja aur khane par saparivaar padhariye.'],other:['','Aap Aamantrit Hain','Is khushi ke mauke par aapka hona zaroori hai.']},
+hl:{shaadi:[G,'Shubh Vivah','Is khushi ke mauke par aap saparivaar aaiye aur hamein apna aashirwad dijiye.'],sagai:[G,'Hamari Sagai','Hamare naye rishte ki shuruaat par aapka saath chahiye.'],nikah:[BIS,'Nikah','Is mubarak mauke par tashreef laaiye aur apni duaon se nawaziye.'],birthday:['','Birthday Party','Cake, masti aur dher saari yaadein! Zaroor aana.'],ghar:[G,'Housewarming','Hamare naye ghar mein aapka swagat hai. Pooja aur khane par saparivaar padhariye.'],other:['','Aap Aamantrit Hain','Is khushi ke mauke par aapka hona zaroori hai.']},
 en:{shaadi:['','We are getting married','Together with our families, we invite you to celebrate our wedding day with us.'],sagai:['','We are engaged','Join us as we exchange rings and begin our journey together.'],nikah:[BIS,'Nikah Ceremony','With the blessings of Allah, we invite you to join us and keep us in your prayers.'],birthday:['','Birthday Party','Cake, games and lots of fun. Come and celebrate with us!'],ghar:['','Housewarming','We have a new home and we would love to welcome you to it.'],other:['','You are invited','We would love to have you with us on this special day.']}};
 const EM=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const LO={
@@ -107,10 +132,10 @@ hi:{and:'और',g:g=>`${g} को सादर निमंत्रण`,fn:'�
 hl:{and:'&',g:g=>`${g} ko pyaar bhara nyota`,fn:'Saare Functions',map:'Map dekho',rs:'RSVP',day:['Ravivar','Somvar','Mangalvar','Budhvar','Guruvar','Shukravar','Shanivar'],mon:EM,part:['Subah','Dopahar','Shaam','Raat'],b:'baje'},
 en:{and:'&',g:g=>`Dear ${g}`,fn:'The Celebrations',map:'Open map',rs:'RSVP',day:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],mon:EM}};
 const SAMPLE={mr:{two:['आदित्य','मीरा'],nk:['आयान','झोया'],kid:'आरव',fam:'शिंदे परिवार',v:'महालक्ष्मी मंगल कार्यालय, कोल्हापूर'},hi:{two:['रोहन','अनन्या'],nk:['अयान','ज़ोया'],kid:'आरव',fam:'शर्मा परिवार',v:'आनंद भवन, इंदौर'},hl:{two:['Rohan','Ananya'],nk:['Ayaan','Zoya'],kid:'Aarav',fam:'Sharma Parivaar',v:'Anand Bhavan, Indore'},en:{two:['Rohan','Ananya'],nk:['Ayaan','Zoya'],kid:'Aarav',fam:'The Sharma Family',v:'The Garden Hall, Mumbai'}};
-const LAB={shaadi:['Dulhe ka naam','Dulhan ka naam','Dulhe ke mata-pita (chaho to)','Dulhan ke mata-pita (chaho to)'],sagai:['Ladke ka naam','Ladki ka naam','Ladke ke mata-pita (chaho to)','Ladki ke mata-pita (chaho to)'],nikah:['Dulhe ka naam','Dulhan ka naam','Dulhe ke walidain (chaho to)','Dulhan ke walidain (chaho to)'],birthday:['Kiska birthday hai','','Kaun bula raha hai (chaho to)',''],ghar:['Parivaar ka naam','','Ek aur line (chaho to)',''],other:['Naam ya parivaar','','Ek aur line (chaho to)','']};
+const LAB={shaadi:['Groom’s name','Bride’s name','Groom’s parents (optional)','Bride’s parents (optional)'],sagai:['His name','Her name','His parents (optional)','Her parents (optional)'],nikah:['Groom’s name','Bride’s name','Groom’s parents (optional)','Bride’s parents (optional)'],birthday:['Whose birthday?','','Who is inviting (optional)',''],ghar:['Family name','','One more line (optional)',''],other:['Name or family','','One more line (optional)','']};
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const F=['n1','n2','p1','p2','d','t','v','ti','b','i','ph'],one=o=>['birthday','ghar','other'].includes(o),W=1080,H=1920;
-const S={occ:'shaadi',lang:'mr',ds:'jodi',fns:[]},auto={},LINKS=[[],[]];let photo=null,page=0,seeG='';
+const S={occ:'shaadi',lang:'mr',ds:'j-saptapadi',fns:[]},auto={},LINKS=[[],[]];let photo=null,page=0,seeG='';
 const vals=()=>Object.fromEntries(F.map(k=>[k,$(k).value.trim()])),DD=()=>DS.find(d=>d.id==S.ds);
 /* ---------- text helpers */
 const dig=(s,l)=>LO[l].dev?String(s).replace(/\d/g,x=>'०१२३४५६७८९'[x]):String(s);
@@ -126,7 +151,7 @@ const fonts=(bs,D)=>Promise.all(bs.filter(b=>b.x).map(b=>document.fonts.load(fon
 function bg(g,D,im){g.fillStyle='#04201a';g.fillRect(0,0,W,H);if(D.off){g.save();g.translate(0,D.off);g.scale(1,-1);g.drawImage(im,0,0,W,H);g.restore();g.drawImage(im,0,D.off,W,H)}else g.drawImage(im,0,0,W,H);
  if(D.scrim){const q=g.createLinearGradient(0,0,0,H);D.scrim.forEach(([a,c])=>q.addColorStop(a,c));g.fillStyle=q;g.fillRect(0,0,W,H)}}
 function orn(g,x,y,c){g.save();g.fillStyle=g.strokeStyle=c;g.lineWidth=3;g.beginPath();g.moveTo(x-150,y);g.lineTo(x-42,y);g.moveTo(x+42,y);g.lineTo(x+150,y);g.stroke();for(const[d,s]of[[0,13],[-27,5],[27,5]]){g.beginPath();g.moveTo(x+d,y-s);g.lineTo(x+d+s*.8,y);g.lineTo(x+d,y+s);g.lineTo(x+d-s*.8,y);g.fill()}g.restore()}
-function mark(g,D){g.save();g.shadowColor=D.dark?'#000':'#fff';g.shadowBlur=8;g.font='700 21px "Alegreya Sans",sans-serif';g.textAlign='center';g.textBaseline='alphabetic';g.fillStyle=D.dark?'#ffffffd0':'#3d0b22c8';g.fillText('Card by InviteGhar',W/2,H-(['chhapai','nikah'].includes(D.id)?4:16));g.restore()}
+function mark(g,D){g.save();g.shadowColor=D.dark?'#000':'#fff';g.shadowBlur=8;g.font='700 21px "Alegreya Sans",sans-serif';g.textAlign='center';g.textBaseline='alphabetic';g.fillStyle=D.dark?'#ffffffd0':'#3d0b22c8';g.fillText('Card by InviteMahal',W/2,H-(['chhapai','nikah'].includes(D.id)?4:16));g.restore()}
 /* ---------- page 1: card */
 function blocks(v,guest){const l=S.lang,o=LO[l],B=[],a=(k,x,s,c,m=0,e={})=>x&&B.push({k,x,s,c,m,...e});
  if(photo)B.push({k:'img',s:250,m:0});
@@ -163,9 +188,10 @@ async function draw2(cv){const D0=DD(),l=S.lang,o=LO[l],im=await load(D0.src),X=
  X.forEach((f,i)=>{if(i){g.strokeStyle='#d0a04a88';g.lineWidth=2;g.beginPath();g.moveTo(250,y);g.lineTo(W-250,y);g.stroke()}let yy=y+20*q;
   for(const[k,x,z,col,h]of[['h',f.n,50,D.c.h,64],['s',[fD(f.d,l),fT(f.t,l)].filter(Boolean).join(' · '),34,D.c.t,48],['p',f.v,32,D.c.t,46]]){if(!x)continue;const b={k,x,s:z};g.fillStyle=col;g.font=font(b,D,q);const w=g.measureText(x).width;if(w>W-250)g.font=font(b,D,q*(W-250)/w);g.fillText(x,W/2,yy+h*q/2);yy+=h*q}
   if(f.v){g.font=font({k:'s',x:o.map,s:26},D,q);const w=g.measureText(o.map).width+52*q,h=44*q;yy+=4*q;g.fillStyle=D.c.h;g.beginPath();g.roundRect(W/2-w/2,yy,w,h,h/2);g.fill();g.fillStyle='#fff';g.fillText(o.map,W/2,yy+h*.54);LINKS[1].push([W/2-w/2,yy,w,h,mapU(f.v)])}y+=rh});
- g.font='700 21px "Alegreya Sans",sans-serif';g.fillStyle='#3d0b22c8';g.textBaseline='alphabetic';g.fillText('Card by InviteGhar',W/2,H-112)}
+ g.font='700 21px "Alegreya Sans",sans-serif';g.fillStyle='#3d0b22c8';g.textBaseline='alphabetic';g.fillText('Card by InviteMahal',W/2,H-112)}
 /* ---------- files: PNG, PDF, ZIP banane ka kaam yahin phone mein hota hai */
-const mk=async(p,guest)=>{const c=document.createElement('canvas');c.width=W;c.height=H;await(p?draw2(c):draw(c,guest));return c};
+const mine=()=>$('n1').value.trim()!=auto.n1||$('n2').value.trim()!=(auto.n2||'');
+const mk=async(p,guest)=>{const c=document.createElement('canvas');c.width=W;c.height=H;await(p?draw2(c):draw(c,guest));if(!TAALA.paid())TAALA.seal(c.getContext('2d'),W,H);return c};
 const blob=(c,t='image/png',q)=>new Promise(r=>c.toBlob(r,t,q)),has2=()=>S.fns.some(f=>f.n);
 async function pdf(guest){const P=[await blob(await mk(0,guest),'image/jpeg',.95)],LK=[LINKS[0].slice()];if(has2()){P.push(await blob(await mk(1),'image/jpeg',.95));LK.push(LINKS[1].slice())}
  const E=new TextEncoder,out=[],off=[];let n=0;const w=x=>{const u=typeof x=='string'?E.encode(x):x;out.push(u);n+=u.length},ob=(i,...f)=>{off[i]=n;w(i+' 0 obj\n');f.forEach(w);w('\nendobj\n')},PW=540,PH=960,k=PW/W;let id=3;
@@ -180,48 +206,54 @@ const CT=Array.from({length:256},(_,i)=>{for(let k=0;k<8;k++)i=i&1?0xEDB88320^(i
 function zipB(fs){const E=new TextEncoder,o=[],cd=[];let n=0;for(const[name,u]of fs){const nm=E.encode(name),c=crc(u),h=ex=>{const a=new DataView(new ArrayBuffer(ex?46:30));let p=0;const w2=x=>{a.setUint16(p,x,true);p+=2},w4=x=>{a.setUint32(p,x,true);p+=4};w4(ex?0x02014b50:0x04034b50);if(ex)w2(20);w2(20);w2(0x800);w2(0);w2(0);w2(0x5a21);w4(c);w4(u.length);w4(u.length);w2(nm.length);w2(0);if(ex){w2(0);w2(0);w2(0);w4(0);w4(n)}return new Uint8Array(a.buffer)};cd.push(h(1),nm);o.push(h(0),nm,u);n+=30+nm.length+u.length}
  const e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,fs.length,true);e.setUint16(10,fs.length,true);e.setUint32(12,cd.reduce((a,b)=>a+b.length,0),true);e.setUint32(16,n,true);return new Blob([...o,...cd,e.buffer],{type:'application/zip'})}
 const clean=s=>s.normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu,'-').replace(/^-|-$/g,'').slice(0,40),base=g=>['card',clean(g||''),clean(vals().n1),one(S.occ)?'':clean(vals().n2)].filter(Boolean).join('-');
-let mt;const say=(t,ms=3800)=>{const m=$('msg');m.textContent=t;m.classList.add('on');clearTimeout(mt);mt=setTimeout(()=>m.classList.remove('on'),ms)};
+let mt;const say=(t,ms=3800)=>{const m=$('msg');(document.querySelector('dialog[open]')||document.body).append(m);m.textContent=t;m.classList.add('on');clearTimeout(mt);mt=setTimeout(()=>m.classList.remove('on'),ms)};
 const hosted=!!(window.claude&&window.claude.use),DL=hosted?window.claude.use('downloads'):null;
-async function save(b,name){if(hosted){const d=await DL;if(!d){say('Yahan download band hai. Website kholkar try karo.');return false}try{await d.save({filename:name,data:b});return true}catch(e){say('Card save nahi hua. Dobara try karo.');return false}}
+async function save(b,name){if(hosted){const d=await DL;if(!d){say('Downloads are blocked here. Please open the website.');return false}try{await d.save({filename:name,data:b});return true}catch(e){say('The card was not saved. Please try again.');return false}}
  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);return true}
 async function share(bs){const fs=bs.map(([b,n])=>new File([b],n,{type:b.type}));if(!hosted&&navigator.canShare&&navigator.canShare({files:fs})){try{await navigator.share({files:fs});return true}catch(e){if(e.name=='AbortError')return false}}
- for(const[b,n]of bs)if(!await save(b,n))return false;say('Card save ho gaya. Ab WhatsApp mein photo ki tarah bhej do.',5200);return true}
-async function busy(b,f){if(b.disabled)return;b.disabled=true;const t=b.textContent;b.textContent='Ban raha hai…';try{await f()}catch(e){console.error(e);say('Card nahi bana. Internet dekhkar dobara try karo.')}b.disabled=false;b.textContent=t}
+ for(const[b,n]of bs)if(!await save(b,n))return false;say('Card saved. Now send it on WhatsApp like a photo.',5200);return true}
+async function busy(b,f){if(b.disabled)return;b.disabled=true;const t=b.textContent;b.textContent='Getting ready…';try{await f()}catch(e){console.error(e);say('The card was not made. Check your internet and try again.')}b.disabled=false;b.textContent=t}
 const pngs=async g=>{const o=[[await blob(await mk(0,g)),base(g)+'.png']];if(has2())o.push([await blob(await mk(1)),base(g)+'-functions.png']);return o};
 /* ---------- form */
 const press=(root,a,v)=>root.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset[a]==v));
-function preset(){const l=S.lang,o=S.occ,[b,ti,i]=TX[l][o],s=SAMPLE[l],nm=o=='nikah'?s.nk:o=='birthday'?[s.kid,'']:one(o)?[s.fam,'']:s.two,N={b,ti,i,n1:nm[0],n2:nm[1],v:s.v};
+function preset(){const l=S.lang,o=S.occ,[b0,ti0,i]=TX[l][o],ti=DD()?.ti?.[l]??ti0,b=DD()?.bl&&o!='nikah'?DD().bl[l]:b0,s=SAMPLE[l],nm=o=='nikah'?s.nk:o=='birthday'?[s.kid,'']:one(o)?[s.fam,'']:s.two,N={b,ti,i,n1:nm[0],n2:nm[1],v:s.v};
  for(const k in N)if(!$(k).value.trim()||$(k).value==auto[k]){$(k).value=N[k];auto[k]=N[k]}
  LAB[o].forEach((t,j)=>$('l'+(j+1)).textContent=t);$('w2').hidden=$('w4').hidden=one(o)}
-function pics(){const A=DS.filter(d=>d.occ.includes(S.occ));if(!A.some(d=>d.id==S.ds))S.ds=A.toSorted?.((a,b)=>(b.occ[0]==S.occ)-(a.occ[0]==S.occ))[0].id??A[0].id;$('ds').innerHTML=A.map(d=>`<button data-d="${d.id}"><img src="${d.src.replace('.webp','-s.webp')}" alt=""><span>${esc(d.n)}</span></button>`).join('');press($('ds'),'d',S.ds)}
-function fns(){$('fn').innerHTML=S.fns.map((f,i)=>`<article data-i="${i}"><label class="w">Function<input data-k="n" value="${esc(f.n)}" placeholder="Haldi"></label><label>Tareekh<input type="date" data-k="d" value="${esc(f.d)}"></label><label>Samay<input type="time" data-k="t" value="${esc(f.t)}"></label><label class="w">Jagah<input data-k="v" value="${esc(f.v)}"></label><button class="lk" data-x="${i}">Hatao</button></article>`).join('');$('fa').hidden=S.fns.length>5}
+function pics(){const G0=DS.filter(d=>d.occ.includes(S.occ)),gs=[...new Set(G0.map(d=>d.g).filter(Boolean))];if(!gs.includes(S.g))S.g='';$('gr').hidden=gs.length<2;$('gr').innerHTML=['',...gs].map(g=>`<button data-g="${g}">${g||'All'}</button>`).join('');press($('gr'),'g',S.g);const A=S.g?G0.filter(d=>d.g==S.g):G0;if(!A.some(d=>d.id==S.ds))S.ds=A.toSorted?.((a,b)=>(b.occ[0]==S.occ)-(a.occ[0]==S.occ))[0].id??A[0].id;$('ds').innerHTML=A.map(d=>`<button data-d="${d.id}"><img src="${d.src.replace('.webp',d.id.startsWith('j-')?'-m.webp':'-s.webp')}" alt="" loading="lazy"><span>${esc(d.n)}</span></button>`).join('');press($('ds'),'d',S.ds)}
+function fns(){$('fn').innerHTML=S.fns.map((f,i)=>`<article data-i="${i}"><label class="w">Function<input<input data-k="n" value="${esc(f.n)}" placeholder="Haldi"></label><label>Date<input type="date" data-k="d" value="${esc(f.d)}"></label><label>Time<input type="time" data-k="t" value="${esc(f.t)}"></label><label class="w">Venue<input data-k="v" value="${esc(f.v)}"></label><button class="lk" data-x="${i}">Remove</button></article>`).join('');$('fa').hidden=S.fns.length>5}
 const names=()=>[...new Set($('gs').value.split('\n').map(s=>s.trim()).filter(Boolean))].slice(0,300);
-function guests(){const A=names();$('gl').innerHTML=A.map((n,i)=>`<li data-g="${i}"><b>${esc(n)}</b><button class="btn o" data-a="see">Dekho</button><button class="btn wa" data-a="go">Bhejo</button></li>`).join('');$('zip').hidden=A.length<2}
-const keep=()=>{try{localStorage.setItem('ig-card',JSON.stringify({...S,guests:$('gs').value,v:vals(),auto}))}catch(_){}};
+function guests(){const A=names();$('gl').innerHTML=A.map((n,i)=>`<li data-g="${i}"><b>${esc(n)}</b><button class="btn o" data-a="see">View</button><button class="btn wa" data-a="go">Share</button></li>`).join('');$('zip').hidden=A.length<2}
+const keep=()=>{TAALA.show();try{localStorage.setItem('ig-card',JSON.stringify({...S,guests:$('gs').value,v:vals(),auto}))}catch(_){}};
 let rq=0,rt;function render(){clearTimeout(rt);rt=setTimeout(async()=>{const me=++rq,two=has2();$('pg').hidden=!two;if(!two)page=0;press($('pg'),'p',page);const c=await mk(page,seeG).catch(e=>{console.error(e)});if(c&&me==rq)$('cv').getContext('2d').drawImage(c,0,0)},90);keep()}
 $('occ').innerHTML=OCC.map(([k,n])=>`<button data-o="${k}">${n}</button>`).join('');$('lang').innerHTML=LG.map(([k,n])=>`<button data-l="${k}">${n}</button>`).join('');
 const pick=(id,f)=>$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(b)f(b)});
 pick('occ',b=>{S.occ=b.dataset.o;press($('occ'),'o',S.occ);S.ds='';pics();preset();page=0;render()});
 pick('lang',b=>{S.lang=b.dataset.l;press($('lang'),'l',S.lang);preset();render()});
-pick('ds',b=>{S.ds=b.dataset.d;press($('ds'),'d',S.ds);render()});
+pick('ds',b=>{S.ds=b.dataset.d;press($('ds'),'d',S.ds);preset();page=0;render()});
+pick('gr',b=>{S.g=b.dataset.g;pics();preset();page=0;render()});
 pick('pg',b=>{page=+b.dataset.p;render()});
 F.forEach(k=>$(k).addEventListener('input',()=>{page=0;render()}));
 $('fa').onclick=()=>{S.fns.push({n:'',d:$('d').value,t:'',v:$('v').value});fns();$('fn').lastElementChild.querySelector('input').focus()};
 $('fn').addEventListener('input',e=>{S.fns[e.target.closest('article').dataset.i][e.target.dataset.k]=e.target.value;page=1;render()});
 $('fn').addEventListener('click',e=>{const x=e.target.dataset.x;if(x!=null){S.fns.splice(+x,1);fns();render()}});
-$('im').onchange=e=>{const f=e.target.files[0];if(f)createImageBitmap(f,{imageOrientation:'from-image'}).then(b=>{photo=b;$('imx').hidden=false;page=0;render()}).catch(()=>say('Yeh photo nahi khuli. JPG ya PNG try karo.'))};
+$('im').onchange=e=>{const f=e.target.files[0];if(f)createImageBitmap(f,{imageOrientation:'from-image'}).then(b=>{photo=b;$('imx').hidden=false;page=0;render()}).catch(()=>say('This photo did not open. Try a JPG or PNG.'))};
 $('imx').onclick=()=>{photo=null;$('im').value='';$('imx').hidden=true;render()};
 $('gs').addEventListener('input',()=>{seeG='';guests();render()});
-pick('gl',b=>{const li=b.closest('li'),n=names()[li.dataset.g];if(b.dataset.a=='see'){seeG=n;page=0;render();$('cv').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else busy(b,async()=>{if(await share(await pngs(n)))li.classList.add('ok')})});
-$('zip').onclick=()=>busy($('zip'),async()=>{const A=names(),fs=[],put=async(c,n)=>fs.push([n,new Uint8Array(await(await blob(c,'image/jpeg',.92)).arrayBuffer())]);for(let i=0;i<A.length;i++){$('zip').textContent=`${i+1} / ${A.length} ban rahe hain…`;await put(await mk(0,A[i]),`${String(i+1).padStart(3,'0')}-${clean(A[i])||'card'}.jpg`)}if(has2())await put(await mk(1),'functions.jpg');if(await save(zipB(fs),'mehmaan-cards.zip'))say(`${A.length} card taiyaar!`)});
-$('png').onclick=()=>busy($('png'),async()=>{for(const[b,n]of await pngs(seeG))if(!await save(b,n))return;say('PNG card save ho gaya')});
-$('pdf').onclick=()=>busy($('pdf'),async()=>{if(await save(await pdf(seeG),base(seeG)+'.pdf'))say('PDF save ho gaya. Isme jagah par dabane se map khulta hai.')});
-$('send').onclick=()=>busy($('send'),async()=>share(await pngs(seeG)));
+pick('gl',b=>{const li=b.closest('li'),n=names()[li.dataset.g];if(b.dataset.a=='see'){seeG=n;page=0;render();$('cv').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else if(TAALA.ask())busy(b,async()=>{if(await share(await pngs(n)))li.classList.add('ok')})});
+$('zip').onclick=()=>TAALA.ask()&&busy($('zip'),async()=>{const A=names(),fs=[],put=async(c,n)=>fs.push([n,new Uint8Array(await(await blob(c,'image/jpeg',.92)).arrayBuffer())]);for(let i=0;i<A.length;i++){$('zip').textContent=`${i+1} / ${A.length} getting ready…`;await put(await mk(0,A[i]),`${String(i+1).padStart(3,'0')}-${clean(A[i])||'card'}.jpg`)}if(has2())await put(await mk(1),'functions.jpg');if(await save(zipB(fs),'guest-cards.zip'))say(`${A.length} cards are ready!`)});
+$('png').onclick=()=>TAALA.ask()&&busy($('png'),async()=>{for(const[b,n]of await pngs(seeG))if(!await save(b,n))return;say('PNG card saved')});
+$('pdf').onclick=()=>TAALA.ask()&&busy($('pdf'),async()=>{if(await save(await pdf(seeG),base(seeG)+'.pdf'))say('PDF saved. Tap the venue in it to open the map.')});
+$('send').onclick=()=>TAALA.ask()&&busy($('send'),async()=>share(await pngs(seeG)));
 /* ---------- start */
-{let old;try{old=JSON.parse(localStorage.getItem('ig-card')||'null')}catch(_){}const q=new URLSearchParams(location.search).get('occ')||location.hash.slice(1),known=OCC.some(o=>o[0]==q);
- if(old&&TX[old.lang]?.[old.occ]&&!known){S.occ=old.occ;S.lang=old.lang;S.ds=old.ds;S.fns=Array.isArray(old.fns)?old.fns:[];F.forEach(k=>$(k).value=old.v?.[k]||'');Object.assign(auto,old.auto);$('gs').value=old.guests||''}
- else{if(known){S.occ=q;S.ds=''}const n=new Date(Date.now()+60*864e5);n.setDate(n.getDate()+(7-n.getDay())%7);$('d').value=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;$('t').value=S.occ=='birthday'?'17:00':'12:30'}
- press($('occ'),'o',S.occ);press($('lang'),'l',S.lang);pics();preset();fns();guests();render()}
+{let old;try{old=JSON.parse(localStorage.getItem('ig-card')||'null')}catch(_){}const q=new URLSearchParams(location.search).get('occ')||location.hash.slice(1),known=OCC.some(o=>o[0]==q),qd=DS.find(d=>d.id==new URLSearchParams(location.search).get('ds'));
+ if(old&&TX[old.lang]?.[old.occ]&&!known&&!qd){S.occ=old.occ;S.lang=old.lang;S.ds=old.ds;S.fns=Array.isArray(old.fns)?old.fns:[];F.forEach(k=>$(k).value=old.v?.[k]||'');Object.assign(auto,old.auto);$('gs').value=old.guests||''}
+ else{if(known){S.occ=q;S.ds=''}if(qd){S.occ=qd.occ[0];S.ds=qd.id}const n=new Date(Date.now()+60*864e5);n.setDate(n.getDate()+(7-n.getDay())%7);$('d').value=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;$('t').value=S.occ=='birthday'?'17:00':'12:30'}
+ press($('occ'),'o',S.occ);press($('lang'),'l',S.lang);pics();preset();fns();guests();const sq=x=>String(x||'').toLowerCase().replace(/\s+/g,'');
+ TAALA.init({page:'card.html',title:'Card for ₹249 <s>₹355</s>',about:'You get the clean card as PNG and PDF, without the “SAMPLE” mark. Check the names carefully before you order.',price:'Pay ₹249 by UPI (30% off).',redraw:render,seed:()=>{const v=vals();return`CARD|${sq(v.n1)}|${sq(v.n2)}|${v.d}`},
+  check:()=>{if($('n1').value.trim()&&mine())return true;say('First fill in the name and details. What you see now is only a sample.');$('n1').scrollIntoView({block:'center'});$('n1').focus({preventScroll:true});return false},
+  state:()=>({...S,guests:$('gs').value,v:vals(),auto}),restore:o=>{if(!TX[o?.lang]?.[o.occ])return;S.occ=o.occ;S.lang=o.lang;S.ds=o.ds;S.fns=Array.isArray(o.fns)?o.fns:[];F.forEach(k=>$(k).value=o.v?.[k]||'');Object.assign(auto,o.auto);$('gs').value=o.guests||'';press($('occ'),'o',S.occ);press($('lang'),'l',S.lang);pics();preset();fns();guests()},
+  lines:()=>{const v=vals(),G=names(),o=S.occ;return['I want this card (₹249).','',`Occasion: ${OCC.find(x=>x[0]==o)[1]}`,`Design: ${DD().n}`,`Language: ${LG.find(x=>x[0]==S.lang)[1]}`,...['n1','n2','p1','p2'].map((k,i)=>v[k]&&LAB[o][i]&&`${LAB[o][i].replace(' (optional)','')}: ${v[k]}`),v.d&&`Date: ${v.d.split('-').reverse().join('/')}${v.t?' '+v.t:''}`,v.v&&`Venue: ${v.v}`,v.ti&&`Title: ${v.ti}`,v.b&&`Top line: ${v.b}`,v.i&&`Invitation line: ${v.i}`,v.ph&&`RSVP phone: ${v.ph}`,S.fns.some(f=>f.n)&&'\n*Functions*',...S.fns.filter(f=>f.n).map(f=>[f.n,f.d&&f.d.split('-').reverse().join('/'),f.t,f.v].filter(Boolean).join(', ')),G.length&&`\nGuests: ${G.length} names (in the link)`,photo&&'I will send the photo in this chat.']}});render()}
 </script>
+<script src="raksha.js"></script>
 </body>
 </html>

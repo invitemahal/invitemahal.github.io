@@ -63,6 +63,7 @@ canvas.fw{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;m
 @media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(v-wada.webp) center/cover;filter:blur(34px) brightness(.4)}.stage{width:var(--u);overflow:hidden}.troupe{overflow:hidden}.hero{left:50%;right:auto;width:var(--u);transform:translateX(-50%)}.hero h2{font-size:calc(var(--u)*.125)}}
 @media(prefers-reduced-motion:reduce){.gh i,.dh i,.ta i{animation:none!important}}
 </style>
+<style>:root{--op:#1a0f3a}</style>
 </head>
 <body>
 <header id="intro">
@@ -76,7 +77,7 @@ canvas.fw{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;m
 <main id="inv"></main>
 <script src="inv.js"></script>
 <script>
-window.INV={
+window.INV={wide:'w-varat',
  demo:true,home:'index.html',lang:'mr',
  whatsapp:'',             // ghar walon ka number: 91 + number
  music:'varat.mp3',
@@ -119,5 +120,6 @@ btn.onclick=()=>{if(n>=4)return;thump(n);navigator.vibrate?.(35);btn.classList.r
  if(n==4)setTimeout(()=>{INVITE.go({delay:9000,speed:105});if(!calm){show=1;rocket()}},520)};
 })();
 </script>
+<script src="raksha.js" defer></script>
 </body>
 </html>

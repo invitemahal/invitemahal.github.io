@@ -1,4 +1,4 @@
-/* InviteGhar shared invitation engine.
+/* InviteMahal shared invitation engine.
    A design page sets window.INV = {...} and calls INVITE.mount(). The intro calls INVITE.go() when it has opened. */
 (function(){
 const $=(s,r=document)=>r.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
@@ -13,9 +13,27 @@ mr:{dig:1,days:['रविवार','सोमवार','मंगळवार
  close:'आपल्या आगमनाची आतुरतेने वाट पाहत आहोत',fk:'आपले नम्र',ty:'आमच्या आनंदात सहभागी झाल्याबद्दल मनःपूर्वक आभार',demo:'हे नमुना निमंत्रण आहे. नावे आणि तारखा काल्पनिक आहेत.',by:'निमंत्रण:',shut:'बंद करा',music:'संगीत',scroll:'आपोआप स्क्रोल',and:'आणि',we:'आम्ही',
  my:(n,g,b,k,e)=>`नमस्कार!${n?` ${n} यांच्याकडून:`:''} ${g} आणि ${b} यांच्या लग्नाला आम्ही ${k} जण नक्की येणार.${e?'\nसोहळे: '+e:''}\nमनःपूर्वक अभिनंदन!`,
  mn:(n,g,b)=>`नमस्कार!${n?` ${n} यांच्याकडून:`:''} ${g} आणि ${b} यांना खूप खूप शुभेच्छा. या वेळी येणे जमणार नाही, क्षमस्व.`},
+hi:{dig:0,days:['रविवार','सोमवार','मंगलवार','बुधवार','गुरुवार','शुक्रवार','शनिवार'],mon:['जनवरी','फ़रवरी','मार्च','अप्रैल','मई','जून','जुलाई','अगस्त','सितंबर','अक्टूबर','नवंबर','दिसंबर'],
+ part:['सुबह','दोपहर','शाम','रात'],baje:'बजे',title:'शुभ विवाह',invite:'हमारे परिवार के इस मंगल अवसर पर आप सपरिवार पधारकर वर-वधू को अपना आशीर्वाद दें।',
+ pk:'दो मन, एक सफ़र',ph:'वर और वधू',groom:'वर',bride:'वधू',sk:'एक छोटा सा राज़',sh:'शादी की तारीख़ खोलिए',ss:'सुनहरे कार्ड पर उंगली फेरिए',sc:'✦  यहाँ उंगली फेरिए  ✦',sl:'कार्ड खुरचकर तारीख़ खोलिए',
+ cd:'शुभ मुहूर्त',cu:['दिन','घंटे','मिनट','सेकंड'],eh:'मंगल कार्यक्रम',es:'आपका आना ही हमारे लिए सबसे बड़ा उपहार है',en:'रस्म',map:'रास्ता देखें',cal:'कैलेंडर में जोड़ें',
+ gk:'सँजोए हुए पल',gh:'हमारी यादें',gb:n=>`फ़ोटो ${n} बड़ी करें`,rh:'आप आ रहे हैं न?',rs:'कृपया बता दें, ताकि हम आपका स्वागत दिल से कर सकें',yes:'जी हाँ, ज़रूर आएँगे',no:'इस बार नहीं आ पाएँगे',yn:'आएँगे या नहीं',
+ rw:'किन रस्मों में आएँगे?',rn:'आपका नाम',rp:'जैसे: वर्मा परिवार',rc:'कितने लोग?',less:'एक कम',more:'एक ज़्यादा',send:'WhatsApp पर जवाब भेजें',
+ close:'आपके आगमन की प्रतीक्षा में',fk:'सादर',ty:'हमारे साथ इस पल को जीने के लिए दिल से धन्यवाद',demo:'यह नमूना निमंत्रण है। नाम और तारीख़ें काल्पनिक हैं।',by:'निमंत्रण:',shut:'बंद करें',music:'संगीत',scroll:'अपने आप स्क्रॉल',and:'और',we:'हम',
+ my:(n,g,b,k,e)=>`नमस्ते!${n?` ${n} की ओर से:`:''} ${g} और ${b} की शादी में हम ${k} लोग ज़रूर आएँगे।${e?'\nरस्में: '+e:''}\nबहुत-बहुत बधाई!`,
+ mn:(n,g,b)=>`नमस्ते!${n?` ${n} की ओर से:`:''} ${g} और ${b} को ढेर सारी शुभकामनाएँ। इस बार हम नहीं आ पाएँगे, क्षमा करें।`},
+en:{days:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],mon:['January','February','March','April','May','June','July','August','September','October','November','December'],
+ tm:1,title:'Wedding Invitation',invite:'Together with our families, we invite you to celebrate our wedding with us.',
+ pk:'Two hearts, one journey',ph:'The Bride and Groom',groom:'Groom',bride:'Bride',sk:'A little secret',sh:'Uncover the date',ss:'Rub the golden card with your finger',sc:'✦  Rub here  ✦',sl:'Rub the card to uncover the date',
+ cd:'Counting down',cu:['Days','Hours','Minutes','Seconds'],eh:'The celebrations',es:'Your presence is the gift we are waiting for',en:'Event',map:'Get directions',cal:'Add to calendar',
+ gk:'Moments we keep',gh:'Our story in pictures',gb:n=>`Enlarge photo ${n}`,rh:'Will you be there?',rs:'Let us know, so we can welcome you well',yes:"Yes, we'll be there",no:"Sorry, can't make it",yn:'Coming or not',
+ rw:'Which events will you attend?',rn:'Your name',rp:'e.g. The Fernandes family',rc:'How many guests?',less:'One less',more:'One more',send:'Send reply on WhatsApp',
+ close:'We look forward to seeing you',fk:'With love',ty:'Thank you for being part of our story',demo:'This is a sample invitation. Names and dates are fictional.',by:'Invitation by',shut:'Close',music:'Music',scroll:'Auto scroll',and:'&',we:'We',
+ my:(n,g,b,k,e)=>`Hello!${n?` This is ${n}.`:''} ${k} of us will be at ${g} and ${b}'s wedding.${e?'\nEvents: '+e:''}\nCongratulations!`,
+ mn:(n,g,b)=>`Hello!${n?` This is ${n}.`:''} Our warmest wishes to ${g} and ${b}. Sorry, we can't make it this time.`},
 hl:{days:['Ravivar','Somvar','Mangalvar','Budhvar','Guruvar','Shukravar','Shanivar'],mon:['January','February','March','April','May','June','July','August','September','October','November','December'],
  part:['Subah','Dopahar','Shaam','Raat'],baje:'baje',title:'Shubh Vivah',invite:'Hamare ghar ke shubh vivah mein aapko saparivaar saadar aamantrit karte hain.',
- pk:'${T.pk}',ph:'${T.ph}',groom:'Dulha',bride:'Dulhan',sk:'Ek chhota sa raaz',sh:'Tareekh ragad kar dekho',ss:'Ungli se sunehre card ko ragdo',sc:'✦  Yahan ragdo  ✦',sl:'Card ragad kar tareekh kholo',
+ pk:'Do dil, ek safar',ph:'Dulha aur Dulhan',groom:'Dulha',bride:'Dulhan',sk:'Ek chhota sa raaz',sh:'Tareekh ragad kar dekho',ss:'Ungli se sunehre card ko ragdo',sc:'✦  Yahan ragdo  ✦',sl:'Card ragad kar tareekh kholo',
  cd:'Shubh muhurat',cu:['Din','Ghante','Minute','Second'],eh:'Shubh avsar',es:'Aapke aane se hamari khushi badhegi',en:'Rasm',map:'Rasta dekho',cal:'Calendar mein jodo',
  gk:'Kuch pal, kuch yaadein',gh:'Hamari tasveerein',gb:n=>`Photo ${n} badi karo`,rh:'Aap aayenge na?',rs:'Bata dijiye, taaki hum aapka swagat achhe se kar sakein',yes:'Haan, zaroor aayenge',no:'Is baar nahi aa paayenge',yn:'Aayenge ya nahi',
  rw:'Kin rasmon mein aayenge',rn:'Aapka naam',rp:'Jaise: Verma parivaar',rc:'Kitne log',less:'Ek kam',more:'Ek zyada',send:'WhatsApp par jawab bhejo',
@@ -26,7 +44,7 @@ let T=LANGS.mr;
 const N=x=>T.dig?String(x).replace(/\d/g,d=>'०१२३४५६७८९'[d]):String(x);
 const pd=(d,t)=>{const[y,m,dd]=d.split('-').map(Number);const[h,mi]=(t||'00:00').split(':').map(Number);return new Date(y,m-1,dd,h,mi)};
 const fd=x=>`${T.days[x.getDay()]}, ${N(x.getDate())} ${T.mon[x.getMonth()]} ${N(x.getFullYear())}`;
-const ft=x=>{const H=x.getHours(),m=x.getMinutes();return`${T.part[H<12?0:H<16?1:H<20?2:3]} ${N(H%12||12)}${m?':'+N(String(m).padStart(2,'0')):''} ${T.baje}`};
+const ft=x=>{const H=x.getHours(),m=x.getMinutes();if(T.tm)return`${H%12||12}:${String(m).padStart(2,'0')} ${H<12?'am':'pm'}`;return`${T.part[H<12?0:H<16?1:H<20?2:3]} ${N(H%12||12)}${m?':'+N(String(m).padStart(2,'0')):''} ${T.baje}`};
 const P={
  haldi:'M8 22h32l-3 10a10 10 0 0 1-10 7h-6a10 10 0 0 1-10-7Z|M14 22c0-6 4-9 10-9s10 3 10 9|M24 13V8|M20 9c2-3 6-3 8 0',
  mehendi:'M17 40V22a3 3 0 0 1 6 0v-8a3 3 0 0 1 6 0v8|M29 18a3 3 0 0 1 6 0v12c0 6-4 10-10 10h-1c-5 0-8-3-10-7l-4-7a3 3 0 0 1 5-3l2 3|M24 30a3 3 0 1 0 0 .1',
@@ -41,7 +59,7 @@ const P={
 const icon=k=>`<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${(P[k]||P.puja).split('|').map(d=>`<path d="${d}"/>`).join('')}</svg>`;
 const ORN='<svg class="orn" viewBox="0 0 150 22" aria-hidden="true"><path d="M0 11h52M98 11h52" stroke="currentColor" stroke-width="1.5"/><path d="M75 2l7 9-7 9-7-9Z" fill="currentColor"/><circle cx="60" cy="11" r="3" fill="currentColor"/><circle cx="90" cy="11" r="3" fill="currentColor"/></svg>';
 const cal=(e,c)=>{const s=pd(e.d,e.t),x=new Date(s.getTime()+3*3600e3),f=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'T'+String(d.getHours()).padStart(2,'0')+String(d.getMinutes()).padStart(2,'0')+'00';
- return`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.n+': '+c.groom+' & '+c.bride)}&dates=${f(s)}/${f(x)}&ctz=Asia/Kolkata&location=${encodeURIComponent(e.v||'')}`};
+ return`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.n+': '+(c.bride?c.groom+' & '+c.bride:c.groom))}&dates=${f(s)}/${f(x)}&ctz=Asia/Kolkata&location=${encodeURIComponent(e.v||'')}`};
 const map=e=>e.map||`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.v||'')}`;
 const AV=k=>k=='g'?`<svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="avg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3b3"/><stop offset="1" stop-color="#f2b56b"/></linearGradient></defs><rect width="200" height="200" fill="url(#avg)"/><path d="M40 200c4-40 26-58 60-58s56 18 60 58Z" fill="#f3e2c2"/><path d="M78 150l22 26 22-26" fill="none" stroke="#c48a2c" stroke-width="5"/><ellipse cx="100" cy="102" rx="30" ry="36" fill="#c98a5e"/><path d="M64 88c-2-30 18-46 38-46 22 0 40 14 36 46-10-12-24-16-37-16s-27 4-37 16Z" fill="#b3122b"/><path d="M66 86c12-14 22-18 35-18 14 0 26 4 36 18" fill="none" stroke="#f2c14e" stroke-width="5"/><path d="M128 50c8-12 10-24 4-32 10 6 12 22 2 36Z" fill="#f2c14e"/><circle cx="118" cy="60" r="6" fill="#fff4d6"/><g stroke="#fff6df" stroke-width="4.5" stroke-linecap="round" stroke-dasharray=".1 6.5" fill="none"><path d="M70 88Q100 78 131 88"/><path d="M70 90v50"/><path d="M131 90v50"/></g><path d="M97 80v9" stroke="#c0141e" stroke-width="4" stroke-linecap="round"/></svg>`:`<svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="avb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd8e0"/><stop offset="1" stop-color="#f39aae"/></linearGradient></defs><rect width="200" height="200" fill="url(#avb)"/><path d="M30 200c6-46 30-66 70-66s64 20 70 66Z" fill="#b3122b"/><path d="M48 200c4-30 22-48 52-48s48 18 52 48" fill="none" stroke="#f2c14e" stroke-width="5"/><path d="M58 120c-6-50 14-82 42-82s48 32 42 82c-10-40-22-56-42-56S68 80 58 120Z" fill="#c2183a"/><path d="M60 118c-4-42 12-74 40-74" fill="none" stroke="#f2c14e" stroke-width="4"/><ellipse cx="100" cy="104" rx="27" ry="33" fill="#d39a70"/><circle cx="100" cy="78" r="4" fill="#b3122b"/><circle cx="88" cy="112" r="5" fill="none" stroke="#f2c14e" stroke-width="2.5"/><path d="M74 96c8-14 44-14 52 0" fill="none" stroke="#f2c14e" stroke-width="3"/><g stroke="#fff6df" stroke-width="4.5" stroke-linecap="round" stroke-dasharray=".1 6.5" fill="none"><path d="M72 90Q100 80 128 90"/><path d="M72 92v52"/><path d="M128 92v52"/></g></svg>`;
 function scratch(){const box=$('.scr'),cv=box&&box.querySelector('canvas');if(!cv)return;const r=box.getBoundingClientRect(),dp=Math.min(2,devicePixelRatio||1);cv.width=r.width*dp;cv.height=r.height*dp;const g=cv.getContext('2d');
@@ -59,9 +77,18 @@ function petals(){const P=C.petals;if(!P||matchMedia('(prefers-reduced-motion: r
  const A=Array.from({length:P.count||22},()=>({x:Math.random()*W,y:Math.random()*H,s:6+Math.random()*8,v:20+Math.random()*30,w:Math.random()*6,r:Math.random()*6,c:P.colors[Math.random()*P.colors.length|0]}));let t0=0;
  const fr=t=>{const dt=Math.min(.05,(t-(t0||t))/1e3);t0=t;g.clearRect(0,0,W,H);for(const p of A){p.y+=p.v*dt;p.w+=dt*1.3;p.r+=dt*1.6;p.x+=Math.sin(p.w)*18*dt;if(p.y>H+20){p.y=-20;p.x=Math.random()*W}
   g.save();g.translate(p.x,p.y);g.rotate(p.r);g.scale(1,Math.abs(Math.cos(p.r*.7))*.7+.3);g.fillStyle=p.c;g.beginPath();g.ellipse(0,0,p.s*.55,p.s,0,0,7);g.fill();g.restore()}requestAnimationFrame(fr)};requestAnimationFrame(fr)}
-let C,AUD,SPEED=55,auto=false,idleT,last=0,acc=0,raf;
+const setT=()=>{T=Object.assign({},LANGS[window.INV.lang]||LANGS.mr,window.INV.T||{})};let C,AUD,SPEED=55,auto=false,idleT,last=0,acc=0,raf;
+/* mehmaan ka naam: link ke aakhir mein #m=Naam. Naam server par nahi jaata, sirf phone par dikhta hai */
+const guest=(()=>{try{return decodeURIComponent((/[#&]m=([^&]*)/.exec(location.hash)||[])[1]||'').replace(/\+/g,' ').trim().slice(0,60)}catch(e){return''}})();
+function naam(){if(!guest)return;const L={mr:['सप्रेम निमंत्रण','खास तुमच्यासाठी एक निमंत्रण आले आहे'],hi:['सादर निमंत्रण','ख़ास आपके नाम एक बुलावा आया है'],en:['Specially for you','An invitation has arrived in your name'],hl:['Khaas aapke liye','Aapke naam ek bulawa aaya hai']}[window.INV.lang]||['',''];
+ const d=document.createElement('div');d.id='naam';d.innerHTML='<svg viewBox="0 0 300 40" aria-hidden="true"><path d="M0 20h118M182 20h118" stroke="currentColor" stroke-width="1.6"/><path d="M150 4l12 16-12 16-12-16Z" fill="currentColor"/><circle cx="128" cy="20" r="4" fill="currentColor"/><circle cx="172" cy="20" r="4" fill="currentColor"/></svg><p></p><h1></h1><small></small>';
+ d.querySelector('p').textContent=L[0];d.querySelector('small').textContent=L[1];const h=d.querySelector('h1');const seg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter().segment(guest)].map(x=>x.segment):[guest];const lat=/^[\x20-\x7e]+$/.test(guest);(lat?seg:guest.split(/(\s+)/)).forEach((c,i)=>{const b=document.createElement('span');b.textContent=c;b.style.animationDelay=(.35+i*(lat?.055:.3))+'s';h.append(b)});
+ document.body.append(d);const off=()=>{d.classList.add('x');setTimeout(()=>d.remove(),900)};d.onclick=off;setTimeout(off,matchMedia('(prefers-reduced-motion: reduce)').matches?1800:3900)}
 function mount(){
- C=window.INV;T=LANGS[C.lang]||LANGS.mr;const c=C.couple,main=C.events.find(e=>e.main)||C.events[C.events.length-1],M=pd(main.d,main.t);
+ C=window.INV;setT();const c=C.couple||{groom:C.solo.name,bride:''},main=C.events.find(e=>e.main)||C.events[C.events.length-1],M=pd(main.d,main.t);
+ // computer par: poori screen ka background
+ if(C.wide){const H=document.documentElement,w=document.createElement('div');w.id='wide';H.classList.add('bgd');H.classList.add('bgd');H.classList.add('bgd');H.style.setProperty('--w',`url(${C.wide}.webp)`);document.body.prepend(w);const q=matchMedia('(min-width:900px) and (min-aspect-ratio:1/1)'),f=()=>H.classList.toggle('wd',q.matches);f();q.addEventListener('change',f);
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('pointermove',e=>{if(e.pointerType!='mouse')return;w.style.setProperty('--px',((e.clientX/innerWidth-.5)*-22).toFixed(1)+'px');w.style.setProperty('--py',((e.clientY/innerHeight-.5)*-14).toFixed(1)+'px')},{passive:true})}
  const root=$('#inv');
  root.innerHTML=`
  <section class="sec rv" id="s-who">
@@ -69,7 +96,7 @@ function mount(){
   <h2 style="margin-top:10px">${esc(C.title||T.title)}</h2>${ORN}
   <p class="lead">${esc(C.invite||T.invite)}</p>
  </section>
- <section class="sec" id="s-pair">
+ ${C.solo?`<section class="sec rv" id="s-pair"><p class="kick">${esc(C.solo.kick||"")}</p><h2>${esc(C.solo.full||C.solo.name)}</h2>${ORN}${C.solo.photo?`<img class="solo" src="${esc(C.solo.photo)}" alt="">`:""}<p class="quote">${esc(C.solo.text||"")}</p></section>`:`<section class="sec" id="s-pair">
   <p class="kick rv">${T.pk}</p><h2 class="rv">${T.ph}</h2>${ORN}
   <div class="pair">
    <article class="pc rv"><div class="ph">${c.groomPhoto?`<img src="${esc(c.groomPhoto)}" alt="${esc(c.groom)}">`:AV('g')}</div><p class="role">${T.groom}</p><h3>${esc(c.groomFull||c.groom)}</h3><p class="par">${esc(c.groomP||'')}</p></article>
@@ -77,11 +104,11 @@ function mount(){
    <article class="pc rv"><div class="ph">${c.bridePhoto?`<img src="${esc(c.bridePhoto)}" alt="${esc(c.bride)}">`:AV('b')}</div><p class="role">${T.bride}</p><h3>${esc(c.brideFull||c.bride)}</h3><p class="par">${esc(c.brideP||'')}</p></article>
   </div>
   ${C.quote?`<p class="quote rv">${esc(C.quote)}</p>`:''}
- </section>
+ </section>`}
  <section class="sec rv" id="s-sc">
   <p class="kick">${T.sk}</p><h2>${T.sh}</h2>${ORN}
   <p class="sub">${T.ss}</p>
-  <div class="scr"><div class="scr-in"><span>${T.title}</span><b>${N(M.getDate())} ${T.mon[M.getMonth()]}</b><span>${N(M.getFullYear())} · ${T.days[M.getDay()]}</span></div><canvas aria-label="${T.sl}" role="button"></canvas></div>
+  <div class="scr"><div class="scr-in">${C.scr?`<span>${esc(C.scr[0])}</span><b>${esc(C.scr[1])}</b><span>${esc(C.scr[2])}</span>`:`<span>${T.title}</span><b>${N(M.getDate())} ${T.mon[M.getMonth()]}</b><span>${N(M.getFullYear())} · ${T.days[M.getDay()]}</span>`}</div><canvas aria-label="${T.sl}" role="button"></canvas></div>
  </section>
  <section class="sec rv" id="s-cd">
   <h2>${T.cd}</h2>${ORN}
@@ -94,6 +121,7 @@ function mount(){
   <div class="evs">${C.events.map((e,i)=>{const d=pd(e.d,e.t);return`<article class="ev rv" data-i="${i}"><span class="ic">${icon(e.k)}</span><div><p class="no">${T.en} ${N(String(i+1).padStart(2,'0'))}</p><h3>${esc(e.n)}</h3>${e.hi?`<p class="hi">${esc(e.hi)}</p>`:''}${e.desc?`<p class="desc">${esc(e.desc)}</p>`:''}<p class="when">${fd(d)} · ${ft(d)}</p><p class="where">${esc(e.v)}</p><div class="act"><a class="btn s" href="${map(e)}" target="_blank" rel="noopener">${T.map}</a><a class="btn o s" href="${cal(e,c)}" target="_blank" rel="noopener">${T.cal}</a></div></div></article>`}).join('')}</div>
  </section>
  ${C.photos&&C.photos.length?`<section class="sec" id="s-gal"><p class="kick rv">${T.gk}</p><h2 class="rv">${T.gh}</h2>${ORN}<div class="pol">${C.photos.map((p,i)=>`<button class="rv" style="--r:${[-4,3,-2,4,-3,2][i%6]}deg" data-src="${esc(p.src)}" aria-label="${T.gb(N(i+1))}"><img src="${esc(p.src)}" alt="${esc(p.alt||'')}" loading="lazy"><small>${esc(p.cap||'')}</small></button>`).join('')}</div></section>`:''}
+ ${C.extra||""}
  <section class="sec rv" id="s-rsvp">
   <h2>${T.rh}</h2>${ORN}
   <p class="sub">${T.rs}</p>
@@ -107,15 +135,15 @@ function mount(){
  </section>
  <footer class="end rv">
   ${ORN}<p class="dev" style="margin-top:16px">${esc(C.closing||T.close)}</p>
-  ${T.fk?`<p class="fk">${T.fk}</p>`:''}<p class="fam">${esc(C.family||'')}</p><p class="ty">${T.ty}</p><p class="tyn">${esc(c.groom)} <span>${T.and}</span> ${esc(c.bride)}</p>
-  <small>${C.demo?T.demo+'<br>':''}${T.by} <a href="${C.home||'index.html'}">InviteGhar</a></small>
+  ${T.fk?`<p class="fk">${T.fk}</p>`:''}<p class="fam">${esc(C.family||'')}</p><p class="ty">${T.ty}</p><p class="tyn">${esc(c.groom)}${c.bride?` <span>${T.and}</span> ${esc(c.bride)}`:""}</p>
+  <small>${C.demo?T.demo+'<br>':''}${T.by} <a href="${C.home||'index.html'}">InviteMahal</a></small>
  </footer>
  <div class="lb" id="lb" role="dialog" aria-label="Photo"><img alt=""><button aria-label="${T.shut}">×</button></div>
  <div class="ctl hide" id="ctl">
   <button id="b-mu" aria-pressed="true" aria-label="${T.music}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button>
   <button id="b-as" aria-pressed="false" aria-label="${T.scroll}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg></button>
  </div>`;
- if(C.demo){const d=document.createElement('p');d.className='demo';d.textContent=T.dig?'नमुना · InviteGhar':'Demo · InviteGhar';document.body.append(d)}
+ if(C.demo){const d=document.createElement('p');d.className='demo';d.textContent=T.dig?'नमुना · InviteMahal':window.INV.lang=='hi'?'नमूना · InviteMahal':'Demo · InviteMahal';document.body.append(d)}
  // countdown
  const tick=()=>{let s=Math.max(0,(M-Date.now())/1e3|0);$('#cd-d').textContent=N(s/86400|0);$('#cd-h').textContent=N((s%86400)/3600|0);$('#cd-m').textContent=N((s%3600)/60|0);$('#cd-s').textContent=N(s%60)};tick();setInterval(tick,1000);
  // reveal
@@ -133,7 +161,8 @@ function mount(){
  const upd=()=>{const n=$('#rs-n').value.trim(),ev=[...document.querySelectorAll('.chk input:checked')].map(x=>x.value).join(', ');
   $('#rs-y').href=wa(yes?T.my(n,c.groom,c.bride,N(cnt),ev):T.mn(n,c.groom,c.bride))};
  $('#rs').addEventListener('input',upd);$('#rs').addEventListener('change',upd);$('#rs').addEventListener('submit',e=>e.preventDefault());upd();
- scratch();petals();
+ if(guest&&$('#rs-n')){$('#rs-n').value=guest;upd()}
+ scratch();petals();naam();
  // music
  if(C.music){AUD=new Audio(C.music);AUD.loop=true;AUD.volume=.7;AUD.preload='auto'}
  $('#b-mu').onclick=()=>{if(!AUD)return;const on=AUD.paused;on?AUD.play().catch(()=>{}):AUD.pause();$('#b-mu').setAttribute('aria-pressed',on)};
@@ -148,6 +177,6 @@ function pause(){stop();clearTimeout(idleT);idleT=setTimeout(()=>{const f=docume
 function go(opt={}){ // called by intro after the opening moment (a user tap)
  document.documentElement.classList.add('opened');$('#ctl').classList.remove('hide');
  if(AUD){AUD.play().catch(()=>{});}
- if(opt.speed)SPEED=opt.speed;setTimeout(()=>start(),opt.delay??2200)}
-window.INVITE={mount,go,start,stop,set speed(v){SPEED=v}};
+ if(opt.speed)SPEED=opt.speed;clearTimeout(idleT);idleT=setTimeout(()=>start(),opt.delay??2200)}
+window.INVITE={mount,go,start,stop,burst,when:e=>{setT();const d=pd(e.d,e.t);return[fd(d),ft(d)]},wa:t=>`https://wa.me/${(window.INV.whatsapp||'').replace(/\D/g,'')}?text=${encodeURIComponent(t)}`,set speed(v){SPEED=v}};
 })();

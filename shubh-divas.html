@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<title>सिद्धार्थ आणि गौरी · एक दिवस लग्नाचा</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="सिद्धार्थ आणि गौरी यांच्या शुभविवाहाचे निमंत्रण. सकाळच्या हळदीपासून रात्रीच्या दिव्यांपर्यंत, एक दिवस लग्नाचा.">
+<meta name="theme-color" content="#2b2350">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Laila:wght@700&family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<style>
+:root{--bg:#fbf4e6;--ink:#33160c;--mut:#6d5040;--acc:#9a1f2b;--acc2:#a5650f;--card:#fffaf0;--line:#ecd7b2;--hf:"Laila",serif;--hw:700;--dev:"Tiro Devanagari Marathi",serif}
+html:not(.opened){overflow:hidden}
+.pol img{aspect-ratio:1}
+/* ---------- the day: one sticky stage, five times of day */
+#day{position:relative;height:calc(100svh*5.2);background:#17152f}
+.stick{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden}
+.cam{position:absolute;left:50%;top:50%;width:max(100vw,100svh*.5625);aspect-ratio:9/16;transform:translate(-50%,-50%);will-change:transform}
+.cam img{position:absolute;inset:0;width:100%;height:100%;opacity:0;will-change:opacity}
+.cam #i0,.cam #ip{opacity:1}
+.cam #ip{transition:opacity 4.2s ease}.opened .cam #ip{opacity:0}
+.cam .lt{mix-blend-mode:screen}
+.cam .lt i{position:absolute;inset:0;background-size:100% 100%;display:block;opacity:0}
+#sun{position:absolute;left:50%;top:0;width:46vmin;height:46vmin;margin:-23vmin;border-radius:50%;background:radial-gradient(#fffbe6 0 9%,#ffe9a8cc 13%,#ffcf6a55 30%,#0000 68%);mix-blend-mode:screen;opacity:0;pointer-events:none}
+canvas.px{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+/* words in the sky */
+.sc{position:absolute;z-index:3;left:0;right:0;top:0;height:39%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:max(30px,env(safe-area-inset-top)) 20px 0;opacity:0;visibility:hidden;color:#5d1420;will-change:opacity,transform}
+.sc .k{font:700 16px var(--bf);letter-spacing:.02em}
+.sc h2{font:700 clamp(42px,12.4vw,62px)/1.2 var(--hf)}
+.sc .d{font:700 18px/1.45 var(--bf);max-width:20em}.sc .l{font:400 19px/1.5 var(--dev);max-width:17em}
+.sc a{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:4px 20px;border-radius:99px;background:#8d1a27;color:#fff3da;font:700 16px var(--bf);text-decoration:none}
+.sc h2 small{display:block;font-size:.42em;line-height:1.3}
+.s2{color:#4d0e14}.s3{color:#fff4dc;text-shadow:0 2px 12px #7a1f1ccc}.s4{color:#fff0c9;text-shadow:0 2px 14px #050a24}
+.s3 a{background:#fff0c9;color:#7a1420;text-shadow:none}.s4 a{background:#ffd884;color:#2a1a05;text-shadow:none}
+/* clock of the day */
+.clk{position:absolute;z-index:4;left:50%;bottom:calc(58px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(56vw,250px);padding:8px 16px 10px;border-radius:18px;background:#1b1020b8;color:#ffecc4;text-align:center;font:700 17px var(--bf);opacity:0;transition:opacity 1s 3s;backdrop-filter:blur(5px)}
+.opened .clk{opacity:1}
+.clk u{display:block;position:relative;height:5px;margin-top:6px;border-radius:9px;background:linear-gradient(90deg,#f6c9b0,#ffe08a 25%,#ff9a48 55%,#d5495a 72%,#26346e);text-decoration:none}
+.clk u::after{content:"";position:absolute;left:calc(var(--p,0)*100%);top:50%;width:15px;height:15px;margin:-7.5px;border-radius:50%;background:#fff6d8;box-shadow:0 0 10px #ffd36a}
+/* opening */
+.ask{position:absolute;z-index:6;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;padding:15svh 24px 0;text-align:center;color:#ffeccb;transition:opacity .7s}
+.ask .g{font:400 18px var(--dev);color:#ffd9a0}.ask h1{font:700 clamp(40px,11.4vw,58px)/1.28 var(--hf);text-shadow:0 2px 20px #0e0c2a}
+.ask p{font:400 20px/1.55 var(--dev);max-width:16em}
+.ask button{position:absolute;bottom:17svh;min-height:62px;padding:10px 32px;border:0;border-radius:99px;background:linear-gradient(#ffe29a,#f2a33c);color:#4a1a06;font:700 22px var(--hf);cursor:pointer;box-shadow:0 0 0 8px #ffd98a33,0 10px 40px #ffb24f77;animation:pu 2.2s ease-in-out infinite}
+@keyframes pu{50%{box-shadow:0 0 0 18px #ffd98a14,0 10px 54px #ffb24faa}}
+.opened .ask{opacity:0;pointer-events:none}
+@media(min-aspect-ratio:3/4){.stick::before{content:"";position:absolute;inset:-40px;background:url(d-raat.webp) center/cover;filter:blur(36px) brightness(.5)}.win{position:absolute;left:50%;top:0;height:100%;width:56.25svh;transform:translateX(-50%);overflow:hidden}.cam{width:100%}.sc h2{font-size:6.6svh}}
+@media(max-aspect-ratio:3/4){.win{position:absolute;inset:0;overflow:hidden}}
+</style>
+<style>:root{--op:#1f1238}</style>
+</head>
+<body>
+<header id="day"><div class="stick" id="intro"><div class="win">
+  <div class="cam" id="cam" aria-hidden="true">
+    <img id="i0" src="d-subah.webp" alt=""><img id="i1" src="d-haldi.webp" alt=""><img id="i2" src="d-varat.webp" alt=""><img id="i3" src="d-lagna.webp" alt=""><img id="i4" src="d-raat.webp" alt="">
+    <img id="l2" class="lt" src="d-maal.webp" alt=""><img id="l4" class="lt" src="d-diye.webp" alt=""><img id="ip" src="d-pahat.webp" alt="">
+  </div>
+  <div id="sun" aria-hidden="true"></div>
+  <canvas class="px" aria-hidden="true"></canvas>
+  <section class="sc s0"><p class="k">॥ शुभविवाह ॥</p><h2>सिद्धार्थ<small>आणि</small>गौरी</h2><p class="d">रविवार, २५ एप्रिल २०२७ · वाई</p></section>
+  <section class="sc s1"><p class="k">सकाळी ९:३० वाजता</p><h2>हळद</h2><p class="l">पिवळ्या रंगात रंगलेली सकाळ</p><a data-ev="0" target="_blank" rel="noopener">मार्ग पाहा</a></section>
+  <section class="sc s2"><p class="k">दुपारी ३:३० वाजता</p><h2>वरात</h2><p class="l">ढोल-ताशांच्या गजरात नवरदेव निघाले</p><a data-ev="1" target="_blank" rel="noopener">मार्ग पाहा</a></section>
+  <section class="sc s3"><p class="k">सायंकाळी ६:४५ · गोरज मुहूर्त</p><h2>लग्न सोहळा</h2><p class="l">सूर्य साक्षीला, सनई अंगणात</p><a data-ev="2" target="_blank" rel="noopener">मार्ग पाहा</a></section>
+  <section class="sc s4"><p class="k">रात्री ८:३० वाजता</p><h2>स्वागत समारंभ</h2><p class="l">हजार दिवे, आणि तुमचे आशीर्वाद</p><a data-ev="3" target="_blank" rel="noopener">मार्ग पाहा</a></section>
+  <div class="clk" aria-hidden="true"><span id="tm">सकाळी ६:००</span><u id="bar"></u></div>
+  <div class="ask"><p class="g">॥ श्री गणेशाय नमः ॥</p><h1>एक दिवस<br>लग्नाचा</h1><p>पहाट झाली आहे.<br>सूर्य तुमची वाट पाहतोय.</p><button id="tap">सूर्योदय करा</button></div>
+</div></div></header>
+<main id="inv"></main>
+<script src="inv.js"></script>
+<script>
+window.INV={wide:'w-divas',
+ demo:true,home:'index.html',lang:'mr',
+ whatsapp:'',             // ghar walon ka number: 91 + number
+ music:'divas.mp3',
+ blessing:'॥ श्री कुलस्वामिनी प्रसन्न ॥',title:'आग्रहाचे निमंत्रण',
+ invite:'आमच्या वाड्यात एक खास दिवस उजाडणार आहे. सकाळच्या हळदीपासून रात्रीच्या दिव्यांपर्यंत, या दिवसाचा प्रत्येक क्षण आपल्यासोबत साजरा करायचा आहे. सहकुटुंब, सहपरिवार अवश्य या.',
+ couple:{groom:'सिद्धार्थ',groomFull:'चि. सिद्धार्थ',groomP:'सौ. मंजिरी व श्री. अरुण देशमुख यांचे चिरंजीव',groomPhoto:'q-var.webp',bride:'गौरी',brideFull:'चि.सौ.कां. गौरी',brideP:'सौ. स्नेहल व श्री. विवेक कदम यांची कन्या',bridePhoto:'q-vadhu.webp'},
+ quote:'एक दिवस, एक वाडा, आणि आयुष्यभराची सोबत.',
+ events:[
+  {k:'haldi',n:'हळद',desc:'हळदीचा रंग आणि घरभर हसू.',d:'2027-04-25',t:'09:30',v:'देशमुख वाडा, वाई'},
+  {k:'varat',n:'वरात',desc:'ढोल-ताशा आणि घोडीवर नवरदेव. नाचायला या!',d:'2027-04-25',t:'15:30',v:'गणपती घाट ते देशमुख वाडा, वाई',map:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('गणपती घाट, वाई')},
+  {k:'shaadi',n:'लग्न सोहळा',desc:'गोरज मुहूर्तावर अंतरपाट, मंगलाष्टका आणि सप्तपदी.',d:'2027-04-25',t:'18:45',v:'देशमुख वाडा, वाई',main:true},
+  {k:'reception',n:'स्वागत समारंभ',desc:'दिव्यांच्या प्रकाशात स्नेहभोजन.',d:'2027-04-25',t:'20:30',v:'देशमुख वाडा, वाई'}],
+ photos:[{src:'q-haldi.webp',cap:'हळद'},{src:'q-varat.webp',cap:'वरात'},{src:'q-lagna.webp',cap:'लग्न'},{src:'q-raat.webp',cap:'कायम सोबत'}],
+ family:'देशमुख आणि कदम परिवार'
+};
+INVITE.mount();
+(()=>{
+const $=i=>document.getElementById(i),R=document.documentElement,day=$('day'),stick=$('intro'),im=[0,1,2,3,4].map(i=>$('i'+i)),sc=[...document.querySelectorAll('.sc')],cam=$('cam'),sun=$('sun'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('[data-ev]').forEach(a=>{const e=INV.events[a.dataset.ev];a.href=e.map||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.v)});
+const dv=n=>String(n).replace(/\d/g,d=>'०१२३४५६७८९'[d]),mix=(a,b,t)=>a+(b-a)*t,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+const T=[6,9.5,15.5,18.75,20.5];let s=0,last=-1,lit=0;
+function clock(){const i=Math.min(3,s|0),h=mix(T[i],T[i+1],s-i),H=h|0,m=((h-H)*60/5|0)*5,part=H<12?'सकाळी':H<16?'दुपारी':H<20?'सायंकाळी':'रात्री';$('tm').textContent=`${part} ${dv(H%12||12)}:${dv(String(m).padStart(2,'0'))}`;$('bar').style.setProperty('--p',((h-6)/14.5).toFixed(3))}
+function frame(){const max=day.offsetHeight-innerHeight;s=cl(scrollY/max)*4;if(Math.abs(s-last)>.0008){last=s;
+  for(let i=1;i<5;i++)im[i].style.opacity=sm(i-.62,i-.36,s);
+  const open=R.classList.contains('opened');sc.forEach((e,i)=>{const o=open?1-sm(.22,.37,Math.abs(s-i)):0;e.style.opacity=o;e.style.visibility=o>.01?'visible':'hidden';e.style.transform=calm?'':`translateY(${(i-s)*46}px)`});
+  if(!calm){const z=1.03+.045*(1-Math.cos(s*Math.PI*2))/2+.012*s;cam.style.transform=`translate(-50%,-50%) translateY(${(-(s-2)*.35).toFixed(2)}%) scale(${z.toFixed(4)})`}
+  const day_=cl(s/3.1),x=mix(18,84,day_),y=34-26*Math.sin(day_*Math.PI);sun.style.left=x+'%';sun.style.top=y+'%';sun.style.opacity=s>3.2?0:(1-sm(2.6,3.2,s))*(.85-.5*sm(1.3,1.8,s)*(1-sm(2.2,2.6,s)));clock()}
+ lit=(1-sm(.35,.62,Math.abs(s-2)))*1;requestAnimationFrame(frame)}
+/* lamps breathe */
+if(!calm)setInterval(()=>{$('l2').style.opacity=lit*(.45+Math.random()*.4);$('l4').style.opacity=sm(3.4,3.8,s)*(.55+Math.random()*.45)},150);else{$('l4').style.opacity=0}
+$('l2').style.transition=$('l4').style.transition='opacity .16s linear';
+/* what floats in the air changes with the hour */
+const cv=document.querySelector('.px'),g=cv.getContext('2d');let W,H,D;const size=()=>{D=Math.min(2,devicePixelRatio||1);const b=cv.getBoundingClientRect();W=cv.width=b.width*D;H=cv.height=b.height*D};size();addEventListener('resize',size);
+const KIND=[{n:7,c:['#fff6d8'],k:'mote'},{n:30,c:['#ffc414','#ff9d1e','#ffe07a'],k:'petal'},{n:42,c:['#e2354f','#ffb02e','#fff0c9','#ff7a2e'],k:'petal'},{n:64,c:['#fff3cf','#ffdf8c','#e2354f'],k:'rice'},{n:15,c:['#ffb24f'],k:'lamp'}];
+const mk=(q,first)=>{const up=q.k=='lamp'||q.k=='mote';return{q,x:Math.random()*W,y:first?Math.random()*H:up?H*.75:-20*D,v:(q.k=='lamp'?-(10+Math.random()*14):q.k=='mote'?-(6+Math.random()*8):q.k=='rice'?120+Math.random()*130:34+Math.random()*46)*D,z:(.6+Math.random()*.8)*D,r:Math.random()*6,w:Math.random()*6,c:q.c[Math.random()*q.c.length|0],a:0}};
+let P=[],t0=0;function air(t){const dt=Math.min(.05,(t-(t0||t))/1e3);t0=t;requestAnimationFrame(air);if(scrollY>day.offsetHeight||!R.classList.contains('opened'))return;g.clearRect(0,0,W,H);const now=KIND[Math.round(s)];
+ if(P.filter(p=>p.q==now).length<now.n&&Math.random()<.5)P.push(mk(now,now.k=='mote'||now.k=='lamp'));
+ P=P.filter(p=>{const on=p.q==now;p.a=cl(p.a+(on?dt*1.2:-dt*1.1));if(!on&&p.a<=0)return 0;p.y+=p.v*dt;p.w+=dt*1.4;p.r+=dt*1.8;p.x+=Math.sin(p.w)*(p.q.k=='rice'?6:16)*D*dt;if(p.y>H+30*D||p.y<-60*D)return 0;
+  g.save();g.globalAlpha=p.a;g.translate(p.x,p.y);
+  if(p.q.k=='petal'){g.rotate(p.r);g.scale(1,Math.abs(Math.cos(p.r*.7))*.7+.3);g.fillStyle=p.c;g.beginPath();g.ellipse(0,0,4.2*p.z,8*p.z,0,0,7);g.fill()}
+  else if(p.q.k=='rice'){g.rotate(p.r*2);g.fillStyle=p.c;g.beginPath();g.ellipse(0,0,1.7*p.z,4.8*p.z,0,0,7);g.fill()}
+  else if(p.q.k=='mote'){g.globalAlpha=p.a*.5;g.fillStyle=p.c;g.beginPath();g.arc(0,0,2.2*p.z,0,7);g.fill()}
+  else{const q=9*p.z,f=.85+.15*Math.sin(p.w*5),G=g.createRadialGradient(0,q*.3,0,0,q*.3,q*4.4);G.addColorStop(0,`rgba(255,170,70,${.55*f})`);G.addColorStop(1,'rgba(255,140,40,0)');g.fillStyle=G;g.beginPath();g.arc(0,q*.3,q*4.4,0,7);g.fill();const L=g.createLinearGradient(0,-q,0,q);L.addColorStop(0,'#ff8a2e');L.addColorStop(1,'#ffe7a0');g.fillStyle=L;g.beginPath();g.moveTo(-q*.62,q);g.quadraticCurveTo(-q*1.05,-q*.4,-q*.5,-q);g.lineTo(q*.5,-q);g.quadraticCurveTo(q*1.05,-q*.4,q*.62,q);g.closePath();g.fill()}
+  g.restore();return 1})}
+frame();if(!calm)requestAnimationFrame(air);
+$('tap').onclick=()=>{scrollTo(0,0);INVITE.go({delay:5600,speed:120});last=-1};
+})();
+</script>
+<script src="raksha.js" defer></script>
+</body>
+</html>

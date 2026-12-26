@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<title>सिद्धार्थ आणि गौरी · शुभविवाह</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="सिद्धार्थ आणि गौरी यांच्या शुभविवाहाचे निमंत्रण. दार वाजवा, आत लग्नघर तुमची वाट पाहत आहे.">
+<meta name="theme-color" content="#24081c">
+<link rel="preload" as="image" href="h-dwar.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Laila:wght@700&family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<style>
+:root{--bg:#fcf4e6;--ink:#33160c;--mut:#6d5040;--acc:#8d1230;--acc2:#a5650f;--card:#fffaf0;--line:#ecd7b2;--hf:"Laila",serif;--hw:700;--dev:"Tiro Devanagari Marathi",serif}
+html:not(.opened){overflow:hidden}html{background:#24081c}
+.pol img{aspect-ratio:1}
+/* scenes stack over each other while you scroll */
+.sc{position:sticky;top:0;height:100svh;min-height:540px;overflow:hidden;background:#1b0616;isolation:isolate}
+#show{position:relative}
+.sc::before{content:"";position:absolute;inset:-40px;background:var(--i) 50% 60%/cover;filter:blur(34px) brightness(.5)}
+.win{position:absolute;inset:0;overflow:hidden;transform-origin:50% 40%;will-change:transform}
+@media(min-aspect-ratio:3/4){.win{left:50%;right:auto;width:60svh;margin-left:-30svh}}
+.win img{position:absolute;left:-4%;top:-3%;width:108%;height:106%;max-width:none;object-fit:cover;object-position:50% 100%}
+.win .b{animation:cb 16s ease-in-out infinite alternate}.win .p{animation:cp 16s ease-in-out infinite alternate;transform-origin:50% 100%}
+@keyframes cb{from{transform:translateX(7px) scale(1)}to{transform:translateX(-7px) scale(1.045)}}
+@keyframes cp{from{transform:translateX(-7px) scale(1.004)}to{transform:translateX(8px) scale(1.062)}}
+.sc:not(.on) img{animation-play-state:paused}
+.win::after{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(var(--s),#0000 46%),linear-gradient(#0000 78%,#1b0616b0);pointer-events:none}
+.dk{--s:#1d0a22cc;color:#fff6e2}.lt{--s:#fff4dee6;color:#46150f}.wm{--s:#ffd9a8cc;color:#3f0d10}
+.tx{position:absolute;z-index:3;left:0;right:0;top:max(7svh,44px);padding:0 16px;text-align:center}
+.tx>*{opacity:0;transform:translateY(26px);filter:blur(7px);transition:opacity .8s,transform .9s cubic-bezier(.2,.7,.2,1),filter .8s;transition-delay:calc(var(--n)*.15s)}.on .tx>*{opacity:1;transform:none;filter:none}
+.tx h2{font:700 clamp(48px,min(14.5vw,9.2svh),82px)/1.3 var(--hf)}.tx h3{font:700 clamp(33px,min(10vw,6.2svh),54px)/1.35 var(--hf)}
+.dk h2,.dk h3{background:linear-gradient(105deg,#ffdf95 0 38%,#fffdf0 50%,#ffdf95 62% 100%) 100% 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 9px #12030cbb)}
+.on.dk .tx h2,.on.dk .tx h3{filter:drop-shadow(0 2px 9px #12030cbb);animation:sona 6s ease-in-out 1s infinite}@keyframes sona{0%,40%{background-position:100% 0}85%,100%{background-position:0 0}}
+.lt h2,.wm h2{color:#8d1230;text-shadow:0 0 18px #fff6}
+.tx .o{width:150px;height:14px;margin:4px auto 8px;display:block;color:#a3701c}.dk .o{color:#ffd884}
+.tx .t{font:700 clamp(18px,5vw,23px)/1.5 var(--bf)}.tx .v{font:600 clamp(16px,4.3vw,19px)/1.5 var(--bf)}.tx .g{font:400 18px/1.5 var(--dev)}.dk .t,.dk .v,.dk .g{text-shadow:0 1px 9px #12030c}
+.tx a{display:inline-flex;align-items:center;min-height:44px;margin-top:9px;padding:4px 20px;border-radius:99px;background:#8d1230;color:#fff3da;font:700 16px var(--bf);text-decoration:none}.dk a{background:#ffd884;color:#2a1206}
+#air{position:fixed;z-index:4;inset:0;width:100%;height:100%;pointer-events:none}
+/* door */
+#dw{position:fixed;z-index:20;inset:0;perspective:1500px;overflow:hidden}
+#dw .d{position:absolute;top:0;bottom:0;width:50.1%;overflow:hidden;background:#3a1512;transform-origin:0 50%;transition:transform 2.6s cubic-bezier(.6,.02,.18,1);backface-visibility:hidden;box-shadow:0 0 80px #000}
+#dw .d img{position:absolute;top:0;height:100%;width:200%;max-width:none;object-fit:cover}#dw .l{left:0}#dw .l img{left:0}#dw .r{right:0;transform-origin:100% 50%}#dw .r img{right:0}
+#dw .d::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000 60%,#ffcf7477)}#dw .r::after{transform:scaleX(-1)}
+#dw.knock .d{animation:kh .34s 2}@keyframes kh{25%{transform:translateX(-2px) rotateY(.5deg)}60%{transform:translateX(2px)}}
+#dw.go .l{transform:rotateY(-98deg)}#dw.go .r{transform:rotateY(98deg)}
+#dw .sm{position:absolute;left:50%;top:-10%;width:70vw;height:120%;margin-left:-35vw;background:radial-gradient(closest-side,#fff2c4,#ffc75a88 38%,#ffb03a00);mix-blend-mode:screen;transform:scaleX(.05);opacity:.85;transition:transform 1.8s ease-out,opacity 1.9s ease .6s;pointer-events:none}#dw.go .sm{transform:scaleX(1.9);opacity:0}
+#dw .ask{position:absolute;z-index:2;left:0;right:0;bottom:max(9svh,54px);text-align:center;color:#ffeccb;transition:opacity .4s}
+#dw .ask p{font:400 20px/1.5 var(--dev);text-shadow:0 1px 8px #000,0 0 22px #000}
+#dw button{margin-top:12px;min-height:62px;padding:10px 34px;border:0;border-radius:99px;background:linear-gradient(#ffe7a8,#f0a63e);color:#4a1206;font:700 23px var(--hf);cursor:pointer;box-shadow:0 8px 30px #0009;animation:pu 2.1s ease-in-out infinite}@keyframes pu{50%{box-shadow:0 0 0 14px #ffd98a30,0 8px 34px #000a}}
+#dw .hd{position:absolute;z-index:2;left:0;right:0;top:max(13svh,86px);text-align:center;font:400 25px var(--dev);color:#ffe9b8;text-shadow:0 1px 8px #000,0 0 24px #000;transition:opacity .4s}
+#dw::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(#14040af0,#14040ab0 20%,#14040a00 38%,#14040a00 54%,#14040ac8 74%,#14040af5);transition:opacity .4s}#dw.knock::after,#dw.knock .ask,#dw.knock .hd{opacity:0}#dw.gone{display:none}
+/* the last scene: guests float a lamp */
+#end .tx{top:max(6svh,40px)}#dv{position:absolute;z-index:5;left:50%;bottom:max(12svh,92px);transform:translateX(-50%);min-height:56px;padding:8px 28px;border:0;border-radius:99px;background:linear-gradient(#ffe7a8,#f0a63e);color:#4a1206;font:700 20px var(--hf);cursor:pointer;box-shadow:0 8px 30px #000a;white-space:nowrap}
+.diya{position:absolute;z-index:4;left:64%;bottom:14%;width:52px;pointer-events:none;animation:beh 13s linear forwards}@keyframes beh{0%{transform:translate(-40px,30px) scale(.5);opacity:0}7%{transform:translate(0,0) scale(1);opacity:1}85%{opacity:1}100%{transform:translate(var(--dx),-33svh) scale(.16);opacity:0}}
+.diya::before{content:"";position:absolute;left:50%;top:0;width:130px;height:130px;margin:-60px -65px;background:radial-gradient(closest-side,#ffc75a99,#ffb03a00);animation:fl .5s ease-in-out infinite alternate}@keyframes fl{to{transform:scale(1.14);opacity:.8}}
+@media(prefers-reduced-motion:reduce){.tx>*{transition:none;filter:none;transform:none}.win img{animation:none!important}}
+</style>
+<style>:root{--op:#2b0a1c}</style>
+</head>
+<body>
+<div id="dw"><div class="d l"><img src="h-dwar.webp" alt=""></div><div class="d r"><img src="h-dwar.webp" alt=""></div><div class="sm"></div>
+ <p class="hd">॥ श्री गणेशाय नमः ॥</p><div class="ask"><p>आत लग्नघर सजले आहे,<br>तुमचीच वाट पाहत आहोत.</p><button id="tap">दार वाजवा</button></div></div>
+<div id="show"></div>
+<canvas id="air" aria-hidden="true"></canvas>
+<main id="inv" style="position:relative;z-index:2;background:var(--bg)"></main>
+<section class="sc dk" id="end" data-k="lamp" style="--i:url(l-ghat-b.webp);position:relative;z-index:2"><div class="win"><img class="b" src="l-ghat-b.webp" alt="" loading="lazy"><img class="p" src="l-ghat-p.webp" alt="नदीच्या घाटावर दिवा सोडणारे वधू आणि वर" loading="lazy">
+ <div class="tx"><h3 style="--n:0">तुमचा आशीर्वाद,<br>एक दिवा</h3><p class="g" style="--n:2">नदीत दिवा सोडा आणि<br>नवदांपत्याला आशीर्वाद द्या</p></div><button id="dv">दिवा सोडा</button></div></section>
+<script src="inv.js"></script>
+<script>
+window.INV={wide:'w-mr',
+ demo:true,home:'index.html',lang:'mr',
+ whatsapp:'',             // ghar walon ka number: 91 + number
+ music:'wada.mp3',
+ blessing:'॥ श्री कुलस्वामिनी प्रसन्न ॥',title:'आग्रहाचे निमंत्रण',
+ invite:'दोन घरे जोडणारा हा मंगल सोहळा आपल्या उपस्थितीशिवाय अपूर्ण आहे. सहकुटुंब, सहपरिवार येऊन वधू-वरांस शुभाशीर्वाद द्यावेत, ही नम्र विनंती.',
+ couple:{groom:'सिद्धार्थ',groomFull:'चि. सिद्धार्थ',groomP:'सौ. मंजिरी व श्री. अरुण देशमुख यांचे चिरंजीव',groomPhoto:'q-var.webp',bride:'गौरी',brideFull:'चि.सौ.कां. गौरी',brideP:'सौ. स्नेहल व श्री. विवेक कदम यांची कन्या',bridePhoto:'q-vadhu.webp'},
+ quote:'दोन मने, एक प्रवास.',
+ events:[
+  {k:'haldi',n:'हळद',desc:'हळदीचा रंग आणि घरभर हसू.',d:'2027-04-25',t:'09:30',v:'देशमुख वाडा, वाई'},
+  {k:'varat',n:'वरात',desc:'ढोल-ताशा आणि घोडीवर नवरदेव. नाचायला या!',d:'2027-04-25',t:'15:30',v:'गणपती घाट ते देशमुख वाडा, वाई',map:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('गणपती घाट, वाई')},
+  {k:'shaadi',n:'लग्न सोहळा',desc:'गोरज मुहूर्तावर अंतरपाट, मंगलाष्टका आणि सप्तपदी.',d:'2027-04-25',t:'18:45',v:'देशमुख वाडा, वाई',main:true},
+  {k:'reception',n:'स्वागत समारंभ',desc:'दिव्यांच्या प्रकाशात स्नेहभोजन.',d:'2027-04-25',t:'20:30',v:'देशमुख वाडा, वाई'}],
+ photos:[{src:'q-haldi.webp',cap:'हळद'},{src:'q-varat.webp',cap:'वरात'},{src:'q-lagna.webp',cap:'लग्न'},{src:'q-raat.webp',cap:'कायम सोबत'}],
+ family:'देशमुख आणि कदम परिवार'
+};
+/* scenes: b = painting, p = people in front, c = dk/lt/wm (akshar ka rang), k = hawa mein kya */
+const E=INV.events,mp=e=>e.map||'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.v);
+const SC=[
+ {b:'h-aangan-m.webp',c:'dk',k:'lamp',h:[['p.g',INV.blessing],['h2','शुभविवाह'],['o'],['p.t','सप्रेम निमंत्रण']],y:'13svh'},
+ {b:'l-phere-b.webp',p:'l-phere-p.webp',c:'dk',k:'petal',h:[['h3',INV.couple.groomFull],['p.v',INV.couple.groomP],['p.g','आणि'],['h3',INV.couple.brideFull],['p.v',INV.couple.brideP]],y:'5svh'},
+ {b:'l-haldi-b.webp',p:'l-haldi-p.webp',c:'lt',k:'haldi',e:0,h:[['h2',E[0].n],['o'],['p.t','रविवार, २५ एप्रिल २०२७'],['p.t','सकाळी ९:३० वाजता'],['p.v',E[0].v]]},
+ {b:'d-varat.webp',c:'wm',k:'petal',e:1,h:[['h2',E[1].n],['o'],['p.t','दुपारी ३:३० वाजता'],['p.v',E[1].v]]},
+ {b:'j-varmala.webp',c:'lt',k:'rice',e:2,h:[['h2',E[2].n],['p.t','गोरज मुहूर्त · सायं. ६:४५'],['p.v',E[2].v]],y:'4svh'},
+ {b:'l-raat-b.webp',p:'l-raat-p.webp',c:'dk',k:'lamp',e:3,h:[['h2',E[3].n],['o'],['p.t','रात्री ८:३० वाजता'],['p.v',E[3].v]]}];
+document.getElementById('show').innerHTML=SC.map((s,i)=>{let n=0;return`<section class="sc ${s.c}" data-k="${s.k}" style="--i:url(${s.b})"><div class="win"><img class="b" src="${s.b}" alt="" ${i>1?'loading="lazy"':''}>${s.p?`<img class="p" src="${s.p}" alt="" ${i>1?'loading="lazy"':''}>`:''}<div class="tx" ${s.y?`style="top:max(${s.y},38px)"`:''}>${s.h.map(([t,x])=>{const[a,c]=t.split('.');n++;return t=='o'?`<svg class="o" style="--n:${n}" viewBox="0 0 150 14" fill="currentColor" stroke="currentColor"><path d="M4 7H58M92 7H146" fill="none" stroke-width="1.6"/><path d="M75 0 82 7 75 14 68 7Z"/></svg>`:`<${a} style="--n:${n}" ${c?`class="${c}"`:''}>${x}</${a}>`}).join('')}${s.e!=null?`<div style="--n:${n+1}"><a href="${mp(E[s.e])}" target="_blank" rel="noopener">मार्ग पाहा</a></div>`:''}</div></div></section>`}).join('');
+INVITE.mount();
+(()=>{const $=i=>document.getElementById(i),R=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches,all=[...document.querySelectorAll('.sc')],show=[...$('show').children],dw=$('dw');
+let cur=null;function scan(){const vh=innerHeight;let best=null;all.forEach((e,i)=>{const r=e.getBoundingClientRect(),si=show.indexOf(e),nx=si>=0?show[si+1]:null,cover=nx?Math.max(0,Math.min(1,1-nx.getBoundingClientRect().top/vh)):0,vis=r.top<vh*.55&&r.bottom>vh*.4&&cover<.55;if(vis)best=e;if(R.classList.contains('opened'))e.classList.toggle('on',vis);if(!calm&&show.includes(e))e.firstChild.style.transform=cover?`scale(${(1-cover*.09).toFixed(3)})`:'';e.firstChild.style.filter=cover?`brightness(${(1-cover*.45).toFixed(2)})`:''});cur=best}
+let q=0;addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(()=>{q=0;scan()})},{passive:true});addEventListener('resize',scan);
+/* knock, knock */
+const snd=new Audio('dwar.mp3');snd.preload='auto';snd.volume=.75;let once=0;
+$('tap').onclick=()=>{if(once)return;once=1;scrollTo(0,0);snd.play().catch(()=>{});dw.classList.add('knock');setTimeout(()=>{dw.classList.add('go');INVITE.go({delay:6200,speed:118})},calm?0:900);setTimeout(scan,calm?50:2000);setTimeout(()=>dw.classList.add('gone'),calm?80:3700)};
+$('dv').onclick=()=>{const d=document.createElement('div');d.className='diya';d.style.setProperty('--dx',(20+Math.random()*70)+'px');d.innerHTML='<svg viewBox="0 0 52 40"><path d="M26 2c5 6 7 10 7 14a7 7 0 0 1-14 0c0-4 2-8 7-14Z" fill="#ffd257"/><path d="M26 9c2 3 3 5 3 7a3 3 0 0 1-6 0c0-2 1-4 3-7Z" fill="#fff8d8"/><path d="M3 22h46c-2 11-11 16-23 16S5 33 3 22Z" fill="#c4622a"/><path d="M3 22h46l-2 5H5Z" fill="#e88a44"/></svg>';$('end').firstChild.append(d);setTimeout(()=>d.remove(),13200);$('dv').textContent='आशीर्वाद पोहोचला! आणखी एक?'};
+if(calm)return;
+/* air: one canvas for the whole page */
+const c=$('air'),g=c.getContext('2d');let W,H,D,P=[],t0=0;const size=()=>{D=Math.min(1.75,devicePixelRatio||1);W=c.width=innerWidth*D;H=c.height=innerHeight*D};size();addEventListener('resize',size);
+const K={petal:[20,['#e2354f','#ffb02e','#fff0c9','#ff7a2e']],haldi:[26,['#ffc414','#ff9d1e','#ffe07a','#fff2b0']],rice:[46,['#fff3cf','#ffdf8c','#e2354f','#ffffff']],lamp:[9,['#ffb24f']]},R2=(a,b)=>a+Math.random()*(b-a);
+const mk=(k,b)=>({k,x:R2(0,W),y:k=='lamp'?H*R2(.45,.75):b!=null?b:-20*D,v:(k=='lamp'?-R2(12,26):k=='rice'?R2(120,240):R2(36,86))*D,z:R2(.7,1.4)*D,w:R2(0,6),r:R2(0,6),c:K[k][1][R2(0,K[k][1].length)|0],a:0});
+function tick(t){requestAnimationFrame(tick);const dt=Math.min(.05,(t-(t0||t))/1e3);t0=t;const k=cur&&R.classList.contains('opened')?cur.dataset.k:'';if(!k&&!P.length)return;g.clearRect(0,0,W,H);if(k&&P.filter(p=>p.k==k).length<K[k][0]*Math.min(1.3,W/D/420)&&Math.random()<(k=='rice'?.3:k=='lamp'?.12:.13))P.push(mk(k));
+ P=P.filter(p=>{const on=p.k==k;p.a=Math.max(0,Math.min(1,p.a+(on?dt*1.3:-dt*1.8)));if(!on&&p.a<=0)return 0;p.y+=p.v*dt;p.w+=dt*1.4;p.r+=dt*1.9;p.x+=Math.sin(p.w)*(p.k=='rice'?6:16)*D*dt;if(p.y>H+30*D||p.y<-60*D)return 0;
+  if(p.k=='lamp'){const s=8.5*p.z,f=.85+.15*Math.sin(p.w*5),a=p.a*Math.min(1,p.y/(120*D));g.globalAlpha=Math.max(0,a);const G=g.createRadialGradient(p.x,p.y,0,p.x,p.y,s*4.2);G.addColorStop(0,`rgba(255,180,80,${.55*f})`);G.addColorStop(1,'rgba(255,140,40,0)');g.fillStyle=G;g.fillRect(p.x-s*4.2,p.y-s*4.2,s*8.4,s*8.4);const L=g.createLinearGradient(0,p.y-s,0,p.y+s);L.addColorStop(0,'#ff8f3a');L.addColorStop(1,'#fff0b0');g.fillStyle=L;g.beginPath();g.moveTo(p.x-s*.6,p.y+s);g.quadraticCurveTo(p.x-s,p.y-s*.4,p.x-s*.5,p.y-s);g.lineTo(p.x+s*.5,p.y-s);g.quadraticCurveTo(p.x+s,p.y-s*.4,p.x+s*.6,p.y+s);g.fill();return 1}
+  g.save();g.globalAlpha=p.a*Math.min(.95,.22+Math.max(0,p.y/H-.12)*2.1);g.translate(p.x,p.y);g.rotate(p.r);g.scale(1,Math.abs(Math.cos(p.r*.7))*.7+.3);g.fillStyle=p.c;g.beginPath();p.k=='rice'?g.ellipse(0,0,1.7*p.z,4.8*p.z,0,0,7):g.ellipse(0,0,3.3*p.z,6.4*p.z,0,0,7);g.fill();g.restore();return 1});g.globalAlpha=1}
+requestAnimationFrame(tick);
+})();
+</script>
+<script src="raksha.js" defer></script>
+</body>
+</html>

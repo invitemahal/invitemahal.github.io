@@ -41,6 +41,7 @@ body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.or
 @keyframes bob{50%{transform:translateY(6px) rotate(45deg)}}
 @media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(g-inside.webp) center/cover;filter:blur(34px) brightness(.55)}#intro::after{content:"";position:absolute;inset:0;z-index:0}.stage{width:calc(100svh*.5625)}#intro .clip{overflow:hidden}}
 </style>
+<style>:root{--op:#3a0f0a}</style>
 </head>
 <body>
 <header id="intro">
@@ -62,7 +63,7 @@ body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.or
 <main id="inv"></main>
 <script src="inv.js"></script>
 <script>
-window.INV={
+window.INV={wide:'w-ganesh',
  demo:true, home:'index.html',
  whatsapp:'',             // ghar walon ka number: 91 + number
  music:'ganesh.mp3',
@@ -85,5 +86,6 @@ INVITE.mount();
 const tap=document.getElementById('tap');
 tap.onclick=()=>{document.documentElement.classList.add('opened');INVITE.go({delay:7500,speed:105})};
 </script>
+<script src="raksha.js" defer></script>
 </body>
 </html>

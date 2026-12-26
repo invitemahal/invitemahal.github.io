@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<title>Vihaan ka Pehla Birthday</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Vihaan ek saal ka ho gaya. Phook maaro aur party shuru karo.">
+<meta name="theme-color" content="#1b0e2e">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<link rel="stylesheet" href="mahal.css">
+<style>:root{--op:#1b0e2e;--bg:#fff6fb;--ink:#3b2150;--mut:#71598a;--acc:#c12f74;--acc2:#7a56d6;--card:#fff;--line:#eed9ee;--hf:"Baloo 2",sans-serif;--hw:800;--dev:"Baloo 2",sans-serif}</style>
+</head>
+<body>
+<script src="inv.js"></script>
+<script src="x.js"></script>
+<script src="mahal.js"></script>
+<script>
+/* Yahan se naam, tareekh, jagah aur WhatsApp number badlo */
+window.INV={wide:'w-bd1',demo:true,
+ home:"index.html",
+ lang:"hl",
+ whatsapp:"",
+ music:"m-bday.mp3",
+ title:"Pehla Birthday",
+ blessing:"365 din ki shararat",
+ invite:"Pehla daant, pehla kadam, pehla \"mamma\". Ab pehli party! Apni sabse badi muskaan lekar aana.",
+ solo:{name:"Vihaan",
+ full:"Vihaan",
+ kick:"Aaj ka hero",
+ photo:"x-bd1-2.webp",
+ text:"Umar: ek saal. Kaam: sabko naach nachana."},
+ events:[{k:"puja",
+ n:"Cake Cutting",
+ desc:"Cake chhota hero kaatega, khayenge hum sab.",
+ d:"2027-03-06",
+ t:"17:30",
+ v:"Sharma Residence, Indore",
+ main:true},{k:"sangeet",
+ n:"Magic Show aur Games",
+ desc:"Jaadugar, bubble machine aur return gifts.",
+ d:"2027-03-06",
+ t:"18:15",
+ v:"Sharma Residence, Indore"},{k:"reception",
+ n:"Dinner",
+ desc:"Bachchon ka alag counter, bado ka alag.",
+ d:"2027-03-06",
+ t:"20:00",
+ v:"Sharma Residence, Indore"}],
+ photos:[{src:"x-bd1-2.webp",
+ cap:"Hamara hero"},{src:"x-bd1-3.webp",
+ cap:"Party ka baag"}],
+ family:"Neha aur Amit Sharma",
+ closing:"Khaali haath aana, bhara pet jaana!",
+ T:{title:"Birthday",
+ sh:"Party kab hai? Ragdo",
+ cd:"Party shuru hone mein",
+ eh:"Party ka plan",
+ es:"Mummy papa bhi khelenge",
+ en:"Masti",
+ gk:"Ek saal ki jhalak",
+ rh:"Aa rahe ho na?",
+ rs:"Bata do, balloon utne hi phulayenge",
+ rw:"Kya kya karoge?",
+ ty:"Hamare nanhe ko pyaar dene ke liye shukriya",
+ my:(n,g,b,k,e)=>`Hello!${n?` ${n} ki taraf se:`:''} ${g} ke birthday mein hum ${k} log aa rahe hain.${e?'\n'+e:''}\nHappy Birthday ${g}!`,
+ mn:(n,g)=>`Hello!${n?` ${n} ki taraf se:`:''} ${g} ko dher saara pyaar. Is baar hum nahi aa paayenge.`}};
+window.SHOW={open:"cake",
+ snd:"kh-phook.mp3",
+ hd:"",
+ ask:"Ek saal ka ho gaya koi!<br>Uske liye candle bujhao.",
+ btn:"Phook maaro",
+ mic:"Mic se sach mein phook maaro",
+ way:"Rasta dekho",
+ pop:"conf",
+ sc:[{i:"bd1-2",
+ k:"ball",
+ h:[["p.g","Pehla birthday"],["h2","Vihaan"],["o"],["p.t","ek saal ka ho gaya!"]]},{i:"bd1-1",
+ k:"spark",
+ e:0,
+ h:[["h2","Cake Cutting"]]},{i:"bd1-3",
+ k:"ball",
+ e:1,
+ h:[["h2","Magic aur Masti"]]}],
+ end:{i:"bd1-e",
+ k:"ball",
+ h:[["h3","Ek wish<br>udao"],["p.g","Balloon ke saath<br>apni dua bhejo"]],
+ btn:"Balloon chhodo",
+ done:"Pahunch gaya! Ek aur?",
+ fx:"ball",
+ n:26}};
+
+MAHAL.start();
+</script>
+<script src="raksha.js" defer></script>
+</body>
+</html>

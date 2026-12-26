@@ -1,17 +1,21 @@
 <!DOCTYPE html>
-<html lang="hi-Latn">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<title>InviteGhar</title>
-<meta name="claude:search" content="InviteGhar is a business website for animated 3D digital invitations for every Indian celebration: weddings of every community, engagements, birthdays, housewarmings, office events and more. Visitors browse a gallery of invitation designs with prices and live previews, pick an occasion or language, compare plans, read FAQs and order on WhatsApp. Ivory, maroon and gold design in Hinglish. Also called an e-invite shop, invitation card maker or wedding website studio.">
+<title>InviteMahal</title>
+<meta name="claude:search" content="InviteMahal is a business website for animated 3D digital invitations for every Indian celebration: weddings of every community, engagements, birthdays, housewarmings, office events and more. Visitors browse a gallery of invitation designs with prices and live previews, pick an occasion or language, compare plans, read FAQs and order on WhatsApp. Maroon, navy and gold design in English, made for phones. Also called an e-invite shop, invitation card maker or wedding website studio.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="InviteGhar: 3D animated invitation websites for weddings, engagements, birthdays, griha pravesh and office events. One link for WhatsApp. Free draft preview.">
-<meta name="theme-color" content="#3d0b22">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Alegreya+Sans:wght@400;500;700&family=Tiro+Devanagari+Hindi&display=swap">
+<meta name="description" content="InviteMahal: 3D animated invitation websites for weddings, engagements, birthdays, griha pravesh and office events. One link for WhatsApp. Free draft preview.">
+<meta name="theme-color" content="#24081c">
+<link rel="icon" href="w-logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="w-icon.png">
+<link rel="preload" as="image" href="h-dwar-m.webp" media="(max-aspect-ratio:1/1)"><link rel="preload" as="image" href="h-dwar.webp" media="(min-aspect-ratio:1/1)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light;--m:#3d0b22;--m2:#6a1636;--gold:#e0a83c;--gold2:#b9832a;--iv:#fbf5ec;--iv2:#f3e8d8;--ink:#22161a;--mut:#665a52;--line:#e6d7c2}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:74px}
+html{scroll-behavior:smooth;scroll-padding-top:60px;background:#24081c}
 body{margin:0;background:var(--iv);color:var(--ink);font:500 18px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"El Messiri",Georgia,serif;line-height:1.08;margin:0;text-wrap:balance;font-weight:600}
 h2{font-size:clamp(32px,4.8vw,48px)}h3{font-size:23px}
@@ -36,148 +40,197 @@ p{margin:0}a{color:inherit}img{max-width:100%;display:block}
 header{position:sticky;top:0;z-index:30;background:#fbf5ecf2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header .in{display:flex;align-items:center;gap:20px;min-height:68px;padding:0 max(5vw,18px);max-width:none}
 .logo{display:flex;align-items:center;gap:10px;font:600 26px/1 "El Messiri",serif;text-decoration:none;color:var(--m);white-space:nowrap}
-.logo svg{width:36px;height:36px}
+.logo svg,.logo img{width:44px;height:44px}.logo em{font-style:normal}
 header nav{display:flex;gap:2px;margin-left:auto}
 header nav a{padding:10px 13px;text-decoration:none;border-radius:10px;font-weight:600;font-size:16px}
 header nav a:hover{background:var(--iv2)}
 header .btn{min-height:44px;padding:6px 18px;font-size:16px}
-@media(max-width:900px){header nav{display:none}header .btn{margin-left:auto}}
+header nav a{white-space:nowrap}.mb{display:none;flex:none;width:46px;height:46px;border:0;border-radius:12px;background:none;cursor:pointer;padding:0;place-content:center;gap:5px}.mb i{display:block;width:26px;height:3px;border-radius:3px;background:currentColor;transition:transform .25s,opacity .2s}.mb[aria-expanded=true] i:nth-child(1){transform:translateY(8px) rotate(45deg)}.mb[aria-expanded=true] i:nth-child(2){opacity:0}.mb[aria-expanded=true] i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+@media(max-width:385px){header .logo{font-size:21px;gap:6px}header .btn{padding:6px 12px;font-size:15px}}
+@media(max-width:1080px){header .in{gap:8px}header .btn{margin-left:auto}.mb{display:grid;color:#ffe9bd}header.on .mb{color:var(--m)}header nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;gap:0;margin:0;padding:8px max(5vw,18px) 18px;background:linear-gradient(#3d0b22,#24061a);box-shadow:0 24px 40px #0008;max-height:calc(100svh - 68px);overflow:auto}header nav.op{display:flex}header nav a,header.on nav a{color:#ffe9bd!important;font-size:19px;padding:13px 8px;border-radius:0;border-bottom:1px solid #f3bd5e33}header nav a:hover{background:#ffffff12}}
 </style>
 <header><div class="in">
-  <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 37 17V37H3V17Z" fill="#e0a83c"/><path d="M20 3 37 17h-4L20 7 7 17H3Z" fill="#f6d488"/><rect x="10" y="19" width="20" height="14" rx="2" fill="#3d0b22"/><path d="M10 20 20 27 30 20" fill="none" stroke="#e0a83c" stroke-width="1.6"/><path d="M20 31s-3.6-2.2-3.6-4.6a1.9 1.9 0 0 1 3.6-1 1.9 1.9 0 0 1 3.6 1c0 2.4-3.6 4.6-3.6 4.6Z" fill="#ffd98a"/></svg>InviteGhar</a>
-  <nav aria-label="Sections"><a href="#designs">Designs</a><a href="card.html">Card banao</a><a href="#occasions">Occasions</a><a href="#custom">Made for you</a><a href="#price">Price</a><a href="#faq">Sawal</a></nav>
-  <a class="btn wa" href="#order">WhatsApp karo</a>
+  <a class="logo" href="#top" aria-label="InviteMahal"><svg aria-hidden="true" viewBox="0 0 120 120"><defs><linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0bd"/><stop offset=".35" stop-color="#eebc57"/><stop offset=".62" stop-color="#b87a1e"/><stop offset="1" stop-color="#f6d488"/></linearGradient><linearGradient id="ma" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a1a45"/><stop offset="1" stop-color="#3d0b22"/></linearGradient><radialGradient id="la" cx=".5" cy=".62" r=".75"><stop offset="0" stop-color="#fffbe2"/><stop offset=".45" stop-color="#ffd36e"/><stop offset="1" stop-color="#e0851f"/></radialGradient></defs><path d="M13 56H35V40H85V56H107V98a8 8 0 0 1-8 8H21a8 8 0 0 1-8-8Z" fill="url(#ma)" stroke="url(#ga)" stroke-width="1.8"/><path d="M17 103 45 76M103 103 75 76" stroke="url(#ga)" stroke-width="3.4" stroke-linecap="round" fill="none"/><path d="M39 36C38 22.98 51.18 17.94 60 15C68.82 17.94 82 22.98 81 36Z" fill="url(#ga)"/><path d="M11.0 53C10.0 44.94 17.09 41.82 21.5 40C25.91 41.82 33.0 44.94 32.0 53Z" fill="url(#ga)"/><path d="M88.0 53C87.0 44.94 94.09 41.82 98.5 40C102.91 41.82 110.0 44.94 109.0 53Z" fill="url(#ga)"/><path d="M60 16V7M21.500 41v-6M98.500 41v-6" stroke="url(#ga)" stroke-width="3.2" stroke-linecap="round"/><circle cx="60" cy="6.500" r="3.200" fill="url(#ga)"/><rect x="31" y="35" width="58" height="7" rx="3.500" fill="url(#ga)"/><rect x="7" y="52" width="29" height="7" rx="3.500" fill="url(#ga)"/><rect x="84" y="52" width="29" height="7" rx="3.500" fill="url(#ga)"/><path d="M41 106V75c0-6 4-8 8.500-10.500C54 62 57 59 60 53c3 6 6 9 10.500 11.500C75 67 79 69 79 75v31Z" fill="url(#la)" stroke="url(#ga)" stroke-width="3.2"/><path d="M60 99c-8-4.500-12-9-12-14 0-3.700 2.700-6.200 5.900-6.200 2.700 0 4.900 1.500 6.100 3.800 1.200-2.300 3.400-3.800 6.100-3.800 3.200 0 5.900 2.500 5.900 6.200 0 5-4 9.500-12 14Z" fill="#a3163f"/></svg><span>Invite<em>Mahal</em></span></a>
+  <nav aria-label="Main menu" id="menu"><a href="#top">Home</a><a href="#designs">Designs</a><a href="#jodi">Couple Cards</a><a href="card.html">Create Card</a><a href="biodata.html">Biodata</a><a href="mehmaan.html">Guest Links</a><a href="#occasions">Occasions</a><a href="#faq">FAQ</a><a class="cu wa" href="#order">Contact Us</a></nav>
+  <a class="btn wa" href="#order">Contact Us</a><button class="mb" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
 </div></header>
 
 <style>
-#top{padding-top:clamp(36px,6vw,80px);overflow:hidden;background:radial-gradient(70% 80% at 85% 30%,#f2dcc0,#fbf5ec 70%)}
-#top .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
-#top h1{font-size:clamp(42px,6.2vw,76px);color:var(--m)}
-#top h1 em{font-style:normal;color:var(--gold2);display:block}
-#top .lead{font-size:clamp(18px,2vw,21px);margin:20px 0 24px;max-width:32em;color:var(--mut)}
-.kinds{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
-.kinds a{display:flex;align-items:center;gap:10px;min-height:50px;padding:6px 16px 6px 8px;border-radius:16px;background:#fff;border:1.5px solid var(--line);text-decoration:none;font-weight:700;font-size:16px}
-.kinds i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--m);color:var(--gold);font:600 17px "El Messiri",serif;font-style:normal}
-.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;padding:0;margin:24px 0 0;color:var(--mut);font-weight:600;font-size:16px}
-.ticks li::before{content:"";display:inline-block;width:10px;height:6px;margin-right:9px;border-left:2.5px solid var(--gold2);border-bottom:2.5px solid var(--gold2);transform:rotate(-45deg) translateY(-3px)}
-.stage{position:relative;height:clamp(460px,48vw,600px)}
-.ph{position:absolute;width:clamp(190px,20vw,260px);aspect-ratio:9/19;border-radius:36px;padding:9px;background:linear-gradient(150deg,#2b2a28,#0c0c0b);box-shadow:0 30px 60px #3d0b2240,inset 0 0 0 2px #4a4844}
-.ph::before{content:"";position:absolute;z-index:2;top:18px;left:50%;width:30%;height:18px;transform:translateX(-50%);border-radius:99px;background:#0c0c0b}
-.ph img,.ph .mc{width:100%;height:100%;object-fit:cover;object-position:50% 0;border-radius:28px}
-.ph.a{left:50%;top:4%;transform:translateX(-50%);z-index:2}
-.ph.b{left:2%;top:14%;transform:rotate(-8deg) scale(.86)}.ph.c{right:2%;top:14%;transform:rotate(8deg) scale(.86)}
-.toast{position:absolute;z-index:3;left:0;bottom:10%;display:flex;gap:10px;align-items:center;padding:12px 16px;border-radius:16px;background:#fff;box-shadow:0 12px 30px #3d0b2226;font-size:15px;font-weight:600;max-width:250px}
-.toast b{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:#1fa855;color:#fff}
-.toast small{display:block;font-weight:500;color:var(--mut)}
-@media(max-width:820px){#top .in{grid-template-columns:1fr}.stage{height:470px}.ph{width:200px}.ph.b{left:-6%}.ph.c{right:-6%}}
-.mc{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;padding:16% 12%}
-.mc .fr{position:absolute;inset:7%;border:1.5px solid #f2c96a;border-radius:46% 46% 14px 14px/26% 26% 14px 14px;outline:1px solid #f2c96a66;outline-offset:5px}
-.mc .k{font:400 clamp(22px,2.4vw,30px)/1.3 "Tiro Devanagari Hindi",serif;color:#f6cf70}
-.mc .s{font:700 13px/1.4 "Alegreya Sans",sans-serif;color:#ffe9bd}
-.mc b{font:600 clamp(19px,2vw,25px)/1.15 "El Messiri",serif;color:#fff}.mc em{font:500 14px "Alegreya Sans",sans-serif;color:#f6cf70;font-style:normal}
-.mc .d{margin-top:8px;font:700 13px "Alegreya Sans",sans-serif;color:#ffe9bd}
-.hv{background:radial-gradient(90% 60% at 50% 40%,#c2272d,#6d0d1c 70%)}
-.hv .gd{position:absolute;left:0;right:0;top:0;height:13%;background:radial-gradient(circle at 50% 0,#f59d1c 0 22%,#0000 23%) 0 0/24px 30px repeat-x,radial-gradient(circle at 50% 0,#ffd04a 0 16%,#0000 17%) 12px 4px/24px 30px repeat-x}
-.bd{background:linear-gradient(160deg,#1a3f8f,#0d1b4d)}.bd .fr{border-color:#ffd56b}
-.bd .big{font:700 clamp(54px,6vw,74px)/1 "El Messiri",serif;color:#ffd56b}
-.bd .bl{position:absolute;inset:auto 0 9% 0;display:flex;justify-content:center;gap:10px}.bd .bl i{width:22px;height:28px;border-radius:50% 50% 46% 46%;background:#ff6f8e}.bd .bl i:nth-child(2){background:#ffd56b;transform:translateY(-10px)}.bd .bl i:nth-child(3){background:#6fd3ff}
-.gh{background:linear-gradient(170deg,#0f5b52,#06302b)}.gh .fr{border-color:#f0d58a}
-.gh .roof{position:absolute;top:18%;left:50%;width:46%;transform:translateX(-50%);aspect-ratio:2/1;background:#f0d58a;clip-path:polygon(50% 0,100% 100%,0 100%)}
+/* ===== the door opens ===== */
+header{position:fixed;left:0;right:0;background:none;border-color:#0000;backdrop-filter:none;transition:background .35s,border-color .35s}
+header:not(.on)::before{content:"";position:absolute;z-index:-1;inset:0 0 -46px;background:linear-gradient(#1b0616d9,#1b061600);pointer-events:none}
+header:not(.on) .logo{color:#fff3da}header:not(.on) nav a{color:#fff0d6}header:not(.on) nav a:hover{background:#ffffff1f}header:not(.on) .btn{background:#fff3da;color:#3d0b22}
+header.on{background:#fbf5ecf5;border-color:var(--line)}
+#top{position:relative;height:100svh;min-height:600px;max-height:1100px;overflow:hidden;background:#24081c;color:#fff;perspective:1700px;isolation:isolate}
+#top .scene{position:absolute;inset:-2.5%;transform:translate(var(--px,0),var(--py,0)) scale(1.26);transition:transform 3.6s cubic-bezier(.16,.7,.2,1)}#top.open .scene{transform:translate(var(--px,0),var(--py,0)) scale(1)}#top.live .scene{transition-duration:.5s}
+#top .scene img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+#top::before{content:"";position:absolute;z-index:1;inset:0;background:radial-gradient(75% 52% at 50% 31%,#2a0b2ba8,#2a0b2b00 72%),linear-gradient(#0000 74%,#24081c 100%)}
+#top canvas{position:absolute;z-index:2;inset:0;width:100%;height:100%;pointer-events:none}
+.dr{position:absolute;z-index:4;top:0;bottom:0;width:50.05%;overflow:hidden;background:#3a1512;transform-origin:0 50%;transition:transform 2.7s cubic-bezier(.62,.02,.18,1) .15s;backface-visibility:hidden;box-shadow:0 0 90px #000}
+.dr img{position:absolute;top:0;height:100%;width:200%;max-width:none;object-fit:cover}.dr.l{left:0}.dr.l img{left:0}.dr.r{right:0;transform-origin:100% 50%}.dr.r img{right:0}
+.dr::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000 55%,#ffcf7466);opacity:1;transition:opacity 1s}.dr.r::after{transform:scaleX(-1)}
+.open .dr.l{transform:rotateY(-83deg)}.open .dr.r{transform:rotateY(83deg)}.open .dr::after{opacity:.35}
+.seam{position:absolute;z-index:3;left:50%;top:-10%;width:60vw;height:120%;margin-left:-30vw;background:radial-gradient(closest-side,#fff2c4,#ffc75a88 38%,#ffb03a00);mix-blend-mode:screen;opacity:.9;transform:scaleX(.05);transition:transform 1.9s ease-out .2s,opacity 2.1s ease .7s;pointer-events:none}.open .seam{transform:scaleX(1.8);opacity:0}
+.hx{position:absolute;z-index:3;left:0;right:0;top:max(94px,11.5svh);padding:0 20px;text-align:center;opacity:0;transform:translateY(26px);transition:opacity 1.2s 1.25s,transform 1.5s cubic-bezier(.2,.7,.2,1) 1.2s}.open .hx{opacity:1;transform:none}
+.hx h1{font-size:clamp(43px,6.5vw,98px);line-height:1.02;text-shadow:0 3px 34px #1b0616cc;color:#fff8e8}
+#top .hx h1 em{text-shadow:none;display:block;font-style:normal;background-image:linear-gradient(105deg,#ffd57a 0 36%,#fffdf0 50%,#ffd57a 64% 100%);filter:drop-shadow(0 2px 12px #1b0616)}
+header:not(.on) .logo em{background-image:linear-gradient(105deg,#ffd57a 0 36%,#fffdf0 50%,#ffd57a 64% 100%)}
+.hx p{max-width:33em;margin:16px auto 22px;font-size:clamp(17px,1.5vw,21px);color:#fff0d8;text-shadow:0 1px 14px #1b0616}
+.hx .go{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.hx .btn{min-height:56px;padding:12px 30px;font-size:19px}.hx .btn.o{border-color:#ffe3a6;color:#fff3da;background:#2a0b2b73;backdrop-filter:blur(6px)}
+.hx small{display:block;margin-top:16px;font-size:15.5px;font-weight:600;color:#ffe3a6;text-shadow:0 1px 10px #1b0616}
+@media(max-width:820px){.hx{top:88px}.hx p{margin:12px auto 18px}.hx .btn{min-height:52px;padding:10px 22px;font-size:17.5px}#top{max-height:none}}
+@media(max-width:360px){.hx .go .btn{width:100%}}
+@media(max-height:640px) and (min-width:821px){.hx p{display:none}.hx .go{margin-top:14px}}
+@media(prefers-reduced-motion:reduce){.dr,.seam{display:none}.hx{opacity:1;transform:none}#top .scene{transform:none}}
 </style>
-<section id="top" class="band"><div class="in">
-  <div>
-    <h1>Har khushi ka invitation, <em>aapke andaaz mein</em></h1>
-    <p class="lead">Darwaza khulta hai, roshni jalti hai, aur mehmaan scroll karte hue aapki kahani dekhte hain. 3D animated invitation websites, har dharm, har function aur har bhasha ke liye. WhatsApp par ek link.</p>
-    <div class="kinds"><a href="#designs"><i>1</i>Invitation website</a><a href="card.html"><i>2</i>PNG / PDF card</a><a href="#custom"><i>3</i>Made for you</a></div>
-    <a class="btn g" href="#designs">Designs dekho</a>
-    <ul class="ticks"><li>Pehle free draft</li><li>Koi app nahi</li><li>WhatsApp ke liye ready</li><li>RSVP aur Google Maps</li></ul>
-  </div>
-  <div class="stage" aria-hidden="true">
-    <div class="ph b"><img src="t-mehendi.webp" alt=""></div>
-    <div class="ph c"><img src="t-varat.webp" alt=""></div>
-    <div class="ph a"><img src="t-antarpat.webp" alt=""></div>
-    <p class="toast"><b>✓</b><span>Naya RSVP<small>"Hum 4 log aa rahe hain"</small></span></p>
-  </div>
-</div></section>
+<section id="top">
+  <picture class="scene"><source media="(max-aspect-ratio:1/1)" srcset="h-aangan-m.webp"><img src="h-aangan.webp" alt="Families of every tradition celebrating together in a palace courtyard" fetchpriority="high"></picture>
+  <canvas aria-hidden="true"></canvas>
+  <div class="hx"><h1>Royal invitations, <em>for everyone</em></h1><p>The doors open, the lamps light up, and your guests watch your story unfold. Every tradition, every language, in one WhatsApp link.</p>
+    <div class="go"><a class="btn g" href="#designs">See designs</a><a class="btn o" href="card.html">Make a card</a></div><p class="sale"><b>Launch offer · 30% OFF</b><span><s>₹2,149</s> <strong>₹1,499</strong></span></p><small>Free draft first · 24/7 WhatsApp support</small></div>
+  <div class="seam" aria-hidden="true"></div><div class="dr l" aria-hidden="true"><picture><source media="(max-aspect-ratio:1/1)" srcset="h-dwar-m.webp"><img src="h-dwar.webp" alt=""></picture></div><div class="dr r" aria-hidden="true"><picture><source media="(max-aspect-ratio:1/1)" srcset="h-dwar-m.webp"><img src="h-dwar.webp" alt=""></picture></div>
+</section>
+<script>
+(()=>{const b=document.getElementById('mb'),n=document.getElementById('menu'),set=o=>{n.classList.toggle('op',o);b.setAttribute('aria-expanded',o)};b.onclick=e=>{e.stopPropagation();set(!n.classList.contains('op'))};document.addEventListener('click',e=>{if(!e.target.closest('#menu')||e.target.closest('a'))set(false)});addEventListener('keydown',e=>e.key=='Escape'&&set(false))})();
+(()=>{const T=document.getElementById('top'),H=document.querySelector('header'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ const nav=()=>H.classList.toggle('on',scrollY>T.offsetHeight-90);addEventListener('scroll',nav,{passive:true});nav();
+ let done=0;const open=()=>{if(done)return;done=1;T.classList.add('open');setTimeout(()=>T.classList.add('live'),3800)};
+ const im=[...T.querySelectorAll('img')].map(i=>i.decode?.().catch(()=>{}));if(calm||scrollY>200)open();else{Promise.all(im).then(()=>setTimeout(open,650));setTimeout(open,3500);T.addEventListener('pointerdown',open,{once:true});addEventListener('scroll',open,{once:true,passive:true})}
+ if(calm)return;const sc=T.querySelector('.scene');addEventListener('pointermove',e=>{if(e.pointerType!='mouse'||scrollY>T.offsetHeight||!T.classList.contains('live'))return;sc.style.setProperty('--px',(.5-e.clientX/innerWidth)*24+'px');sc.style.setProperty('--py',(.5-e.clientY/innerHeight)*14+'px')},{passive:true});
+ /* lanterns rise, petals fall, lamps twinkle */
+ const c=T.querySelector('canvas'),g=c.getContext('2d');let W,Hh,D,P=[],vis=1,t0=0;const size=()=>{D=c.clientWidth<700?1:Math.min(1.75,devicePixelRatio||1);W=c.width=c.clientWidth*D;Hh=c.height=c.clientHeight*D;const n=Math.min(1,c.clientWidth/1100);P=[];const ph=c.clientWidth<700;for(let i=0;i<(ph?6:8+n*9);i++)P.push(mk(0,1));for(let i=0;i<(ph?10:14+n*24);i++)P.push(mk(1,1));for(let i=0;i<(ph?8:16+n*34);i++)P.push(mk(2,1))};
+ const R=(a,b)=>a+Math.random()*(b-a),mk=(k,f)=>k==0?{k,x:R(0,W),y:f?R(0,Hh*.8):Hh*.72,z:R(4,13)*D,v:-R(9,22)*D,w:R(0,6)}:k==1?{k,x:R(0,W),y:f?R(0,Hh):-20*D,z:R(.7,1.6)*D,v:R(34,84)*D,w:R(0,6),r:R(0,6),c:['#ff5d7a','#ffb02e','#ffe07a','#ff7a3c','#fff0d0'][R(0,5)|0]}:{k,x:R(0,W),y:R(Hh*.5,Hh*.98),z:R(1,2.6)*D,v:0,w:R(0,6)};
+ size();addEventListener('resize',size);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&vis){t0=0;requestAnimationFrame(tick)}});new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis){t0=0;requestAnimationFrame(tick)}}).observe(T);
+ let run=0;function tick(t){if(!vis||document.hidden){run=0;return}if(t==run)return;if(W<700&&t-run<30){requestAnimationFrame(tick);return}run=t;const dt=Math.min(.05,(t-(t0||t))/1e3);t0=t;g.clearRect(0,0,W,Hh);g.globalCompositeOperation='source-over';
+  for(let i=0;i<P.length;i++){const p=P[i];p.w+=dt*1.3;p.y+=p.v*dt;p.x+=Math.sin(p.w)*(p.k==1?20:7)*D*dt;
+   if(p.k==0){if(p.y<-40*D){P[i]=mk(0);continue}const q=p.z,f=.8+.2*Math.sin(p.w*5),a=Math.min(1,(Hh*.72-p.y)/(60*D))*Math.min(1,p.y/(70*D));if(a<=0)continue;g.globalAlpha=a;const G=g.createRadialGradient(p.x,p.y,0,p.x,p.y,q*4.2);G.addColorStop(0,`rgba(255,184,84,${.6*f})`);G.addColorStop(1,'rgba(255,140,40,0)');g.fillStyle=G;g.fillRect(p.x-q*4.2,p.y-q*4.2,q*8.4,q*8.4);const L=g.createLinearGradient(0,p.y-q,0,p.y+q);L.addColorStop(0,'#ff8f3a');L.addColorStop(1,'#fff0b0');g.fillStyle=L;g.beginPath();g.moveTo(p.x-q*.6,p.y+q);g.quadraticCurveTo(p.x-q,p.y-q*.4,p.x-q*.5,p.y-q);g.lineTo(p.x+q*.5,p.y-q);g.quadraticCurveTo(p.x+q,p.y-q*.4,p.x+q*.6,p.y+q);g.fill()}
+   else if(p.k==1){if(p.y>Hh+20*D){P[i]=mk(1);continue}p.r+=dt*2;g.globalAlpha=.92;g.save();g.translate(p.x,p.y);g.rotate(p.r);g.scale(1,Math.abs(Math.cos(p.r*.8))*.75+.25);g.fillStyle=p.c;g.beginPath();g.ellipse(0,0,4*p.z,7.5*p.z,0,0,7);g.fill();g.restore()}
+   else{const a=Math.max(0,Math.sin(p.w*2.2));if(a<.05)continue;g.globalAlpha=a*.85;const q=p.z*4.5;const G=g.createRadialGradient(p.x,p.y,0,p.x,p.y,q);G.addColorStop(0,'#fffbe0');G.addColorStop(.25,'#ffd97799');G.addColorStop(1,'#ffc04a00');g.fillStyle=G;g.fillRect(p.x-q,p.y-q,q*2,q*2)}}
+  g.globalAlpha=1;requestAnimationFrame(tick)}
+})();
+</script>
+
 
 <style>
-#how{background:var(--m);color:#f6e6cc}
-#how ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);counter-reset:s}
-#how li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;counter-increment:s}
-#how li::before{content:counter(s);display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:var(--gold);color:var(--m);font:700 26px/1 "El Messiri",serif}
-#how h3{color:#ffe3a6;font-size:25px}#how p{margin-top:4px;color:#e9d6bb}
-@media(max-width:820px){#how ol{grid-template-columns:1fr}}
+#how{padding:clamp(34px,4vw,54px) 0;background:linear-gradient(#24081c 0,#24081c 0) 0 0/100% 0 no-repeat,var(--iv);overflow:hidden}
+#how ol{list-style:none;margin:0 auto;padding:0 max(5vw,18px);max-width:1220px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,3vw,44px);counter-reset:s}
+#how li{position:relative;counter-increment:s;padding-left:clamp(52px,6vw,84px);min-height:76px}
+#how li::before{content:counter(s);position:absolute;left:0;top:-.1em;font:700 clamp(62px,7vw,98px)/.9 "El Messiri",serif;color:#0000;-webkit-text-stroke:1.6px #c98f2f;background:linear-gradient(#f6d48855,#f6d48800);-webkit-background-clip:text}
+#how h3{font-size:clamp(22px,2.1vw,29px);color:var(--m)}#how p{color:var(--mut);margin-top:3px}
+@media(max-width:760px){#how ol{grid-template-columns:1fr;gap:16px}#how li{min-height:0;padding-left:58px}#how li::before{font-size:58px}}
 </style>
-<section id="how" class="band" style="padding-block:clamp(40px,5vw,60px)"><div class="in">
-  <ol>
-    <li><div><h3>Design chuno</h3><p>Gallery mein demo kholo aur jo dil ko bhaaye, wahi chuno.</p></div></li>
-    <li><div><h3>Details bhejo</h3><p>Naam, tareekh, function aur jagah WhatsApp par. Hum draft bana kar bhejte hain.</p></div></li>
-    <li><div><h3>Sabko bhejo</h3><p>Pasand aaye to pay karo, aur ek link saare groups mein forward karo.</p></div></li>
-  </ol>
-</div></section>
+<section id="how"><ol><li><h3>Pick a design</h3><p>Open the demos and choose the one you love.</p></li><li><h3>Send your details</h3><p>Names, date and venue on WhatsApp.</p></li><li><h3>Share with everyone</h3><p>Pay only if you like it, then send one link to all.</p></li></ol>
+</section>
+<section id="designs" class="band"><div class="sb" aria-hidden="true"><picture><source media="(max-width:860px)" srcset="s-1-m.webp"><img src="s-1.webp" alt="" loading="lazy"></picture></div>
+  <div class="head"><h2>Invitations that move and speak</h2><p>For every community and every occasion, and each design opens in its own way. Pick yours and open the demo.</p></div>
+  <div class="hero"><div class="big"><picture><source media="(max-width:860px)" srcset="w-din-m.webp"><img src="w-din.webp" alt="One courtyard, from morning to night" loading="lazy"></picture><div class="t"><span class="n">Special design</span><h3>One Wedding Day</h3><p>Guests raise the sun, then scroll through the whole day: haldi, procession, wedding and the lamps at night.</p><div class="go"><a class="btn g" href="shubh-divas.html" target="_blank" rel="noopener">See demo</a><a class="btn o" href="#order" data-des="divas">Make mine</a></div></div></div></div>
+  <div class="chips" id="df" role="group" aria-label="Pick a design"></div><ul id="dg"></ul><div id="dn"><button data-s="-1" aria-label="Previous designs">←</button><button data-s="1" aria-label="Next designs">→</button></div>
+</section>
+
 
 <style>
-#oc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0}
-#oc a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:220px;border-radius:22px;overflow:hidden;padding:22px;color:#fff;text-decoration:none;background:var(--c) 50% 25%/cover}
-#oc a::before{content:"";position:absolute;inset:0;background:linear-gradient(#0000 25%,#000b)}
-#oc a>*{position:relative}#oc h3{font-size:28px}#oc p{font-size:16px;color:#f2e8d8;margin-top:2px}
-#oc .ar{position:absolute;top:18px;right:18px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#ffffffe6;color:var(--m);font-weight:700}
-#oc svg{position:absolute;right:-20px;top:-16px;width:160px;opacity:.25}
+#jodi{background:radial-gradient(90% 120% at 50% 0,#6a1636,#2c0718 70%);color:#f6e6cc;padding-inline:0;overflow:hidden}
+#jodi .head{padding:0 max(5vw,18px);max-width:1220px;margin:0 auto 22px}#jodi h2{color:#ffe3a6}#jodi .head p{color:#e2cdb0}#jodi .kick{color:var(--gold)}
+#jf{padding:0 max(5vw,18px);justify-content:center;margin-bottom:8px}#jf button{font:600 16px "Alegreya Sans",sans-serif;color:#ffe9bd;background:#ffffff10;border:1.5px solid #ffffff2b;cursor:pointer}#jf button[aria-pressed=true]{background:linear-gradient(#f3d692,#c9953e);color:#2a1606;border-color:#f3d692}
+#jodi{padding-block:clamp(44px,4.6vw,64px)}
+#jl{--w:clamp(222px,min(21vw,33svh),286px);display:flex;gap:0;list-style:none;margin:0;padding:22px calc(50% - var(--w)/2) 34px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;perspective:1300px}#jl::-webkit-scrollbar{display:none}
+#jl li{flex:0 0 var(--w);scroll-snap-align:center;transform-style:preserve-3d;position:relative;z-index:var(--z,1);transform:translateX(calc(var(--k,0)*-23%)) rotateY(calc(var(--k,0)*-24deg)) scale(calc(1 - var(--a,0)*.13))}
+#jl a{position:relative;display:block;aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#3d0b22;text-decoration:none;color:#fff;box-shadow:0 24px 50px #0009,0 0 0 1.5px #e9b65266}
+#jl img{width:100%;height:100%;object-fit:cover}#jl a::before{content:"";position:absolute;inset:0;z-index:1;background:#17030c;opacity:calc(var(--a,0)*.34)}
+#jl a::after{content:"";position:absolute;z-index:3;inset:-20% -60%;pointer-events:none;background:linear-gradient(112deg,#0000 42%,#ffe9ac55 47%,#fffdf0b8 50%,#ffe9ac55 53%,#0000 58%);transform:translateX(-75%)}#jl a:is(:hover,:focus-visible,.lit)::after{transform:translateX(75%);transition:transform 1s cubic-bezier(.3,.6,.3,1)}
+#jl .tx{position:absolute;z-index:2;inset:6% 6% auto;text-align:center;font:700 clamp(23px,2.5vw,31px)/1.22 "Laila","El Messiri",serif;color:#7d1026;text-shadow:0 0 14px #fff8}#jl .d .tx{color:#fff4d8;text-shadow:0 2px 12px #000a}#jl .tx small{display:block;font:600 14px/1.5 "Alegreya Sans",sans-serif}#jl .tx i{font:600 .62em "El Messiri",serif}
+#jl .cap{position:absolute;z-index:2;inset:auto 0 0;padding:44px 14px 14px;text-align:center;font-weight:700;font-size:16px;background:linear-gradient(#0000,#17030ce6 72%)}#jl .cap b{display:block;font:600 21px/1.15 "El Messiri",serif;color:#ffe3a6}
+@media(max-width:700px){#jf{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}#jf button{flex:none}#jodi .head{margin-bottom:16px}}
+#jg{display:flex;justify-content:center;align-items:center;gap:14px}#jg button{width:50px;height:50px;border-radius:50%;border:1.5px solid #e9b652;background:none;color:#ffe3a6;font-size:22px;cursor:pointer}#jg button:hover{background:#ffffff1c}
+</style>
+<section id="jodi" class="band">
+  <div class="head"><div><h2>Couples of every tradition</h2></div><p>Choose a painting, type your names and see your card at once. A separate card for every guest’s name too. Just ₹249 <s>₹355</s> <span class="off">30% OFF</span></p></div>
+  <div class="chips" id="jf"></div><ul id="jl" tabindex="0" aria-label="Couple designs"></ul>
+  <div id="jg"><button data-s="-1" aria-label="Previous">←</button><a class="btn g" id="ja" href="card.html">Make a card with this</a><button data-s="1" aria-label="Next">→</button></div>
+</section>
+<script src="jodi.js"></script>
+<script>
+(()=>{const $=i=>document.getElementById(i),L=$('jl'),gs=['All',...new Set(JODI.map(j=>j.g))],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let cur='All',A=[],mid=0,t;
+ $('jf').innerHTML=gs.map(g=>`<button class="chip" data-g="${g}">${g}</button>`).join('');
+ const show=()=>{document.querySelectorAll('#jf button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g==cur));A=JODI.filter(j=>cur=='All'||j.g==cur);
+  if(cur=='All'){const m={};A.forEach(j=>(m[j.g]??=[]).push(j));A=[];for(let i=0;Object.values(m).some(v=>v[i]);i++)for(const v of Object.values(m))v[i]&&A.push(v[i])}
+  L.innerHTML=A.map(j=>`<li><a class="${j.d?'d':''}" href="card.html?ds=j-${j.id}"><img src="j-${j.id}-m.webp" alt="${j.n}, ${j.g}" loading="lazy" decoding="async"><em class="wm"></em><span class="tx">${j.x[1]?`${j.x[0]} <i>${/[ऀ-ॿ]/.test(j.x[0])?'आणि':'&'}</i> ${j.x[1]}`:j.x[0]}</span><span class="cap"><b>${j.n}</b>${j.g}</span></a></li>`).join('');go(Math.min(2,A.length-1),1);lay()};
+ const step=()=>L.firstElementChild?.offsetWidth||1,go=(i,now)=>L.scrollTo({left:Math.max(0,Math.min(A.length-1,i))*step(),behavior:now||calm?'instant':'smooth'});
+ function lay(){const p=L.scrollLeft/step();[...L.children].forEach((e,i)=>{const k=Math.max(-2.6,Math.min(2.6,i-p)),c=Math.max(-1,Math.min(1,k));e.style.setProperty('--k',calm?0:(c+(k-c)*.42).toFixed(3));e.style.setProperty('--a',Math.min(2,Math.abs(k)).toFixed(3));e.style.setProperty('--z',50-Math.round(Math.abs(i-p)*4))});const m=Math.round(p);if(m!=mid||!$('ja').dataset.k){mid=m;$('ja').dataset.k=1;if(A[m])$('ja').href='card.html?ds=j-'+A[m].id;const a=L.children[m]?.firstChild;if(a&&!calm){a.classList.add('lit');setTimeout(()=>a.classList.remove('lit'),1200)}}}
+ let q=0;L.addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(()=>{q=0;lay()})},{passive:true});addEventListener('resize',lay);
+ $('jf').onclick=e=>{const b=e.target.closest('button');if(b){cur=b.dataset.g;show()}};$('jg').onclick=e=>{const s=e.target.dataset.s;if(s){hold();go(mid+ +s)}};
+ L.addEventListener('keydown',e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();hold();go(mid+(e.key=='ArrowRight'?1:-1))}});
+ L.addEventListener('click',e=>{const li=e.target.closest('li');if(!li)return;const i=[...L.children].indexOf(li);if(i!=mid){e.preventDefault();hold();go(i)}});
+ let on=0,rest=0;const hold=()=>rest=Date.now()+9000;['pointerdown','wheel','touchstart'].forEach(k=>L.addEventListener(k,hold,{passive:true}));L.addEventListener('pointermove',()=>rest=Math.max(rest,Date.now()+2500),{passive:true});
+ new IntersectionObserver(e=>on=e[0].isIntersecting,{threshold:.35}).observe(L);if(!calm)setInterval(()=>{if(on&&Date.now()>rest&&!document.hidden&&A.length>1)go(mid+1<A.length?mid+1:0)},2900);
+ show()})();
+</script>
+<style>
+#biodata{position:relative;isolation:isolate;overflow:hidden;color:#f6e6cc;background:#10294f}
+#biodata .bi{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover}#biodata::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#0a1b38f2 20%,#0a1b38a8 60%,#0a1b3870)}
+#biodata .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center;max-width:1220px;margin:auto}
+#biodata h2{color:#ffe3a6}#biodata p{margin:14px 0 24px;font-size:19px;color:#f1dfc4;max-width:32em}
+#biodata .fan{display:flex;justify-content:center;padding:14px 0 26px}#biodata .fan a{flex:0 1 262px;margin:0 -26px;border-radius:12px;overflow:hidden;box-shadow:0 22px 50px #000b;transition:transform .35s cubic-bezier(.2,.8,.2,1)}#biodata .fan img{display:block;width:100%;height:auto}
+#biodata .fan a:nth-child(1){transform:rotate(-8deg) translateY(16px)}#biodata .fan a:nth-child(2){z-index:2;transform:scale(1.06)}#biodata .fan a:nth-child(3){transform:rotate(8deg) translateY(16px)}
+@media(hover:hover){#biodata .fan a:hover{z-index:3;transform:translateY(-8px) scale(1.08)}}
+@media(max-width:860px){#biodata .in{grid-template-columns:minmax(0,1fr)}#biodata::before{background:linear-gradient(#0a1b38eb,#0a1b3899)}#biodata .fan a{margin:0 -20px}}
+@media(prefers-reduced-motion:reduce){#biodata .fan a{transition:none}}
+</style>
+<section id="biodata" class="band"><picture><source media="(max-width:860px)" srcset="w-rj-m.webp"><img class="bi" src="w-rj.webp" alt="" loading="lazy"></picture>
+ <div class="in"><div><h2>Before the wedding, a royal biodata</h2><p>Make your own marriage biodata. Add a photo, choose your language and see the full biodata first. If you like it, get the A4 PDF and photo for just ₹99 <s>₹141</s>.</p><a class="btn g" href="biodata.html">Make a biodata</a></div>
+ <div class="fan"><a href="biodata.html?ds=mu"><img src="bio-mu.webp" srcset="bs-mu.webp 336w, bio-mu.webp 520w" sizes="(max-width:860px) 40vw, 262px" width="520" height="736" loading="lazy" alt="Moonlit Jaali biodata design"></a><a href="biodata.html?ds=mr"><img src="bio-mr.webp" srcset="bs-mr.webp 336w, bio-mr.webp 520w" sizes="(max-width:860px) 40vw, 262px" width="520" height="736" loading="lazy" alt="Paithani Courtyard biodata design"></a><a href="biodata.html?ds=pb"><img src="bio-pb.webp" srcset="bs-pb.webp 336w, bio-pb.webp 520w" sizes="(max-width:860px) 40vw, 262px" width="520" height="736" loading="lazy" alt="Phulkari biodata design"></a></div></div>
+</section>
+
+
+<style>
+#oc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(196px,21.5vw,290px);gap:14px;list-style:none;padding:0;margin:0}#oc li:nth-child(1){grid-area:span 2/span 2}#oc li:nth-child(4){grid-column:span 2}#oc li:nth-child(5){grid-column:span 2}#oc li:nth-child(6){grid-column:span 2}#oc li:first-child h3{font-size:clamp(34px,4vw,54px)}#oc a{height:100%}
+#oc a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;border-radius:22px;overflow:hidden;padding:22px;color:#fff;text-decoration:none;background:#2a1210}
+#oc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--p,50% 50%);transition:transform .7s}#oc a:hover img{transform:scale(1.05)}
+#oc a::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(#0000 58%,#1c060ed9 88%)}
+#oc h3,#oc p{position:relative;z-index:1}#oc h3{font-size:28px}#oc p{font-size:16px;color:#f2e8d8;margin-top:2px}
+#oc .ar{position:absolute;z-index:1;top:18px;right:18px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#ffffffe6;color:var(--m);font-weight:700}
 .more{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px;align-items:center;margin-top:28px}
 .more>span{font-weight:700;color:var(--mut)}
-@media(max-width:900px){#oc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#oc{grid-template-columns:1fr}#oc a{min-height:180px}.more{grid-template-columns:1fr}}
+@media(max-width:760px){#oc{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:44vw;gap:10px}#oc a{border-radius:18px;padding:14px}#oc li:nth-child(1){grid-area:auto/span 2;grid-row:span 2}#oc li:nth-child(4),#oc li:nth-child(5),#oc li:nth-child(6){grid-column:auto}#oc li:nth-child(6){grid-column:span 2}#oc h3{font-size:21px}#oc p{font-size:15px;line-height:1.3}#oc .ar{display:none}#oc a::before{background:linear-gradient(#0000 40%,#1c060ee0 80%)}.more{grid-template-columns:1fr}}
 </style>
-<section id="occasions" class="band"><div class="in">
-  <div class="head"><div><p class="kick">Badi khushiyan, chhote jashn</p><h2>Kya manaa rahe hain?</h2></div><p>Apna mauka chuno. Har function ke liye alag design, aur ek hi link mein saare functions.</p></div>
+<section id="occasions" class="band"><div class="sb" aria-hidden="true"><picture><source media="(max-width:860px)" srcset="s-3-m.webp"><img src="s-3.webp" alt="" loading="lazy"></picture></div><div class="in">
+  <div class="head"><h2>What are you celebrating?</h2><p>A separate design for every function, all in one link.</p></div>
   <ul id="oc"></ul>
-  <div class="more"><span>Aur bhi</span><div class="chips" id="occ2"></div></div>
-  <div class="more"><span>Apni bhasha mein</span><div class="chips" id="lang"></div></div>
+  <div class="more"><span>And more</span><div class="chips" id="occ2"></div></div>
+  <div class="more"><span>In your language</span><div class="chips" id="lang"></div></div>
 </div></section>
 
-<style>
-#designs{background:var(--iv2)}
-#dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;list-style:none;padding:0;margin:0}
-.card{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line)}
-.card .pic{position:relative;aspect-ratio:4/3.4;overflow:hidden;background:#1a0b10;display:block}
-.card .pic img,.card .pic .mc{width:100%;height:100%;object-fit:cover;border-radius:0}
-.card .pic .mc{padding:10% 26%}.card .pic .mc .fr{inset:6% 22%}
-.card .tag{position:absolute;top:14px;left:14px;z-index:2;font-size:14px;font-weight:700;padding:5px 12px;border-radius:99px;background:#fff3d6;color:#3b2a06}
-.card .tag.s{background:#ffffffd9;color:#444}
-.card .b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
-.card .m{display:flex;gap:8px;flex-wrap:wrap;font-size:14px;font-weight:700;color:var(--gold2)}
-.card h3{font-size:27px}
-.card .one{font-weight:700}.card .two{color:var(--mut);font-size:16px;flex:1}
-.card .pr{display:flex;align-items:baseline;gap:10px;margin-top:6px}.card .pr s{color:var(--mut)}.card .pr strong{font:600 28px "El Messiri",serif;color:var(--m)}
-.card .ac{display:flex;gap:10px;margin-top:12px}.card .ac .btn{flex:1;min-height:46px;padding:8px 12px;font-size:16px}
-.card .ac .btn.o{color:var(--m)}
-.card.soon .ac .btn{background:var(--iv2);color:var(--mut);pointer-events:none}
-@media(max-width:980px){#dg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){#dg{grid-template-columns:1fr}}
-</style>
-<section id="designs" class="band"><div class="in">
-  <div class="head"><div><p class="kick">Yahan se shuru hota hai jashn</p><h2>Invitation designs</h2></div><p>Har design ek chalti-phirti website hai. Demo kholo, awaaz on karo, aur waise hi dekho jaise aapke mehmaan dekhenge.</p></div>
-  <ul id="dg"></ul>
-  <p style="margin-top:22px;color:var(--mut);font-size:16px">Demo mein naam aur tareekh sample hain. Draft banwana free hai, pasand aane par hi pay karna hai.</p>
-</div></section>
+
 
 <style>
-#card{background:linear-gradient(120deg,#0f4a42,#0a2f35);color:#e9f1e6}
-#card .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,70px);align-items:center}
-#card h2{color:#ffe3a6}#card .kick{color:var(--gold)}#card p.l{margin:14px 0 18px;color:#cfe0d6}
-#card ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}#card li{padding-left:28px;position:relative}#card li::before{content:"";position:absolute;left:3px;top:.5em;width:12px;height:6px;border-left:2.5px solid var(--gold);border-bottom:2.5px solid var(--gold);transform:rotate(-45deg)}
-.fan{display:flex;justify-content:center;padding:10px 0 20px}.fan a{flex:0 1 190px;margin:0 -16px;transition:transform .25s;transform:rotate(var(--r)) translateY(var(--y));border-radius:14px;overflow:hidden;box-shadow:0 18px 36px #0007}.fan a:hover{transform:rotate(0) translateY(-10px);z-index:3;position:relative}.fan img{width:100%;aspect-ratio:9/16;object-fit:cover}
-@media(max-width:820px){#card .in{grid-template-columns:minmax(0,1fr)}.fan a{flex-basis:30%}}
+#designs{background:linear-gradient(#fbf5ec,#f3e2c8);padding-inline:0;overflow:hidden}#designs .head{max-width:1220px;margin:0 auto 24px;padding:0 max(5vw,18px)}
+#designs .hero{max-width:1220px;margin:0 auto 34px;padding:0 max(5vw,18px)}
+.big{position:relative;display:block;border-radius:30px;overflow:hidden;color:#fff;text-decoration:none;aspect-ratio:2.25/1;background:#1b0616;box-shadow:0 26px 60px #3d0b2247,0 0 0 2px #e9b652}
+.big>img{position:absolute;right:0;top:0;width:68%;height:100%;object-fit:cover;object-position:50% 84%;transition:transform 1.2s}.big:hover>img{transform:scale(1.04)}
+.big::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#1b0616f2 0,#1b0616 33%,#1b0616a8 44%,#1b061600 64%)}
+.big .t{position:absolute;z-index:2;left:clamp(22px,4vw,56px);top:50%;transform:translateY(-50%);max-width:min(430px,44%)}.big h3{font-size:clamp(32px,4.4vw,60px);color:#ffe3a6;margin:8px 0 10px}.big p{color:#f6e6cc}.big .n{display:inline-block;padding:4px 14px;border-radius:99px;background:#ffd977;color:#3b1406;font-weight:700;font-size:15px}
+.big .go{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.big .btn.o{color:#ffe3a6}
+#dg{display:flex;gap:18px;list-style:none;margin:0;padding:10px max(5vw,18px,calc(50vw - 610px)) 26px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:max(5vw,18px,calc(50vw - 610px));scrollbar-width:none}#dg::-webkit-scrollbar{display:none}
+#df{padding:0 max(5vw,18px);justify-content:center;margin:26px 0 8px}#df button{font:600 16px "Alegreya Sans",sans-serif;color:var(--m);cursor:pointer}#df button[aria-pressed=true]{background:var(--m);color:#ffe9bd;border-color:var(--m)}@media(max-width:760px){#df{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin-top:18px}#df::-webkit-scrollbar{display:none}#df button{flex:none}}
+#dg li{flex:0 0 clamp(232px,23vw,292px);scroll-snap-align:start}
+.card{position:relative;border-radius:26px;overflow:hidden;background:#1b0616;color:#fff;aspect-ratio:9/15.4;box-shadow:0 16px 38px #3d0b2233}
+.card .pic{position:absolute;inset:0;display:block;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card::after{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(#0000 44%,#1b0616e6 70%,#1b0616 100%);pointer-events:none}
+.card .tag{position:absolute;top:14px;left:14px;z-index:2;font-size:14px;font-weight:700;padding:4px 12px;border-radius:99px;background:#fff3d6;color:#3b2a06}
+.card .b{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:16px 16px 18px;pointer-events:none}.card .b a{pointer-events:auto}
+.card .m{font-size:14px;font-weight:700;color:#f2c566}.card h3{font-size:26px;color:#fff3da;margin:2px 0 4px}.card .one{font-size:15.5px;line-height:1.35;color:#f0dfc6}
+.card .pr{margin:8px 0 12px;font-size:15px;color:#e2cdb0}.card .pr strong{font:600 25px "El Messiri",serif;color:#ffe3a6;margin:0 4px}.card .pr s{opacity:.75}
+.card .ac{display:flex;gap:8px}.card .ac .btn{flex:1;min-height:46px;padding:6px 10px;font-size:15.5px}.card .ac .btn.o{color:#ffe3a6}.card .ac .btn:not(.o){background:linear-gradient(#f3d692,#c9953e);color:#2a1606}
+#dn{display:flex;justify-content:center;gap:14px}#dn button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--m);background:none;color:var(--m);font-size:22px;cursor:pointer}#dn button:hover{background:var(--m);color:#ffe3a6}
+@media(max-width:760px){.big{aspect-ratio:auto;height:min(132vw,600px)}.big>img{width:100%;object-position:50% 100%}.big::before{background:linear-gradient(#1b061600 30%,#1b0616e0 62%,#1b0616)}.big .t{left:20px;right:20px;top:auto;bottom:22px;transform:none;max-width:none}#dg{gap:12px}#dg li{flex-basis:68vw}#dn{display:none}}
 </style>
-<section id="card" class="band"><div class="in">
-  <div><p class="kick">Naya</p><h2>Card khud banao, sabko bhejo</h2>
-    <p class="l">Naam aur tareekh bharo, design chuno, aur card PNG ya PDF mein lekar WhatsApp par bhej do. Yeh card free hai.</p>
-    <ul><li>Har mehmaan ke naam ka alag card, ek hi baar mein</li><li>PDF mein jagah par dabao to Google Map khulta hai</li><li>Shaadi, sagai, nikah, birthday aur griha pravesh</li><li>Marathi, Hindi, Hinglish aur English</li></ul>
-    <a class="btn g" href="card.html">Apna card banao</a></div>
-  <div class="fan"><a href="card.html?occ=nikah" style="--r:-9deg;--y:22px"><img src="e-nikah.webp" alt="Nikah card" loading="lazy"></a><a href="card.html?occ=shaadi" style="--r:-3deg;--y:0px"><img src="e-shaadi.webp" alt="Shaadi card" loading="lazy"></a><a href="card.html?occ=birthday" style="--r:3deg;--y:0px"><img src="e-bday.webp" alt="Birthday card" loading="lazy"></a><a href="card.html?occ=ghar" style="--r:9deg;--y:22px"><img src="e-ghar.webp" alt="Griha pravesh card" loading="lazy"></a></div>
-</div></section>
+
+
+
 
 <style>
 #custom .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
-#custom .pic{border-radius:28px;overflow:hidden;aspect-ratio:1.1/1;background:#211}
+#custom .pic{border-radius:28px;overflow:hidden;aspect-ratio:1/1.02;background:#211;box-shadow:0 26px 60px #3d0b2240,0 0 0 2px #e9b652}
 #custom .pic img{width:100%;height:100%;object-fit:cover}
 #custom ul{padding:0;margin:20px 0 26px;list-style:none;display:grid;gap:12px}
 #custom li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start}
@@ -185,28 +238,29 @@ header .btn{min-height:44px;padding:6px 18px;font-size:16px}
 #custom .p{font:600 22px "El Messiri",serif;color:var(--m);margin-bottom:18px}
 @media(max-width:820px){#custom .in{grid-template-columns:1fr}}
 </style>
-<section id="custom" class="band"><div class="in">
-  <div class="pic"><img src="jodi.webp" alt="Two 3D characters of a couple in white with white roses"></div>
+<section id="custom" class="band"><div class="sb" aria-hidden="true"><picture><source media="(max-width:860px)" srcset="s-4-m.webp"><img src="s-4.webp" alt="" loading="lazy"></picture></div><div class="in">
+  <div class="pic"><img src="h-kalakar.webp" alt="An artist painting a couple’s invitation" loading="lazy"></div>
   <div>
-    <p class="kick">Made for you</p><h2>Sirf aapke liye banaya gaya</h2>
-    <p style="margin-top:14px;color:var(--mut)">Template nahi, poora naya design. Hum aapse baat karke aapki kahani samajhte hain, phir use 3D mein banate hain.</p>
-    <ul><li>Aapki jodi ke 3D characters, aapke kapdon aur rangon mein</li><li>Khaas intro: mahal ka darwaza, ring box, mandap ya cake</li><li>Proposal ya "manao" page, jo dil ki baat kehta hai</li><li>Aapki bhasha, aapka music, aapke saare functions</li></ul>
-    <p class="p">₹2,199 mein</p>
-    <a class="btn" href="#order" data-plan="custom">Apna design banwao</a>
+    <h2>Made only for you</h2>
+    <p style="margin-top:14px;color:var(--mut)">Not a template but a whole new design. We talk to you, understand your story and build it in 3D.</p>
+    <ul><li>3D characters of the two of you, in your own outfits and colours</li><li>A special intro: palace doors, ring box, mandap or cake</li><li>A proposal or “make up” page that speaks your heart</li><li>Your language, your music, all your functions</li></ul>
+    <p class="p"><s>₹3,149</s> ₹2,199 <span class="off">30% OFF</span></p>
+    <a class="btn" href="#order" data-plan="custom">Get my own design</a>
   </div>
 </div></section>
 
 <style>
-#feat{background:var(--m);color:#f6e6cc}
+#feat{position:relative;background:#0e1433 url(d-raat.webp) 50% 12%/cover;color:#f6e6cc;isolation:isolate}#feat::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(#0a0f2bcc,#0a0f2b8c 60%,#0a0f2bcc)}
 #feat h2{color:#ffe3a6}
 #ft{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:0}
-#ft li{padding:24px;border-radius:20px;background:#ffffff0d;border:1px solid #ffffff1f}
+#ft li{padding:24px;border-radius:20px;background:#141b45b8;border:1px solid #ffe3a63d;backdrop-filter:blur(7px)}
 #ft svg{width:42px;height:42px;margin-bottom:14px}
 #ft h3{color:#ffe3a6;font-size:24px}#ft p{color:#e2cdb0;margin-top:4px;font-size:17px}
-@media(max-width:900px){#ft{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#ft{grid-template-columns:1fr}}
+@media(max-width:900px){#ft{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#ft{gap:10px}#ft li{padding:16px 14px}#ft h3{font-size:20px}#ft p{font-size:15.5px;line-height:1.4}#ft svg{width:34px;height:34px;margin-bottom:8px}}
+#ft li:first-child{grid-column:1/-1;text-align:center;display:grid;justify-items:center}
 </style>
 <section id="feat" class="band"><div class="in">
-  <div class="head"><div><p class="kick" style="color:var(--gold)">Aapke liye aasaan, mehmaanon ke liye aur bhi</p><h2>Invitation to bas shuruaat hai</h2></div></div>
+  <div class="head"><div><h2>The invitation is only the beginning</h2></div></div>
   <ul id="ft"></ul>
 </div></section>
 
@@ -224,14 +278,10 @@ header .btn{min-height:44px;padding:6px 18px;font-size:16px}
 .note{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 26px;color:var(--mut);font-weight:600;font-size:16px}
 @media(max-width:900px){.plans{grid-template-columns:1fr;max-width:520px}}
 </style>
-<section id="price" class="band"><div class="in">
-  <div class="head"><div><p class="kick">Pehle draft dekho, phir faisla karo</p><h2>Seedha daam, sab kuch shaamil</h2></div><p>Launch offer: ₹2,199 wala invitation ab sirf ₹1,499 mein. Koi chhupa kharcha nahi, koi subscription nahi, aur draft milne ke 48 ghante tak jitne chahe badlav, bilkul free.</p></div>
-  <div class="plans" id="plans"></div>
-  <p class="note"><span>48 ghante tak unlimited badlav</span><span>Ek invitation mein kai functions</span><span>Kul daam order se pehle bataya jaata hai</span><span>UPI se payment</span></p>
-</div></section>
+
 
 <style>
-#order{background:var(--iv2)}
+#order{background:var(--iv);padding-inline:0;padding-bottom:0}#order .in{padding:0 max(5vw,18px)}
 #order .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
 #order .side p{color:var(--mut);margin:14px 0 20px}
 #order .num{font:600 26px/1.2 "El Messiri",serif;color:var(--m)}
@@ -242,19 +292,19 @@ textarea{min-height:96px;resize:vertical}
 form .btn{grid-column:1/-1}form small{grid-column:1/-1;color:var(--mut);font-size:15px}
 @media(max-width:860px){#order .in{grid-template-columns:1fr}}@media(max-width:520px){form{grid-template-columns:1fr}}
 </style>
-<section id="order" class="band"><div class="in">
-  <div class="side"><p class="kick">Order karo</p><h2>Apna invitation banwao</h2><p>Form bharo aur WhatsApp kholo. Message pehle se likha milega, bas Send dabana hai. Draft free mein banta hai.</p><p class="num" id="numtxt"></p></div>
+<section id="order" class="band"><div class="sb" aria-hidden="true"><picture><source media="(max-width:860px)" srcset="s-2-m.webp"><img src="s-2.webp" alt="" loading="lazy"></picture></div><div class="in">
+  <div class="side"><h2>Get your invitation made</h2><p>Fill the form and open WhatsApp. The message is already written, just press Send. The draft is free.</p><div class="sup"><b>24/7 WhatsApp support</b><span>Message us any time, day or night. We help before and after your order.</span><div><a class="btn wa" href="#order">WhatsApp</a><a class="btn o" href="tel:+919967860091">Call</a></div></div><p class="num" id="numtxt"></p></div>
   <form id="f">
-    <label>Aapka naam<input id="o-name" autocomplete="name"></label>
+    <label>Your name<input id="o-name" autocomplete="name"></label>
     <label>Occasion<select id="o-occ"></select></label>
     <label>Design<select id="o-des"></select></label>
     <label>Plan<select id="o-plan"></select></label>
-    <label>Function ki tareekh<input id="o-date" type="date"></label>
-    <label>Bhasha<select id="o-lang"></select></label>
-    <label class="w">Shehar<input id="o-city" autocomplete="address-level2"></label>
-    <label class="w">Kuch aur batana ho (rang, theme, khaas baat)<textarea id="o-note"></textarea></label>
-    <a class="btn g" id="o-send" href="#" target="_blank" rel="noopener">WhatsApp par bhejo</a>
-    <small>Order pakka karne par 50% advance, baaki final link se pehle.</small>
+    <label>Date of the function<input id="o-date" type="date"></label>
+    <label>Language<select id="o-lang"></select></label>
+    <label class="w">City<input id="o-city" autocomplete="address-level2"></label>
+    <label class="w">Anything else? (colours, theme, special wishes)<textarea id="o-note"></textarea></label>
+    <a class="btn g" id="o-send" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
+    <small>50% advance to confirm the order, the rest before the final link.</small>
   </form>
 </div></section>
 
@@ -268,14 +318,15 @@ details[open] summary::after{content:"−"}details p{padding:0 0 22px;color:var(
 #end h2{color:#ffe3a6;font-size:clamp(34px,5vw,54px)}#end p{margin:14px auto 26px;max-width:30em;color:#e2cdb0}
 #end .chips{justify-content:center}
 </style>
-<section id="faq" class="band"><div class="in">
-  <p class="kick">Bhejne se pehle</p><h2>Aksar pooche jaane wale sawal</h2>
+<section id="faq" class="band"><div class="sb" aria-hidden="true"><picture><source media="(max-width:860px)" srcset="s-5-m.webp"><img src="s-5.webp" alt="" loading="lazy"></picture></div><div class="in">
+  <h2>Frequently asked questions</h2>
   <div id="qa" style="margin-top:22px"></div>
 </div></section>
-<section id="end" class="band"><div class="in">
-  <h2>Pehla bulawa, aapke jaisa</h2>
-  <p>Mauka chuno, kahani batao, aur apnon ko ek link mein bulao.</p>
-  <div class="chips"><a class="btn g" href="#designs">Designs dekho</a><a class="btn o wa" href="#order">WhatsApp par baat karo</a></div>
+<style>#end{position:relative;min-height:min(92svh,820px);display:grid;align-items:start;padding-top:clamp(64px,9svh,110px);background:#24081c;isolation:isolate;overflow:hidden}#end picture{position:absolute;z-index:-2;inset:0}#end picture img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}#end::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(70% 46% at 50% 24%,#2a0b2bb8,#2a0b2b00),linear-gradient(#0000 70%,#24061a)}#end .in{margin:0 auto}#end h2{text-shadow:0 3px 26px #1b0616}#end p{color:#fff0d8;text-shadow:0 1px 12px #1b0616}#end .btn.o{color:#fff3da;background:#2a0b2b73}</style>
+<section id="end" class="band"><picture><source media="(max-aspect-ratio:1/1)" srcset="h-aangan-m.webp"><img src="h-aangan.webp" alt="" loading="lazy"></picture><div class="in">
+  <h2>The first invite, just like you</h2>
+  <p>Choose the occasion, tell us your story, and call your people with one link.</p>
+  <div class="chips"><a class="btn g" href="#designs">See designs</a><a class="btn o wa" href="#order">Talk on WhatsApp</a></div>
 </div></section>
 
 <style>
@@ -288,95 +339,184 @@ footer .cp{grid-column:1/-1;border-top:1px solid #ffffff1f;padding-top:20px;marg
 .fab{position:fixed;z-index:30;right:16px;bottom:max(16px,env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#1fa855;box-shadow:0 10px 24px #0005}
 .fab svg{width:32px;height:32px}
 </style>
+<style>
+/* ===== royal rang: kahin safed ya khaali nahi ===== */
+:root{color-scheme:dark;--iv:#2c0718;--iv2:#ffffff14;--ink:#fbeed8;--mut:#dcc5a8;--line:#f0c16940;--gold2:#ffe3a6}
+html,body{background:#2c0718}h2{color:#ffe3a6}.kick,#occasions h3:not(a h3){color:#ffe3a6}
+header.on{background:#2c0718;backdrop-filter:none}header.on .logo{color:#fff3da}header.on nav a{color:#ffe9bd}header .btn,header:not(.on) .btn,header.on .btn{background:linear-gradient(#f3d692,#c9953e);color:#2a1606}header.on .mb{color:#ffe9bd!important}.logo em{background-image:linear-gradient(105deg,#ffd57a 0 36%,#fffdf0 50%,#ffd57a 64% 100%)!important}
+#how{background:linear-gradient(#24081c,#3d0b22)}#how h3{color:#ffe3a6}
+#designs,#occasions,#custom,#order,#faq{position:relative;isolation:isolate;overflow:clip;background:#2c0718}#occasions{background:#0d2a1c}#order{background:#0d2036;padding-bottom:clamp(56px,8vw,104px)}#faq{background:#12123c}
+.sb{position:absolute;z-index:-1;inset:0}.sb img{position:sticky;top:0;width:100%;height:100vh;height:100lvh;max-height:100%;object-fit:cover}.sb picture{display:contents}
+.chip{background:#ffffff12;color:#fbeed8;border-color:#f0c16959}#df button{color:#fbeed8!important}#df button[aria-pressed=true]{background:linear-gradient(#f3d692,#c9953e)!important;color:#2a1606!important;border-color:#f3d692!important}
+#custom .p{color:#ffe3a6;font-size:28px}s{opacity:.72;font-weight:500}.off{display:inline-block;margin-left:8px;padding:3px 10px;border-radius:99px;background:#1a7f45;color:#fff;font:700 13.5px/1.35 "Alegreya Sans",sans-serif;vertical-align:middle;white-space:nowrap}#custom .p s{font-size:20px}
+#custom .btn,.card .btn:not(.o){background:linear-gradient(#f3d692,#c9953e);color:#2a1606}
+form{background:#0a1a2ed9;border-color:#f0c1694d}input,select,textarea{background:#07131f;color:#fff;border-color:#f0c1695c}#order .num{color:#ffe3a6}#order .side p{color:var(--mut)}select option{background:#0d2036;color:#fff}
+.sup{display:grid;gap:4px;margin:6px 0 20px;padding:18px 20px;border-radius:20px;background:#0f5a30;color:#eafff1}.sup b{font:700 23px/1.2 "El Messiri",serif;color:#fff}.sup div{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.sup .btn{flex:1 1 120px;background:#fff3da;color:#0c4424}.sup .btn.o{background:none;color:#fff;border-color:#ffffffa6}
+.hx .sale{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 14px;max-width:none;margin:18px auto 0;padding:9px 20px;border-radius:18px;background:#1b0616c7;border:1px solid #f0c169;font-size:18px;text-shadow:none}.sale b{color:#ffd57a}.sale s{color:#e6d2b6}.sale strong{color:#fff;font-size:25px;font-family:"El Messiri",serif}.hx small{margin-top:10px}
+.fab i{position:absolute;top:-7px;right:-5px;padding:2px 7px;border-radius:99px;background:#ffe3a6;color:#2a1606;font:700 12.5px/1.4 "Alegreya Sans",sans-serif}.cu{display:none}
+.wide .btn.o,.card .btn.o{color:#fff3da}
+@media(max-width:1080px){.cu{display:block}}
+@media(max-width:700px){
+ body{font-size:17px}.band{padding-block:46px}.head{margin-bottom:22px;gap:10px}h2{font-size:31px}
+ #occ2,#lang{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding:2px 18px 6px}#occ2>*,#lang>*{flex:none}
+ #how ol{gap:12px}#custom .pic{aspect-ratio:16/11}footer{padding-block:40px 96px}footer .in>div:nth-child(3){display:none}
+ .hx .btn.o,header.on,#ft li{backdrop-filter:none}#top .hx h1 em,.logo em,.wide h3,.btn.g{animation:none!important;background-position:62% 0}.lit::after{display:none}
+ .hx .go{flex-wrap:nowrap}.hx .btn{flex:1 1 0;padding:10px 12px}
+ .fab{width:56px;height:56px;right:14px}
+}
+@media(max-width:480px){header .btn.wa{display:none}header .mb{margin-left:auto}header .logo{font-size:25px}}
+@media(max-width:860px){#feat{background-image:url(d-raat-m.webp)}}
+</style>
 <footer><div class="in">
-  <div><a class="logo" href="#top">InviteGhar</a><p style="margin-top:12px;max-width:24em">3D animated invitation websites, shaadi se birthday tak, WhatsApp ke liye ready.</p></div>
+  <div><a class="logo" href="#top"><img src="w-logo.svg" alt="" width="42" height="42"><span>Invite<em>Mahal</em></span></a><p style="margin-top:12px;max-width:24em">3D animated invitation websites, from weddings to birthdays, ready for WhatsApp.</p></div>
   <div><h3>Occasions</h3><ul id="f-occ"></ul></div>
-  <div><h3>Bhasha</h3><ul id="f-lang"></ul></div>
-  <div><h3>Madad</h3><ul><li><a href="card.html">Card khud banao</a></li><li><a href="#how">Kaise kaam karta hai</a></li><li><a href="#price">Price</a></li><li><a href="#faq">Sawal-jawab</a></li><li><a class="wa" href="#order">WhatsApp par baat karo</a></li></ul></div>
+  <div><h3>Language</h3><ul id="f-lang"></ul></div>
+  <div><h3>Help</h3><ul><li><a href="card.html">Make a card yourself</a></li><li><a href="biodata.html">Marriage biodata</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">Questions and answers</a></li><li><a class="wa" href="#order">24/7 WhatsApp support</a></li><li><a href="tel:+919967860091">Call +91 99678 60091</a></li></ul></div>
   <p class="cp" id="cp"></p>
 </div></footer>
-<a class="fab wa" href="#order" aria-label="WhatsApp par baat karo"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.6-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 5 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg></a>
+<a class="fab wa" href="#order" aria-label="24/7 WhatsApp support"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.6-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 5 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg><i>24/7</i></a>
 
+
+<style>
+/* ===== CHAMAK: gold that catches light on hover, touch and scroll ===== */
+.logo em,#top h1 em,.wide h3{background:linear-gradient(105deg,#a9701c 0 32%,#cf922f 42%,#f2c458 50%,#cf922f 58%,#a9701c 68% 100%) 100% 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sona 6s ease-in-out infinite}
+.wide h3{background-image:linear-gradient(105deg,#f0c566 0 34%,#fffbe6 50%,#f0c566 66% 100%)}
+@keyframes sona{0%,35%{background-position:100% 0}80%,100%{background-position:0 0}}
+.logo:hover em{animation-duration:1.6s}.logo svg{overflow:visible;transition:transform .35s,filter .35s}.logo:hover svg{transform:rotate(-4deg) scale(1.1);filter:drop-shadow(0 0 9px #ffc75acc)}
+.btn,#oc a,.card .pic,.plan,.fan a,#ft li,.kinds a{position:relative}
+.btn,.kinds a{overflow:hidden}
+.big::after,.btn::after,#oc a::after,.card .pic::after,.plan::after,.fan a::after,#ft li::after,.kinds a::after{content:"";position:absolute;z-index:3;inset:-20% -60%;pointer-events:none;background:linear-gradient(112deg,#0000 42%,#ffe9ac55 47%,#fffdf0b8 50%,#ffe9ac55 53%,#0000 58%);transform:translateX(-75%)}
+.plan,#ft li{overflow:hidden}
+:is(.big,.btn,#oc a,.card .pic,.plan,.fan a,#ft li,.kinds a):is(:hover,:focus-visible,.lit)::after{transform:translateX(75%);transition:transform .95s cubic-bezier(.3,.6,.3,1)}
+.btn{transition:transform .2s,box-shadow .3s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 26px #d79a3466}
+.btn.g{animation:dhadak 3.4s ease-in-out infinite}@keyframes dhadak{0%,70%,100%{box-shadow:0 0 0 0 #e9b65200}82%{box-shadow:0 0 0 9px #e9b65233,0 6px 24px #d79a3455}}
+#oc a,.card,.plan{transition:transform .35s,box-shadow .35s}
+#oc a:hover,.card:hover,.plan:hover{transform:translateY(-6px);box-shadow:0 0 0 2px #e9b652,0 20px 46px #3d0b2238}
+.card .pic img{transition:transform .9s}.card:hover .pic img{transform:scale(1.045)}
+#ft li:hover{border-color:#e9b652;background:#ffffff1a}
+.tara{position:fixed;z-index:60;left:0;top:0;width:var(--s);height:var(--s);margin:calc(var(--s)/-2);pointer-events:none;background:var(--c);clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);animation:tara .85s ease-out forwards}
+@keyframes tara{0%{transform:translate(var(--x),var(--y)) scale(0)}30%{transform:translate(calc(var(--x) + var(--dx)*.5),calc(var(--y) + var(--dy)*.5)) scale(1) rotate(40deg)}100%{transform:translate(calc(var(--x) + var(--dx)),calc(var(--y) + var(--dy) + 14px)) scale(0) rotate(110deg)}}
+@media(prefers-reduced-motion:reduce){.logo em,#top h1 em,.wide h3{background-position:62% 0}}
+</style>
+<script>
+(()=>{ // sparkles follow the pointer over shiny things; on phones they burst on tap, and tiles catch light as they scroll in
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const S='.logo,.big,.btn,#jl a,#oc a,.card,.plan,.fan a,#ft li,.kinds a,.chip,.ph',C=['#ffd977','#fff4cc','#eeb03f','#ff9fb4'];let last=0,n=0;
+ const star=(x,y,r)=>{if(n>34)return;n++;const e=document.createElement('i'),a=Math.random()*6.28,d=r*(.4+Math.random()*.6);e.className='tara';e.style.cssText=`--x:${x}px;--y:${y}px;--dx:${Math.cos(a)*d}px;--dy:${Math.sin(a)*d}px;--s:${8+Math.random()*13}px;--c:${C[Math.random()*4|0]}`;e.onanimationend=()=>{e.remove();n--};document.body.append(e)};
+ addEventListener('pointermove',e=>{if(e.pointerType!='mouse'||e.timeStamp-last<46||!e.target.closest?.(S))return;last=e.timeStamp;star(e.clientX,e.clientY,34)},{passive:true});
+ addEventListener('pointerdown',e=>{if(e.target.closest?.(S))for(let i=0;i<11;i++)star(e.clientX,e.clientY,74)},{passive:true});
+ const io=new IntersectionObserver(A=>A.forEach(a=>{if(!a.isIntersecting)return;io.unobserve(a.target);setTimeout(()=>{a.target.classList.add('lit');setTimeout(()=>a.target.classList.remove('lit'),1300)},Math.random()*380)}),{threshold:.55});
+ addEventListener('DOMContentLoaded',()=>document.querySelectorAll('#oc a,.card .pic,.big,.plan,#ft li').forEach(e=>io.observe(e)));
+})();
+</script>
 <script>
 {
 /* ======== YAHAN BADLO ======== */
-const BRAND='InviteGhar';
+const BRAND='InviteMahal';
 const WHATSAPP='919967860091';   // orders ka number: country code + number, sirf digits
 const DESIGNS=[  // id, naam, kis ke liye, ek line, detail, plan, demo link (khaali = jaldi aa raha)
- {id:'antarpat',n:'Antarpat',occ:'Marathi lagna',lang:'Marathi',img:'t-antarpat.webp',pos:'50% 62%',one:'Paithani ka antarpat girta hai, vadhu-var saamne',two:'Phete aur nath wali 3D jodi, shubhmangal savdhan, akshata ki barsaat aur shehnai. Poora card Marathi mein.',plan:'all',demo:'shubh-antarpat.html'},
- {id:'varat',n:'Dhol Tasha Varat',occ:'Marathi lagna',lang:'Marathi',img:'t-varat.webp',pos:'50% 72%',one:'Mehmaan dhol bajate hain, ghodi par navardev aata hai',two:'Har thaap par wada roshan hota hai, phir aatishbaazi aur dhol-tasha ke saath varat nikalti hai.',plan:'all',demo:'shubh-varat.html'},
- {id:'patrika',n:'Juni Lagnapatrika',occ:'Marathi lagna',lang:'Marathi',img:'t-patra.webp',pos:'50% 50%',one:'Lakh ki mohar todo, purani chitthi khulti hai',two:'Haldi rang ka lifafa, laal shaai ki chhapai aur santoor ki dhun. Bilkul dada-dadi ke zamane jaisi.',plan:'all',demo:'shubh-patrika.html'},
- {id:'ganesh',n:'Ganesh Dwar',occ:'Hindu vivah',lang:'Marathi',img:'t-ganesh.webp',pos:'50% 38%',one:'Mandir ka dwar khulta hai, kalash aur diye jagmagate hain',two:'Ghantiyan, genda phool, rangoli aur Shri Ganeshay Namah. Bansuri ki dhun ke saath.',plan:'all',demo:'shubh-ganesh-dwar.html'},
- {id:'mehendi',n:'Mehendi Mein Naam',occ:'Shaadi / Mehendi',lang:'Marathi',img:'t-mehendi.webp',pos:'50% 7%',one:'Mehendi mein chhupa dulhe ka naam dhoondho',two:'Mehendi khud banti hai, gulabon ke beech. Mehmaan naam dhoondh kar card kholte hain.',plan:'all',demo:'shubh-mehendi.html'},
- {id:'darwaza',n:'Shahi Darwaza',occ:'Nikah',img:'door.webp',one:'Nakkashi wala darwaza khulta hai, chiragh jalte hain',two:'3D darwaza, hara-sunehra card, music, countdown, saare functions, map aur RSVP. Auto scroll ke saath.',plan:'all',demo:'demo-nikah.html'},
- {id:'ringbox',n:'Ring Box',occ:'Sagai / Proposal',img:'ringq.webp',one:'Dibba khulta hai, anguthi chamakti hai',two:'Paanch chiragh, dil ki baatein, ring box aur "haan" par subah. Sagai ya proposal ke liye.',plan:'all',demo:'demo-manao.html'},
- {id:'jodi',n:'Jodi Characters',occ:'Shaadi / Sagai',img:'jodi.webp',one:'Aapki jodi, 3D characters mein',two:'Aapke jaise do pyare characters, safed gulab aur chhoti si kahani. Made for you mein.',plan:'custom',demo:'demo-manao.html'},
- {id:'bday',n:'Pehla Birthday',occ:'Birthday',img:'e-bday.webp',pos:'50% 92%',card:'birthday',one:'Gubbare, cake aur nanhe mehmaan',two:'PNG aur PDF card abhi khud banao. 3D website jaldi aa rahi hai.',plan:'all',demo:''},
- {id:'ghar',n:'Naya Ghar',occ:'Griha Pravesh',img:'e-ghar.webp',pos:'50% 78%',card:'ghar',one:'Naye ghar ka darwaza, swagat ke saath',two:'PNG aur PDF card abhi khud banao. 3D website jaldi aa rahi hai.',plan:'all',demo:''}];
+ {id:'divas',f:'Marathi',wide:1,n:'One Wedding Day',occ:'Marathi wedding',lang:'Marathi',img:'w-din.webp',pos:'50% 88%',one:'One courtyard, from morning to night',two:'Guests raise the sun, then scroll through the whole day: haldi in the morning, procession at noon, the wedding at dusk and lamps at night.',plan:'all',demo:'shubh-divas.html'},
+ {id:'vnw',f:'Viral',n:'Breaking News',occ:'Wedding',lang:'Hindi + English',img:'t-nw.webp',pos:'50% 50%',one:'Live on Khabar Mahal: who said yes?',plan:'all',demo:'breaking-news.html'},
+ {id:'vrn',f:'Viral',n:'Groom Run',occ:'Wedding / Sangeet',lang:'Hindi + English',img:'t-rn.webp',pos:'50% 50%',one:'Play the game and get the groom to the mandap',plan:'all',demo:'dulha-run.html'},
+ {id:'vck',f:'Viral',n:'Wedding Cup',occ:'Wedding / Sangeet',lang:'Hindi + English',img:'t-ck.webp',pos:'50% 50%',one:'Last over, 25 runs, two families',plan:'all',demo:'shaadi-cup.html'},
+ {id:'vtr',f:'Viral',n:'Horn OK Please',occ:'Wedding / Baraat',lang:'Hindi + English',img:'t-tr.webp',pos:'50% 50%',one:'Honk three times and the truck opens',plan:'all',demo:'horn-ok-please.html'},
+ {id:'vch',f:'Viral',n:'Chat Story',occ:'Wedding / Engagement',lang:'Hindi + English',img:'t-ch.webp',pos:'50% 50%',one:'The secret is out in the family group',plan:'all',demo:'chat-story.html'},
+ {id:'vbp',f:'Viral',n:'Boarding Pass',occ:'Destination wedding',lang:'Hindi + English',img:'t-bp.webp',pos:'50% 50%',one:'Tear the ticket and the plane takes off',plan:'all',demo:'boarding-pass.html'},
+ {id:'van',f:'Viral',n:'Old Cassette',occ:'Anniversary',lang:'Hindi + English',img:'t-an.webp',pos:'50% 50%',one:'Press play, the story begins in 2002',plan:'all',demo:'purani-cassette.html'},
+ {id:'xpb',f:'Punjabi',n:'Phulkari',occ:'Anand Karaj',lang:'Punjabi, Hinglish',img:'t-pb.webp',pos:'50% 60%',one:'The phulkari veil lifts to reveal the couple',plan:'all',demo:'shaadi-punjabi.html'},
+ {id:'xbn',f:'Bengali',n:'Shubho Drishti',occ:'Bengali wedding',lang:'English, Bengali',img:'t-bn.webp',pos:'50% 60%',one:'Move the betel leaves and the bride looks up',plan:'all',demo:'shaadi-bengali.html'},
+ {id:'xtm',f:'Tamil',n:'Kolam',occ:'Tamil wedding',lang:'English, Tamil',img:'t-tm.webp',pos:'50% 60%',one:'A kolam draws itself at the doorstep',plan:'all',demo:'shaadi-tamil.html'},
+ {id:'xmu',f:'Nikah',n:'Moonlit Night',occ:'Nikah',lang:'Hindi + English',img:'t-mu.webp',pos:'50% 60%',one:'The moon rises and the jaali opens',plan:'all',demo:'nikah-chaand.html'},
+ {id:'xgj',f:'Gujarati',n:'Garba Lamp',occ:'Gujarati wedding',lang:'Gujarati, Hinglish',img:'t-gj.webp',pos:'50% 60%',one:'Place the lamp and light dances all around',plan:'all',demo:'shaadi-gujarati.html'},
+ {id:'xbd1',f:'Birthday',n:'Blow the Candle',occ:'Birthday',lang:'Hindi + English',img:'t-bd1.webp',pos:'50% 60%',one:'Guests blow, the candle goes out',plan:'all',demo:'birthday.html'},
+ {id:'xfw',f:'Farewell',n:'Old Locker',occ:'Farewell',lang:'Hindi + English',img:'t-fw.webp',pos:'50% 60%',one:'The locker opens and memories tumble out',plan:'all',demo:'farewell.html'},
+ {id:'xrj',f:'Rajasthani',n:'Puppet Show',occ:'Rajasthani wedding',lang:'Hindi',img:'t-rj.webp',pos:'50% 60%',one:'Puppet king and queen dance and open the curtain',plan:'all',demo:'shaadi-rajasthani.html'},
+ {id:'xhi',f:'Hindi',n:'The Sehra',occ:'North Indian wedding',lang:'Hindi',img:'t-hi.webp',pos:'50% 60%',one:'The sehra strings sway at your touch',plan:'all',demo:'shaadi-hindi.html'},
+ {id:'xcr',f:'Christian',n:'Rose Window',occ:'Christian wedding',lang:'English',img:'t-cr.webp',pos:'50% 60%',one:'The bell rings and the stained glass glows',plan:'all',demo:'wedding-christian.html'},
+ {id:'xgp',f:'Housewarming',n:'New Key',occ:'Housewarming',lang:'Hindi',img:'t-gp.webp',pos:'50% 60%',one:'The key turns and the new home opens',plan:'all',demo:'griha-pravesh.html'},
+ {id:'xdk',f:'Shop',n:'Ribbon Cutting',occ:'Shop opening',lang:'Hindi + English',img:'t-dk.webp',pos:'50% 60%',one:'Guests cut the ribbon and the shutter rises',plan:'all',demo:'udghatan.html'},
+ {id:'xgb',f:'Baby shower',n:'The Cradle',occ:'Baby shower',lang:'Hindi',img:'t-gb.webp',pos:'50% 60%',one:'Rock the cradle to reveal the baby news',plan:'all',demo:'godh-bharai.html'},
+ {id:'xdw',f:'Festival',n:'Lamp to Lamp',occ:'Diwali / Festival',lang:'Hindi + English',img:'t-dw.webp',pos:'50% 60%',one:'Light one lamp and all the others glow',plan:'all',demo:'diwali.html'},
+ {id:'xof',f:'Office',n:'The Lift',occ:'Annual day / Party',lang:'English',img:'t-of.webp',pos:'50% 60%',one:'The lift rides to floor 25 and the party opens',plan:'all',demo:'office-party.html'},
+ {id:'xas',f:'Assamese',n:'Gamosa Welcome',occ:'Assamese wedding',lang:'English, Assamese',img:'t-as.webp',pos:'50% 60%',one:'A gamosa unfolds to welcome you',plan:'all',demo:'shaadi-assamese.html'},
+ {id:'xks',f:'Kashmiri',n:'Chinar Leaves',occ:'Kashmiri wedding',lang:'English',img:'t-ks.webp',pos:'50% 60%',one:'Chinar leaves drift in the wind',plan:'all',demo:'shaadi-kashmiri.html'},
+ {id:'xbd',f:'Buddhist',n:'White Lotus',occ:'Mangal Parinay',lang:'Marathi',img:'t-bd.webp',pos:'50% 60%',one:'A lotus blooms on still water',plan:'all',demo:'mangal-parinay.html'},
+ {id:'wada',f:'Marathi',n:'Wedding Home',occ:'Marathi wedding',lang:'Marathi',img:'t-wada.webp',pos:'50% 60%',one:'Guests knock and the door opens',plan:'all',demo:'shubh-wada.html'},
+ {id:'antarpat',f:'Marathi',n:'Antarpat',occ:'Marathi wedding',lang:'Marathi',img:'t-antarpat.webp',pos:'50% 62%',one:'The Paithani antarpat falls, bride and groom face to face',plan:'all',demo:'shubh-antarpat.html'},
+ {id:'varat',f:'Marathi',n:'Dhol Tasha Procession',occ:'Marathi wedding',lang:'Marathi',img:'t-varat.webp',pos:'50% 72%',one:'Guests play the dhol and the groom rides in',plan:'all',demo:'shubh-varat.html'},
+ {id:'patrika',f:'Marathi',n:'The Old Letter',occ:'Marathi wedding',lang:'Marathi',img:'t-patra.webp',pos:'50% 50%',one:'Break the wax seal and an old letter opens',plan:'all',demo:'shubh-patrika.html'},
+ {id:'ganesh',f:'Marathi',n:'Ganesh Door',occ:'Hindu wedding',lang:'Marathi',img:'t-ganesh.webp',pos:'50% 38%',one:'The temple door opens, kalash and lamps aglow',plan:'all',demo:'shubh-ganesh-dwar.html'},
+ {id:'mehendi',f:'Marathi',n:'Name in the Mehendi',occ:'Wedding / Mehendi',lang:'Marathi',img:'t-mehendi.webp',pos:'50% 7%',one:'Find the groom’s name hidden in the mehendi',plan:'all',demo:'shubh-mehendi.html'},
+ {id:'darwaza',f:'Nikah',n:'Royal Door',occ:'Nikah',img:'door.webp',one:'A carved door opens and the lamps light up',plan:'all',demo:'demo-nikah.html'},
+ {id:'ringbox',f:'Engagement',n:'Ring Box',occ:'Engagement / Proposal',img:'ringq.webp',one:'The box opens and the ring sparkles',plan:'all',demo:'demo-manao.html'},
+ {id:'jodi',f:'Engagement',n:'Couple Characters',occ:'Wedding / Engagement',img:'jodi.webp',one:'The two of you as 3D characters',plan:'custom',demo:'demo-manao.html'}];
 const PLANS=[
- {id:'all',t:'Launch offer · sab kuch ek daam mein',n:'Har invitation',p:1499,mrp:2199,hot:1,f:['Koi bhi design, aapke naam aur tareekh','Saare function ek hi link mein','Apna rang, theme aur bhasha','Music, auto scroll aur countdown','Google Maps, calendar aur WhatsApp RSVP','48 ghante tak unlimited badlav']},
- {id:'custom',t:'Made for you',n:'Apna naya design',p:2199,f:['Sirf aapke liye bilkul naya 3D design','Aapki jodi ke 3D characters','Khaas intro: darwaza, ring box ya mandap','Proposal ya manao page bhi','Har invitation wali saari cheezein','48 ghante tak unlimited badlav']}];
-const OCC=[
- ['Shaadi','Pehli rasm se aakhri vidaai tak','p-lagna.webp'],
- ['Sagai / Engagement','Nayi kahani ki pehli angoothi','ringq.webp'],
- ['Birthday','Chhote kadam, badi khushiyan','','#1a3f8f'],
- ['Griha Pravesh','Naye ghar mein apnon ke saath','','#0f5b52'],
- ['Office event','Launch, annual day aur party','','#2a3440'],
- ['Proposal','Dil ki baat, khoobsurat andaaz mein','jodi.webp']];
-const OCC2=['Haldi','Mehendi','Sangeet','Reception','Anniversary','Baby shower','Naamkaran','Nikah','Anand Karaj','Christian wedding','Festival party','Kuch aur'];
-const LANG=['Hindi','English','Marathi','Gujarati','Punjabi','Urdu','Bengali','Tamil','Telugu','Kannada','Malayalam'];
+ {id:'all',t:'Launch offer · one price, everything included',n:'Any invitation',p:1499,mrp:2149,hot:1,f:['Any design, with your names and date','All functions in one link','Your colours, theme and language','Music, auto scroll and countdown','Google Maps, calendar and WhatsApp RSVP','Unlimited changes for 48 hours']},
+ {id:'custom',t:'Made for you',n:'My own new design',p:2199,mrp:3149,f:['A brand new 3D design only for you','3D characters of the two of you','A special intro: door, ring box or mandap','Proposal or “make up” page too','Everything in the invitation plan','Unlimited changes for 48 hours']}];
+const OCC=[  // naam, ek line, photo, photo ka kaun sa hissa
+ ['Wedding','From the first ritual to the final farewell','oc-shaadi.webp','50% 84%'],
+ ['Engagement','The first ring of a new story','oc-sagai.webp','50% 40%'],
+ ['Birthday','Small steps, big celebrations','oc-bday.webp','50% 62%'],
+ ['Housewarming','In your new home, with your own people','oc-ghar.webp','50% 50%'],
+ ['Office event','Launch, annual day and party','oc-office.webp','50% 62%'],
+ ['Proposal','Say it from the heart, beautifully','oc-proposal.webp','50% 55%']];
+const OCC2=['Farewell','Destination wedding','Shop opening','Haldi','Mehendi','Sangeet','Reception','Anniversary','Baby shower','Naming ceremony','Nikah','Anand Karaj','Christian wedding','Festival party','Something else'];
+const LANG=['Hindi','English','Marathi','Gujarati','Punjabi','Urdu','Bengali','Tamil','Telugu','Kannada','Malayalam','Assamese'];
 const FEAT=[
- ['RSVP','Kaun aa raha hai, kitne log, har function ke liye alag. Jawab seedha aapke WhatsApp par.','M8 6h26v30H8z|M14 16l4 4 8-8|M14 28h14'],
- ['Map aur rasta','Har function ke saath jagah aur Google Maps ka button. "Kahan hai?" wale phone kam.','M21 4a11 11 0 0 1 11 11c0 9-11 23-11 23S10 24 10 15A11 11 0 0 1 21 4Z|M21 11a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z'],
- ['Saare functions','Haldi se Reception tak, har ek ki tareekh, samay aur jagah. Ek click mein calendar mein.','M6 10h30v26H6z|M6 17h30|M14 5v9|M28 5v9'],
- ['Music aur awaaz','Pyara sa music, bhajan ya tilawat, jo aap chaho. Mehmaan ek tap se band bhi kar sakte hain.','M16 30V9l18-4v21|M16 30a5 5 0 1 1-5-5 5 5 0 0 1 5 5Z|M34 26a5 5 0 1 1-5-5 5 5 0 0 1 5 5Z'],
- ['Apne aap scroll','Card khulte hi khud dheere dheere chalta hai. Bade-buzurg bhi aaram se dekh lete hain.','M21 6v30|M12 27l9 9 9-9|M12 12l9-6 9 6'],
- ['Har phone par','Android ho ya iPhone, koi app nahi. WhatsApp ka link dabao aur khul gaya.','M13 4h16v34H13z|M19 33h4']];
+ ['The guest’s name','Every guest gets a personal link. Their name appears first, in golden letters.','M21 6a7 7 0 1 1 0 14 7 7 0 0 1 0-14Z|M8 36c1-8 6-12 13-12s12 4 13 12'],
+ ['RSVP','Who is coming and how many, separately for each function. Replies come straight to your WhatsApp.','M8 6h26v30H8z|M14 16l4 4 8-8|M14 28h14'],
+ ['Map and directions','Venue and a Google Maps button with every function. Fewer "where is it?" calls.','M21 4a11 11 0 0 1 11 11c0 9-11 23-11 23S10 24 10 15A11 11 0 0 1 21 4Z|M21 11a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z'],
+ ['All functions','From haldi to reception, each with its date, time and venue. One tap adds it to the calendar.','M6 10h30v26H6z|M6 17h30|M14 5v9|M28 5v9'],
+ ['Music and sound','Lovely music, a bhajan or a recitation, whatever you like. Guests can mute it with one tap.','M16 30V9l18-4v21|M16 30a5 5 0 1 1-5-5 5 5 0 0 1 5 5Z|M34 26a5 5 0 1 1-5-5 5 5 0 0 1 5 5Z'],
+ ['Scrolls by itself','Once opened, the card moves slowly on its own. Easy for elders to enjoy too.','M21 6v30|M12 27l9 9 9-9|M12 12l9-6 9 6'],
+ ['On every phone','Android or iPhone, no app needed. Tap the WhatsApp link and it opens.','M13 4h16v34H13z|M19 33h4']];
 const QA=[
- ['PNG ya PDF card mil sakta hai?','Haan. "Card banao" page par naam aur tareekh bharo, card turant PNG ya PDF mein milta hai. Mehmaanon ke naam likho to har ek ka alag card banta hai. Yeh free hai, aur card par neeche chhota sa InviteGhar likha aata hai.'],
- ['Invitation website kya hoti hai?','Ek chhoti si website jo sirf aapke function ke liye banti hai. Usme animation, aapke naam, saare functions, map aur RSVP hote hain. Mehmaan WhatsApp ke link se khol lete hain.'],
- ['Kya pay karne se pehle dekh sakte hain?','Haan. Hum pehla draft free mein bana kar link bhejte hain. Pasand aaye tabhi order pakka hota hai.'],
- ['Haldi, shaadi aur reception sab ek saath?','Haan, ek hi invitation mein jitne chahe functions, sabki alag tareekh, samay aur jagah.'],
- ['Link kab tak chalega?','Function ke ek saal baad tak. Hamesha ke liye rakhna ho to bata dena.'],
- ['Kya sirf shaadi ke liye hai?','Nahi. Sagai, birthday, griha pravesh, baby shower, anniversary, office event, har khushi ke liye.'],
- ['Apni bhasha aur rivaaj ke hisaab se?','Bilkul. Hindi, Marathi, Gujarati, Punjabi, Urdu, Bengali, South Indian bhashayein ya English. Har dharm ki rasmon ke hisaab se.'],
- ['Mehmaanon ko sign in karna padega?','Nahi. Woh card mein naam likhkar button dabate hain, aur jawab aapke WhatsApp par aa jaata hai.'],
- ['Kitni baar badlav kar sakte hain?','Draft milne ke baad 48 ghante tak jitne chahe badlav, naam, tareekh, rang, photo, sab free. Uske baad chhote badlav bhi ho jaate hain, bas WhatsApp kar dena.'],
- ['Card kitne din mein milega?','Ready design 1 se 2 din mein. Made for you mein naya 3D design banta hai, usme 5 se 7 din.'],
- ['Payment kaise hota hai?','UPI se. 50% order pakka karne par, baaki final link se pehle.']];
+ ['How do I get help?','Message us on WhatsApp, 24/7. We help you choose a design, make changes and share the link with your guests.'],
+ ['Can I get a PNG or PDF card?','Yes. Fill in the names and date on the "Create Card" page, see your card and order it on WhatsApp for ₹249. You get both PNG and PDF, and a separate card for every guest’s name.'],
+ ['What is an invitation website?','A small website made only for your function, with animation, your names, all functions, map and RSVP. Guests open it from a WhatsApp link.'],
+ ['Can I see it before paying?','Yes. We make the first draft free and send you the link. The order is confirmed only if you like it.'],
+ ['Haldi, wedding and reception all together?','Yes, as many functions as you want in one invitation, each with its own date, time and venue.'],
+ ['How long does the link work?','For one year after the function. If you want to keep it forever, just tell us.'],
+ ['Is it only for weddings?','No. Engagement, birthday, housewarming, farewell, shop opening, baby shower, anniversary, office event, every occasion.'],
+ ['In my own language and traditions?','Of course. Hindi, Marathi, Gujarati, Punjabi, Urdu, Bengali, South Indian languages or English, following the rituals of every faith.'],
+ ['Do guests have to sign in?','No. They type their name in the card and press a button, and the reply reaches your WhatsApp.'],
+ ['How many times can I make changes?','Unlimited changes for 48 hours after the draft: names, date, colours, photos, all free. Small changes later are fine too, just WhatsApp us.'],
+ ['How many days does it take?','A ready design takes 1 to 2 days. “Made for you” is a new 3D design and takes 5 to 7 days.'],
+ ['How do I pay?','By UPI. 50% to confirm the order, the rest before the final link.']];
 /* ============================= */
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const rs=n=>'₹'+n.toLocaleString('en-IN'),P=Object.fromEntries(PLANS.map(p=>[p.id,p]));
 const mini={hv:'<div class="mc hv"><i class="fr"></i><i class="gd"></i><span class="k">शुभ विवाह</span><b>Rohan</b><em>weds</em><b>Ananya</b></div>',bd:'<div class="mc bd"><i class="fr"></i><span class="k">Happy</span><span class="big">1st</span><b>Aarav</b><span class="bl"><i></i><i></i><i></i></span></div>',gh:'<div class="mc gh"><i class="fr"></i><i class="roof"></i><span class="k" style="margin-top:30%">गृह प्रवेश</span><b>Sharma Parivaar</b></div>'};
-const motif='<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4 61 22 82 18 78 39 96 50 78 61 82 82 61 78 50 96 39 78 18 82 22 61 4 50 22 39 18 18 39 22Z" fill="none" stroke="#fff" stroke-width="3"/><path d="M50 22 58 42 78 50 58 58 50 78 42 58 22 50 42 42Z" fill="#fff"/></svg>';
-$('oc').innerHTML=OCC.map(([n,d,img,c])=>`<li><a href="#designs" style="--c:${img?`url(${img})`:c}">${img?'':motif}<span class="ar">→</span><h3>${esc(n)}</h3><p>${esc(d)}</p></a></li>`).join('');
+$('oc').innerHTML=OCC.map(([n,d,img,p])=>`<li><a href="#designs"><img src="${img}" alt="" loading="lazy" style="--p:${p}"><span class="ar">→</span><h3>${esc(n)}</h3><p>${esc(d)}</p></a></li>`).join('');
 $('occ2').innerHTML=OCC2.map(o=>`<a class="chip" href="#order" data-occ="${esc(o)}">${esc(o)}</a>`).join('');
 $('lang').innerHTML=LANG.map(l=>`<a class="chip" href="#order" data-lang="${esc(l)}">${esc(l)}</a>`).join('');
-$('dg').innerHTML=DESIGNS.map(d=>{const p=P[d.plan],soon=!d.demo;return`<li class="card${soon&&!d.card?' soon':''}"><a class="pic" ${d.card?`href="card.html?occ=${d.card}"`:soon?'':`href="${d.demo}" target="_blank" rel="noopener"`} aria-label="${esc(d.n)} demo">${d.img?`<img src="${d.img}" alt="" loading="lazy" style="object-position:${d.pos||'50% 50%'}">`:mini[d.mc]}<span class="tag${soon?' s':''}">${d.card?'Free card taiyaar':soon?'Jaldi aa raha hai':'Live demo'}</span></a><div class="b"><p class="m"><span>${esc(d.occ)}</span><span>·</span><span>${d.lang?esc(d.lang)+' card':'Invitation website'}</span></p><h3>${esc(d.n)}</h3><p class="one">${esc(d.one)}</p><p class="two">${esc(d.two)}</p><p class="pr">${p.mrp?`<s>${rs(p.mrp)}</s>`:''}<strong>${rs(p.p)}</strong><span>${d.card?'3D website':p.mrp?'sab kuch shaamil':'made for you'}</span></p><div class="ac">${d.card?`<a class="btn" href="card.html?occ=${d.card}">Card abhi banao</a>`:soon?'<span class="btn">Jaldi aa raha hai</span>':`<a class="btn o" href="${d.demo}" target="_blank" rel="noopener">Demo dekho</a><a class="btn" href="#order" data-des="${d.id}">Mera banao</a>`}</div></div></li>`}).join('');
+const mix=(()=>{const a=DESIGNS.filter(d=>!d.wide),v=a.filter(d=>d.f=='Viral'),o=a.filter(d=>d.f!='Viral'),r=[];while(v.length||o.length)r.push(...v.splice(0,1),...o.splice(0,2));return r})(),dgs=['All','Viral',...new Set(DESIGNS.map(d=>d.f).filter(x=>x!='Viral'))],dgShow=f=>{document.querySelectorAll('#df button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f==f));$('dg').innerHTML=(f=='All'?mix:DESIGNS.filter(d=>d.f==f)).map(d=>{const p=P[d.plan],live=d.demo;return`<li><div class="card"><a class="pic" ${live?`href="${d.demo}" target="_blank" rel="noopener"`:`href="card.html?occ=${d.card}"`} aria-label="${esc(d.n)}"><img src="${d.img}" alt="" loading="lazy" style="object-position:${d.pos||'50% 50%'}"></a><span class="tag">${live?'Live demo':'Free card'}</span><div class="b"><p class="m">${esc(d.occ)}</p><h3>${esc(d.n)}</h3><p class="one">${esc(d.one)}</p><p class="pr">${p.mrp?`<s>${rs(p.mrp)}</s>`:''}<strong>${rs(p.p)}</strong>${p.mrp?'<span class="off">30% OFF</span>':''}</p><div class="ac">${live?`<a class="btn o" href="${d.demo}" target="_blank" rel="noopener">Demo</a><a class="btn" href="#order" data-des="${d.id}">Make mine</a>`:`<a class="btn" href="card.html?occ=${d.card}">Make a card</a>`}</div></div></div></li>`}).join('');$('dg').scrollLeft=0;$('dg').style.justifyContent=$('dg').children.length<4?'safe center':''};
+$('df').innerHTML=dgs.map(f=>`<button type="button" class="chip" data-f="${f}">${f}</button>`).join('');$('df').onclick=e=>{const b=e.target.closest('button');if(b)dgShow(b.dataset.f)};dgShow('All');
+$('dn').onclick=e=>{const v=e.target.dataset.s;if(v)$('dg').scrollBy({left:v*$('dg').clientWidth*.7,behavior:'smooth'})};
 $('ft').innerHTML=FEAT.map(([h,p,d])=>`<li><svg viewBox="0 0 42 42" fill="none" stroke="#e0a83c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d.split('|').map(x=>`<path d="${x}"/>`).join('')}</svg><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('');
-$('plans').innerHTML=PLANS.map(p=>`<div class="plan${p.hot?' hot':''}"><span class="t">${esc(p.t)}</span><h3>${esc(p.n)}</h3>${p.mrp?`<p class="was"><s>${rs(p.mrp)}</s> <b>${Math.round((1-p.p/p.mrp)*100)}% OFF</b></p>`:'<p class="was">&nbsp;</p>'}<p class="p">${rs(p.p)} <small>ek baar</small></p><ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn" href="#order" data-plan="${p.id}">Abhi order karo</a></div>`).join('');
 $('qa').innerHTML=QA.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
 $('f-occ').innerHTML=OCC.map(o=>`<li><a href="#designs">${esc(o[0])}</a></li>`).join('');
 $('f-lang').innerHTML=LANG.slice(0,6).map(l=>`<li><a href="#order" data-lang="${esc(l)}">${esc(l)}</a></li>`).join('');
-$('cp').textContent=`© ${new Date().getFullYear()} ${BRAND} · Har khushi ka invitation`;
+$('cp').textContent=`© ${new Date().getFullYear()} ${BRAND} · Royal invitations, for everyone`;
 const allOcc=[...OCC.map(o=>o[0]),...OCC2];
 $('o-occ').innerHTML=allOcc.map(o=>`<option>${esc(o)}</option>`).join('');
-$('o-des').innerHTML=DESIGNS.filter(d=>d.demo).map(d=>`<option value="${d.id}">${esc(d.n)}</option>`).join('')+'<option value="">Abhi pakka nahi</option><option value="naya">Naya design chahiye</option>';
-$('o-plan').innerHTML=PLANS.map(p=>`<option value="${p.id}">${esc(p.n)} (${rs(p.p)})</option>`).join('')+'';
-$('o-lang').innerHTML=['Hindi + English',...LANG,'Kuch aur'].map(l=>`<option>${esc(l)}</option>`).join('');
+$('o-des').innerHTML=DESIGNS.filter(d=>d.demo).map(d=>`<option value="${d.id}">${esc(d.n)}</option>`).join('')+'<option value="">Not sure yet</option><option value="naya">I want a new design</option>';
+$('o-plan').innerHTML=PLANS.map(p=>`<option value="${p.id}">${esc(p.n)} (${rs(p.p)}, 30% off)</option>`).join('')+'';
+$('o-lang').innerHTML=['Hindi + English',...LANG,'Something else'].map(l=>`<option>${esc(l)}</option>`).join('');
 $('o-plan').value='all';$('o-des').value='';
 $('numtxt').textContent=WHATSAPP?'WhatsApp: +'+WHATSAPP.replace(/^91/,'91 '):'';
 const wa=t=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
 const msg=()=>{const v=i=>$(i).value.trim(),pl=P[$('o-plan').value],de=DESIGNS.find(d=>d.id==$('o-des').value),d=v('o-date');let ds='';if(d){const[y,m,dd]=d.split('-').map(Number);ds=new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'long',year:'numeric'}).format(new Date(y,m-1,dd))}
- return[`Hello ${BRAND}!`,'Mujhe invitation banwana hai.',`Occasion: ${v('o-occ')}`,`Design: ${de?de.n:$('o-des').value=='naya'?'Naya design':'Abhi pakka nahi'}`,`Plan: ${pl?pl.n+' ('+rs(pl.p)+')':'Abhi pakka nahi'}`,ds&&`Tareekh: ${ds}`,`Bhasha: ${v('o-lang')}`,v('o-city')&&`Shehar: ${v('o-city')}`,v('o-note')&&`Note: ${v('o-note')}`,v('o-name')&&`Naam: ${v('o-name')}`].filter(Boolean).join('\n')};
+ return[`Hello ${BRAND}!`,'I want an invitation made.',`Occasion: ${v('o-occ')}`,`Design: ${de?de.n:$('o-des').value=='naya'?'New design':'Not sure yet'}`,`Plan: ${pl?pl.n+' ('+rs(pl.p)+')':'Not sure yet'}`,ds&&`Date: ${ds}`,`Language: ${v('o-lang')}`,v('o-city')&&`City: ${v('o-city')}`,v('o-note')&&`Note: ${v('o-note')}`,v('o-name')&&`Name: ${v('o-name')}`].filter(Boolean).join('\n')};
 const upd=()=>$('o-send').href=wa(msg());
 $('f').addEventListener('input',upd);$('f').addEventListener('change',upd);$('f').addEventListener('submit',e=>e.preventDefault());upd();
-document.querySelectorAll('a.wa').forEach(a=>{if(!a.closest('#end')){a.href=wa(`Hello ${BRAND}! Mujhe invitation ke baare mein jaanna hai.`);a.target='_blank';a.rel='noopener'}});
+document.querySelectorAll('a.wa').forEach(a=>{if(!a.closest('#end')){a.href=wa(`Hello ${BRAND}! I want to know more about your invitations.`);a.target='_blank';a.rel='noopener'}});
 const setSel=(id,val)=>{const s=$(id);if([...s.options].some(o=>o.value==val||o.text==val))s.value=val};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-plan],[data-des],[data-occ],[data-lang]');if(!b)return;const d=b.dataset;
  if(d.plan)setSel('o-plan',d.plan);if(d.des){setSel('o-des',d.des);const x=DESIGNS.find(q=>q.id==d.des);if(x){setSel('o-plan',x.plan);setSel('o-lang',x.lang||'Hindi + English')}}if(d.occ)setSel('o-occ',d.occ);if(d.lang)setSel('o-lang',d.lang);upd()});
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script src="raksha.js"></script>
 </body>
 </html>

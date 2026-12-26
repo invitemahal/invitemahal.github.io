@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>नए घर में प्रवेश</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="शर्मा परिवार के गृह प्रवेश का निमंत्रण। चाबी घुमाइए।">
+<meta name="theme-color" content="#3a1c0b">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Laila:wght@700&family=Tiro+Devanagari+Hindi&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<link rel="stylesheet" href="mahal.css">
+<style>:root{--op:#3a1c0b;--bg:#fdf7ec;--ink:#2f1d10;--mut:#6b5542;--acc:#a0431a;--acc2:#a97a18;--card:#fffdf7;--line:#eadbbd;--hf:"Laila",serif;--dev:"Tiro Devanagari Hindi",serif}</style>
+</head>
+<body>
+<script src="inv.js"></script>
+<script src="x.js"></script>
+<script src="mahal.js"></script>
+<script>
+/* Yahan se naam, tareekh, jagah aur WhatsApp number badlo */
+window.INV={wide:'w-gp',demo:true,
+ home:"index.html",
+ lang:"hi",
+ whatsapp:"",
+ music:"m-ghar.mp3",
+ title:"गृह प्रवेश",
+ blessing:"॥ श्री गणेशाय नमः ॥",
+ invite:"ईंट हमने रखी है, घर आपके आने से बनेगा। वास्तु पूजा और भोजन पर आप सपरिवार पधारें।",
+ solo:{name:"शर्मा परिवार",
+ full:"हमारा नया पता",
+ kick:"एक सपना, एक चाबी",
+ photo:"x-gp-2.webp",
+ text:"ए-204, नीम कुंज, भोपाल"},
+ events:[{k:"puja",
+ n:"गणेश पूजा और हवन",
+ desc:"नए घर का पहला मंत्र।",
+ d:"2027-02-11",
+ t:"09:15",
+ v:"ए-204, नीम कुंज, भोपाल",
+ main:true},{k:"shaadi",
+ n:"कलश प्रवेश",
+ desc:"दहलीज़ पर रंगोली और मंगल कलश।",
+ d:"2027-02-11",
+ t:"11:00",
+ v:"ए-204, नीम कुंज, भोपाल"},{k:"reception",
+ n:"भोजन",
+ desc:"पहली रसोई का प्रसाद।",
+ d:"2027-02-11",
+ t:"13:00",
+ v:"ए-204, नीम कुंज, भोपाल"}],
+ photos:[{src:"x-gp-1.webp",
+ cap:"दहलीज़"},{src:"x-gp-2.webp",
+ cap:"पहला क़दम"}],
+ family:"सीमा और राकेश शर्मा",
+ closing:"आपके आगमन की प्रतीक्षा में",
+ T:{title:"गृह प्रवेश",
+ sh:"पूजा कब है?",
+ cd:"शुभ मुहूर्त",
+ eh:"उस दिन के कार्यक्रम",
+ en:"कार्यक्रम",
+ rw:"किसमें आएँगे?",
+ gk:"घर की झलक",
+ gh:"हमारा नया घर",
+ ty:"हमारे घर को घर बनाने के लिए धन्यवाद",
+ my:(n,g,b,k,e)=>`नमस्ते!${n?` ${n} की ओर से:`:''} गृह प्रवेश में हम ${k} लोग ज़रूर आएँगे।${e?'\nकार्यक्रम: '+e:''}\nनए घर की बहुत-बहुत बधाई!`,
+ mn:(n)=>`नमस्ते!${n?` ${n} की ओर से:`:''} नए घर की ढेर सारी शुभकामनाएँ। इस बार हम नहीं आ पाएँगे।`},
+ extra:"<section class=\"sec rv\" id=\"s-ghar\"><p class=\"kick\">घर घूमिए</p><h2>हर कमरे की बत्ती जलाइए</h2><p class=\"sub\">खिड़की को छुइए</p><div id=\"ghr\"></div><p id=\"gl\" aria-live=\"polite\">पाँच कमरे अँधेरे में आपकी राह देख रहे हैं।</p></section>"};
+window.SHOW={open:"chaabi",
+ snd:"kh-chaabi.mp3",
+ hd:"॥ श्री गणेशाय नमः ॥",
+ ask:"यह चाबी नई है,<br>पहली बार आप घुमाइए।",
+ btn:"चाबी घुमाओ",
+ way:"रास्ता देखें",
+ pop:"haldi",
+ sc:[{i:"gp-2",
+ k:"haldi",
+ h:[["p.g","शर्मा परिवार का"],["h2","गृह प्रवेश"],["o"],["p.t","नया घर, पुराने अपने"]]},{i:"gp-1",
+ k:"petal",
+ e:0,
+ h:[["h2","पूजा और हवन"]]}],
+ end:{i:"gp-3",
+ k:"lamp",
+ h:[["h3","एक दीया<br>हमारी चौखट पर"],["p.g","नए घर को<br>अपनी रोशनी दीजिए"]],
+ btn:"दीया जलाओ",
+ done:"घर रोशन हो गया! एक और?",
+ fx:"lamp",
+ n:18}};
+SHOW.ready=()=>{const RM=[['पूजा घर','पहला दीया यहीं जलेगा।',60,150,'M30 40q10-26 20 0z'],['रसोई','पहला हलवा आपके लिए बनेगा।',150,150,'M22 44h36v-14H22zM30 30v-8M50 30v-8'],['बैठक','चाय यहाँ मिलेगी, गपशप मुफ़्त।',240,150,'M16 46h48v-12H16zM22 34v-8h36v8'],['बच्चों का कमरा','दीवार पर पहली ड्रॉइंग बन चुकी है।',105,75,'M40 20l5 10 11 1-8 8 2 11-10-5-10 5 2-11-8-8 11-1z'],['छत','शाम यहाँ रुकती है।',195,75,'M40 20a14 14 0 1 0 10 24 12 12 0 1 1-10-24z']];
+ document.getElementById('ghr').innerHTML='<svg class="ghar" viewBox="0 0 380 270" role="group" aria-label="घर"><defs><linearGradient id="as" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2350"/><stop offset="1" stop-color="#7a5a8c"/></linearGradient></defs><rect width="380" height="270" fill="url(#as)"/><g fill="#fff"><circle cx="40" cy="30" r="1.6"/><circle cx="92" cy="18" r="1.2"/><circle cx="330" cy="26" r="1.6"/><circle cx="300" cy="54" r="1.2"/><circle cx="352" cy="70" r="1.4"/></g><rect y="238" width="380" height="32" fill="#2c3b2c"/><path d="M48 142h284v98H48Z" fill="#e8c9a0"/><path d="M92 66h196v78H92Z" fill="#f1d9b4"/><path d="M80 66 190 18l110 48Z" fill="#9c3f22"/><path d="M40 142h300v9H40Z" fill="#9c3f22"/>'+RM.map((r,i)=>`<g class="rm" data-i="${i}" tabindex="0" role="button" aria-label="${r[0]}" transform="translate(${r[2]} ${r[3]})"><rect class="w" width="80" height="60" rx="8" stroke="#6b3a1c" stroke-width="4"/><path class="in" d="${r[4]}" fill="none" stroke="#a0431a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>`).join('')+'</svg>';
+ const G=document.getElementById('gl');let n=0;document.querySelectorAll('.rm').forEach(g=>{const f=()=>{if(!g.classList.contains('on'))n++;g.classList.add('on');const r=RM[g.dataset.i];G.textContent=r[0]+': '+r[1]+(n==5?' पूरा घर जगमगा उठा!':'');if(n==5){n=6;INVITE.burst(document.getElementById('ghr'))}INVITE.stop()};g.onclick=f;g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();f()}}})};
+MAHAL.start();
+</script>
+<script src="raksha.js" defer></script>
+</body>
+</html>

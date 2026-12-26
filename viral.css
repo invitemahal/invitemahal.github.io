@@ -1,0 +1,12 @@
+/* InviteMahal: interactive first screens */
+#st{position:relative;height:100svh;min-height:560px;overflow:hidden;isolation:isolate;font-family:var(--bf);user-select:none;-webkit-user-select:none}
+#st button{font:700 19px var(--bf);cursor:pointer}
+.vb{min-height:56px;padding:8px 30px;border:0;border-radius:99px;background:linear-gradient(#ffe7a8,#f0a63e);color:#3f1005;box-shadow:0 8px 26px #0007}
+.vs{min-height:44px;padding:4px 16px;border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:4px;font-size:16px!important}
+@media(min-aspect-ratio:3/4){#st .col{left:50%!important;right:auto!important;width:min(56svh,100vw)!important;transform:translateX(-50%)}}
+.col{position:absolute;inset:0}
+html:not(.opened) .demo{display:none}
+
+/* computer */
+.wd #st.w{background:linear-gradient(#0009,#0005 45%,#0009)!important}.wd #st.w #tv{background:none}.wd #st.w #gl,.wd #st.w .rd{display:none}
+.wd #st.w>.col{top:3.4svh;bottom:3.4svh;border-radius:30px;overflow:hidden;box-shadow:var(--fr);background:var(--cb,#081233)}

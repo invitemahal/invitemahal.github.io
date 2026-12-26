@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<title>गोद भराई · नेहा</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="नेहा की गोद भराई का निमंत्रण। झूला झुलाइए।">
+<meta name="theme-color" content="#2c3565">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Laila:wght@700&family=Tiro+Devanagari+Hindi&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<link rel="stylesheet" href="mahal.css">
+<style>:root{--op:#2c3565;--bg:#fff7f3;--ink:#3a2030;--mut:#755a68;--acc:#a83a63;--acc2:#5b6fb5;--card:#fff;--line:#f2dcd8;--hf:"Laila",serif;--dev:"Tiro Devanagari Hindi",serif}</style>
+</head>
+<body>
+<script src="inv.js"></script>
+<script src="x.js"></script>
+<script src="mahal.js"></script>
+<script>
+/* Yahan se naam, tareekh, jagah aur WhatsApp number badlo */
+window.INV={wide:'w-gb',demo:true,
+ home:"index.html",
+ lang:"hi",
+ whatsapp:"",
+ music:"m-palna.mp3",
+ title:"गोद भराई",
+ blessing:"॥ श्री गणेशाय नमः ॥",
+ invite:"हमारे घर एक नन्हा मेहमान आने वाला है। नेहा की गोद भराई पर आप सपरिवार पधारें और माँ और बच्चे को आशीर्वाद दें।",
+ solo:{name:"नेहा",
+ full:"नेहा और सौरभ",
+ kick:"मम्मी-पापा बनने वाले हैं",
+ photo:"x-gb-1.webp",
+ text:"नन्हे क़दमों की आहट सुनाई देने लगी है।"},
+ events:[{k:"mehendi",
+ n:"चूड़ियाँ और मेहंदी",
+ desc:"हरी चूड़ियाँ और बहुत सारी सलाह।",
+ d:"2027-02-21",
+ t:"11:00",
+ v:"त्रिवेदी निवास, इंदौर"},{k:"puja",
+ n:"गोद भराई",
+ desc:"फल, फूल, मिठाई और आशीर्वाद।",
+ d:"2027-02-21",
+ t:"12:30",
+ v:"त्रिवेदी निवास, इंदौर",
+ main:true},{k:"reception",
+ n:"भोजन",
+ desc:"मम्मी की पसंद का हर पकवान।",
+ d:"2027-02-21",
+ t:"14:00",
+ v:"त्रिवेदी निवास, इंदौर"}],
+ photos:[],
+ family:"त्रिवेदी परिवार",
+ closing:"आशीर्वाद लेकर आइए",
+ T:{title:"गोद भराई",
+ sh:"तारीख़ खोलिए",
+ cd:"उस दिन तक",
+ eh:"उस दिन के कार्यक्रम",
+ en:"कार्यक्रम",
+ rw:"किसमें आएँगे?",
+ ty:"माँ और बच्चे को दुआ देने के लिए धन्यवाद",
+ my:(n,g,b,k,e)=>`नमस्ते!${n?` ${n} की ओर से:`:''} ${g} की गोद भराई में हम ${k} लोग ज़रूर आएँगे।${e?'\n'+e:''}\nढेर सारा आशीर्वाद!`,
+ mn:(n,g)=>`नमस्ते!${n?` ${n} की ओर से:`:''} ${g} और नन्हे मेहमान को ढेर सारा आशीर्वाद। इस बार हम नहीं आ पाएँगे।`}};
+window.SHOW={open:"palna",
+ snd:"kh-ghanti.mp3",
+ hd:"",
+ ask:"एक झूला सज चुका है।<br>धीरे से झुलाइए।",
+ btn:"झूला झुलाओ",
+ way:"रास्ता देखें",
+ pop:"rose",
+ sc:[{i:"gb-1",
+ k:"rose",
+ h:[["p.g","नन्हा मेहमान आ रहा है"],["h2","गोद भराई"],["o"],["h3","नेहा"]]},{i:"gb-2",
+ k:"jas",
+ e:1,
+ h:[["h2","आशीर्वाद की घड़ी"]]}],
+ end:{i:"gb-2",
+ k:"jas",
+ h:[["h3","नन्हे के लिए<br>एक दुआ"],["p.g","फूलों के साथ<br>अपना आशीर्वाद भेजिए"]],
+ btn:"दुआ भेजो",
+ done:"दुआ पहुँच गई! एक और?",
+ fx:"rose"}};
+
+MAHAL.start();
+</script>
+<script src="raksha.js" defer></script>
+</body>
+</html>

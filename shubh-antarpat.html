@@ -44,6 +44,7 @@ body{background:var(--bg)}
 canvas.ak{position:absolute;inset:0;z-index:6;pointer-events:none;width:100%;height:100%}
 @media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(a-duo.webp) center/cover;filter:blur(30px) brightness(.6)}.stage{width:calc(100svh*.5625)}.stage{overflow:hidden}}
 </style>
+<style>:root{--op:#3a0d12}</style>
 </head>
 <body>
 <header id="intro">
@@ -56,7 +57,7 @@ canvas.ak{position:absolute;inset:0;z-index:6;pointer-events:none;width:100%;hei
 <main id="inv"></main>
 <script src="inv.js"></script>
 <script>
-window.INV={
+window.INV={wide:'w-antar',
  demo:true,home:'index.html',lang:'mr',
  whatsapp:'',             // ghar walon ka number: 91 + number
  music:'phere.mp3',
@@ -82,5 +83,6 @@ function akshata(){const cv=document.querySelector('.ak'),b=cv.getBoundingClient
   if(live&&T<8)requestAnimationFrame(f);else g.clearRect(0,0,W,H)};requestAnimationFrame(f)}
 document.getElementById('tap').onclick=()=>{INVITE.go({delay:7500,speed:105});if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setTimeout(akshata,700)};
 </script>
+<script src="raksha.js" defer></script>
 </body>
 </html>
