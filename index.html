@@ -45,7 +45,7 @@ header .btn{min-height:44px;padding:6px 18px;font-size:16px}
 </style>
 <header><div class="in">
   <a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 37 17V37H3V17Z" fill="#e0a83c"/><path d="M20 3 37 17h-4L20 7 7 17H3Z" fill="#f6d488"/><rect x="10" y="19" width="20" height="14" rx="2" fill="#3d0b22"/><path d="M10 20 20 27 30 20" fill="none" stroke="#e0a83c" stroke-width="1.6"/><path d="M20 31s-3.6-2.2-3.6-4.6a1.9 1.9 0 0 1 3.6-1 1.9 1.9 0 0 1 3.6 1c0 2.4-3.6 4.6-3.6 4.6Z" fill="#ffd98a"/></svg>InviteGhar</a>
-  <nav aria-label="Sections"><a href="#designs">Designs</a><a href="#occasions">Occasions</a><a href="#custom">Made for you</a><a href="#price">Price</a><a href="#faq">Sawal</a></nav>
+  <nav aria-label="Sections"><a href="#designs">Designs</a><a href="card.html">Card banao</a><a href="#occasions">Occasions</a><a href="#custom">Made for you</a><a href="#price">Price</a><a href="#faq">Sawal</a></nav>
   <a class="btn wa" href="#order">WhatsApp karo</a>
 </div></header>
 
@@ -88,14 +88,14 @@ header .btn{min-height:44px;padding:6px 18px;font-size:16px}
   <div>
     <h1>Har khushi ka invitation, <em>aapke andaaz mein</em></h1>
     <p class="lead">Darwaza khulta hai, roshni jalti hai, aur mehmaan scroll karte hue aapki kahani dekhte hain. 3D animated invitation websites, har dharm, har function aur har bhasha ke liye. WhatsApp par ek link.</p>
-    <div class="kinds"><a href="#designs"><i>1</i>Invitation website</a><a href="#designs"><i>2</i>Proposal page</a><a href="#custom"><i>3</i>Made for you</a></div>
+    <div class="kinds"><a href="#designs"><i>1</i>Invitation website</a><a href="card.html"><i>2</i>PNG / PDF card</a><a href="#custom"><i>3</i>Made for you</a></div>
     <a class="btn g" href="#designs">Designs dekho</a>
     <ul class="ticks"><li>Pehle free draft</li><li>Koi app nahi</li><li>WhatsApp ke liye ready</li><li>RSVP aur Google Maps</li></ul>
   </div>
   <div class="stage" aria-hidden="true">
-    <div class="ph b"><div class="mc hv"><i class="fr"></i><i class="gd"></i><span class="k">शुभ विवाह</span><span class="s">Shubh Vivah</span><b>Rohan</b><em>weds</em><b>Ananya</b><span class="d">12 Feb 2027</span></div></div>
-    <div class="ph c"><div class="mc bd"><i class="fr"></i><span class="k">Happy</span><span class="big">1st</span><span class="s">Birthday</span><b>Aarav</b><span class="d">Sunday, 4 PM</span><span class="bl"><i></i><i></i><i></i></span></div></div>
-    <div class="ph a"><img src="ringq.webp" alt=""></div>
+    <div class="ph b"><img src="t-mehendi.webp" alt=""></div>
+    <div class="ph c"><img src="t-varat.webp" alt=""></div>
+    <div class="ph a"><img src="t-antarpat.webp" alt=""></div>
     <p class="toast"><b>✓</b><span>Naya RSVP<small>"Hum 4 log aa rahe hain"</small></span></p>
   </div>
 </div></section>
@@ -160,6 +160,22 @@ header .btn{min-height:44px;padding:6px 18px;font-size:16px}
 </div></section>
 
 <style>
+#card{background:linear-gradient(120deg,#0f4a42,#0a2f35);color:#e9f1e6}
+#card .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,70px);align-items:center}
+#card h2{color:#ffe3a6}#card .kick{color:var(--gold)}#card p.l{margin:14px 0 18px;color:#cfe0d6}
+#card ul{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}#card li{padding-left:28px;position:relative}#card li::before{content:"";position:absolute;left:3px;top:.5em;width:12px;height:6px;border-left:2.5px solid var(--gold);border-bottom:2.5px solid var(--gold);transform:rotate(-45deg)}
+.fan{display:flex;justify-content:center;padding:10px 0 20px}.fan a{flex:0 1 190px;margin:0 -16px;transition:transform .25s;transform:rotate(var(--r)) translateY(var(--y));border-radius:14px;overflow:hidden;box-shadow:0 18px 36px #0007}.fan a:hover{transform:rotate(0) translateY(-10px);z-index:3;position:relative}.fan img{width:100%;aspect-ratio:9/16;object-fit:cover}
+@media(max-width:820px){#card .in{grid-template-columns:minmax(0,1fr)}.fan a{flex-basis:30%}}
+</style>
+<section id="card" class="band"><div class="in">
+  <div><p class="kick">Naya</p><h2>Card khud banao, sabko bhejo</h2>
+    <p class="l">Naam aur tareekh bharo, design chuno, aur card PNG ya PDF mein lekar WhatsApp par bhej do. Yeh card free hai.</p>
+    <ul><li>Har mehmaan ke naam ka alag card, ek hi baar mein</li><li>PDF mein jagah par dabao to Google Map khulta hai</li><li>Shaadi, sagai, nikah, birthday aur griha pravesh</li><li>Marathi, Hindi, Hinglish aur English</li></ul>
+    <a class="btn g" href="card.html">Apna card banao</a></div>
+  <div class="fan"><a href="card.html?occ=nikah" style="--r:-9deg;--y:22px"><img src="e-nikah.webp" alt="Nikah card" loading="lazy"></a><a href="card.html?occ=shaadi" style="--r:-3deg;--y:0px"><img src="e-shaadi.webp" alt="Shaadi card" loading="lazy"></a><a href="card.html?occ=birthday" style="--r:3deg;--y:0px"><img src="e-bday.webp" alt="Birthday card" loading="lazy"></a><a href="card.html?occ=ghar" style="--r:9deg;--y:22px"><img src="e-ghar.webp" alt="Griha pravesh card" loading="lazy"></a></div>
+</div></section>
+
+<style>
 #custom .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center}
 #custom .pic{border-radius:28px;overflow:hidden;aspect-ratio:1.1/1;background:#211}
 #custom .pic img{width:100%;height:100%;object-fit:cover}
@@ -175,8 +191,8 @@ header .btn{min-height:44px;padding:6px 18px;font-size:16px}
     <p class="kick">Made for you</p><h2>Sirf aapke liye banaya gaya</h2>
     <p style="margin-top:14px;color:var(--mut)">Template nahi, poora naya design. Hum aapse baat karke aapki kahani samajhte hain, phir use 3D mein banate hain.</p>
     <ul><li>Aapki jodi ke 3D characters, aapke kapdon aur rangon mein</li><li>Khaas intro: mahal ka darwaza, ring box, mandap ya cake</li><li>Proposal ya "manao" page, jo dil ki baat kehta hai</li><li>Aapki bhasha, aapka music, aapke saare functions</li></ul>
-    <p class="p">₹6,999 se shuru</p>
-    <a class="btn" href="#order" data-plan="shahi">Apna design banwao</a>
+    <p class="p">₹2,199 mein</p>
+    <a class="btn" href="#order" data-plan="custom">Apna design banwao</a>
   </div>
 </div></section>
 
@@ -195,12 +211,13 @@ header .btn{min-height:44px;padding:6px 18px;font-size:16px}
 </div></section>
 
 <style>
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:900px;margin:auto}@media(max-width:760px){.plans{grid-template-columns:1fr;max-width:520px}}
 .plan{display:flex;flex-direction:column;padding:28px 26px;border-radius:24px;background:#fff;border:1px solid var(--line)}
 .plan.hot{background:var(--m);color:#f6e6cc;border-color:var(--gold2);box-shadow:0 22px 44px #3d0b2233}
 .plan .t{font-weight:700;font-size:15px;color:var(--gold2)}.plan.hot .t{color:var(--gold)}
 .plan h3{font-size:30px;margin-top:4px}
-.plan .p{font:600 46px/1 "El Messiri",serif;margin:16px 0 4px}.plan .p small{font:500 16px "Alegreya Sans",sans-serif;opacity:.75}
+.plan .was{margin-top:14px;font-size:18px;opacity:.85}.plan .was b{margin-left:6px;font-size:14px;padding:3px 10px;border-radius:99px;background:#1fa855;color:#fff}
+.plan .p{font:600 46px/1 "El Messiri",serif;margin:6px 0 4px}.plan .p small{font:500 16px "Alegreya Sans",sans-serif;opacity:.75}
 .plan ul{padding:0;margin:18px 0 24px;list-style:none;display:grid;gap:9px;font-size:17px;flex:1}
 .plan li{padding-left:24px;position:relative}.plan li::before{content:"";position:absolute;left:3px;top:.55em;width:9px;height:5px;border-left:2px solid var(--gold2);border-bottom:2px solid var(--gold2);transform:rotate(-45deg)}
 .plan .btn{width:100%}.plan.hot .btn{background:linear-gradient(#f3d692,#c9953e);color:#2a1606}
@@ -208,9 +225,9 @@ header .btn{min-height:44px;padding:6px 18px;font-size:16px}
 @media(max-width:900px){.plans{grid-template-columns:1fr;max-width:520px}}
 </style>
 <section id="price" class="band"><div class="in">
-  <div class="head"><div><p class="kick">Pehle draft dekho, phir faisla karo</p><h2>Seedha daam, ek baar</h2></div><p>Koi subscription nahi. Link function ke ek saal baad tak chalta hai.</p></div>
+  <div class="head"><div><p class="kick">Pehle draft dekho, phir faisla karo</p><h2>Seedha daam, sab kuch shaamil</h2></div><p>Launch offer: ₹2,199 wala invitation ab sirf ₹1,499 mein. Koi chhupa kharcha nahi, koi subscription nahi, aur draft milne ke 48 ghante tak jitne chahe badlav, bilkul free.</p></div>
   <div class="plans" id="plans"></div>
-  <p class="note"><span>Ek invitation mein kai functions</span><span>Kul daam order se pehle bataya jaata hai</span><span>UPI se payment</span></p>
+  <p class="note"><span>48 ghante tak unlimited badlav</span><span>Ek invitation mein kai functions</span><span>Kul daam order se pehle bataya jaata hai</span><span>UPI se payment</span></p>
 </div></section>
 
 <style>
@@ -275,7 +292,7 @@ footer .cp{grid-column:1/-1;border-top:1px solid #ffffff1f;padding-top:20px;marg
   <div><a class="logo" href="#top">InviteGhar</a><p style="margin-top:12px;max-width:24em">3D animated invitation websites, shaadi se birthday tak, WhatsApp ke liye ready.</p></div>
   <div><h3>Occasions</h3><ul id="f-occ"></ul></div>
   <div><h3>Bhasha</h3><ul id="f-lang"></ul></div>
-  <div><h3>Madad</h3><ul><li><a href="#how">Kaise kaam karta hai</a></li><li><a href="#price">Price</a></li><li><a href="#faq">Sawal-jawab</a></li><li><a class="wa" href="#order">WhatsApp par baat karo</a></li></ul></div>
+  <div><h3>Madad</h3><ul><li><a href="card.html">Card khud banao</a></li><li><a href="#how">Kaise kaam karta hai</a></li><li><a href="#price">Price</a></li><li><a href="#faq">Sawal-jawab</a></li><li><a class="wa" href="#order">WhatsApp par baat karo</a></li></ul></div>
   <p class="cp" id="cp"></p>
 </div></footer>
 <a class="fab wa" href="#order" aria-label="WhatsApp par baat karo"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.6-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 5 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.6-.4Z"/></svg></a>
@@ -284,20 +301,23 @@ footer .cp{grid-column:1/-1;border-top:1px solid #ffffff1f;padding-top:20px;marg
 {
 /* ======== YAHAN BADLO ======== */
 const BRAND='InviteGhar';
-const WHATSAPP='918767937612';   // orders ka number: country code + number, sirf digits
+const WHATSAPP='919967860091';   // orders ka number: country code + number, sirf digits
 const DESIGNS=[  // id, naam, kis ke liye, ek line, detail, plan, demo link (khaali = jaldi aa raha)
- {id:'darwaza',n:'Shahi Darwaza',occ:'Nikah',img:'door.webp',one:'Nakkashi wala darwaza khulta hai, chiragh jalte hain',two:'3D darwaza, hara-sunehra card, music, countdown, saare functions, map aur RSVP. Auto scroll ke saath.',plan:'premium',demo:'demo-nikah.html'},
- {id:'ringbox',n:'Ring Box',occ:'Sagai / Proposal',img:'ringq.webp',one:'Dibba khulta hai, anguthi chamakti hai',two:'Paanch chiragh, dil ki baatein, ring box aur "haan" par subah. Sagai ya proposal ke liye.',plan:'premium',demo:'demo-manao.html'},
- {id:'jodi',n:'Jodi Characters',occ:'Shaadi / Sagai',img:'jodi.webp',one:'Aapki jodi, 3D characters mein',two:'Aapke jaise do pyare characters, safed gulab aur chhoti si kahani. Made for you plan mein.',plan:'shahi',demo:'demo-manao.html'},
- {id:'vivah',n:'Shubh Vivah',occ:'Hindu vivah',mc:'hv',one:'Genda phool, laal-sunehra mandap',two:'Haldi, Mehendi, Sangeet, Phere aur Reception, ek hi link mein.',plan:'premium',demo:''},
- {id:'bday',n:'Pehla Birthday',occ:'Birthday',mc:'bd',one:'Gubbare, cake aur nanhe mehmaan',two:'Pehle janmdin se bade birthday tak, photos aur countdown ke saath.',plan:'basic',demo:''},
- {id:'ghar',n:'Naya Ghar',occ:'Griha Pravesh',mc:'gh',one:'Naye ghar ka darwaza, swagat ke saath',two:'Pooja ka samay, ghar ka pata, map aur khane ka nyota.',plan:'basic',demo:''}];
+ {id:'antarpat',n:'Antarpat',occ:'Marathi lagna',lang:'Marathi',img:'t-antarpat.webp',pos:'50% 62%',one:'Paithani ka antarpat girta hai, vadhu-var saamne',two:'Phete aur nath wali 3D jodi, shubhmangal savdhan, akshata ki barsaat aur shehnai. Poora card Marathi mein.',plan:'all',demo:'shubh-antarpat.html'},
+ {id:'varat',n:'Dhol Tasha Varat',occ:'Marathi lagna',lang:'Marathi',img:'t-varat.webp',pos:'50% 72%',one:'Mehmaan dhol bajate hain, ghodi par navardev aata hai',two:'Har thaap par wada roshan hota hai, phir aatishbaazi aur dhol-tasha ke saath varat nikalti hai.',plan:'all',demo:'shubh-varat.html'},
+ {id:'patrika',n:'Juni Lagnapatrika',occ:'Marathi lagna',lang:'Marathi',img:'t-patra.webp',pos:'50% 50%',one:'Lakh ki mohar todo, purani chitthi khulti hai',two:'Haldi rang ka lifafa, laal shaai ki chhapai aur santoor ki dhun. Bilkul dada-dadi ke zamane jaisi.',plan:'all',demo:'shubh-patrika.html'},
+ {id:'ganesh',n:'Ganesh Dwar',occ:'Hindu vivah',lang:'Marathi',img:'t-ganesh.webp',pos:'50% 38%',one:'Mandir ka dwar khulta hai, kalash aur diye jagmagate hain',two:'Ghantiyan, genda phool, rangoli aur Shri Ganeshay Namah. Bansuri ki dhun ke saath.',plan:'all',demo:'shubh-ganesh-dwar.html'},
+ {id:'mehendi',n:'Mehendi Mein Naam',occ:'Shaadi / Mehendi',lang:'Marathi',img:'t-mehendi.webp',pos:'50% 7%',one:'Mehendi mein chhupa dulhe ka naam dhoondho',two:'Mehendi khud banti hai, gulabon ke beech. Mehmaan naam dhoondh kar card kholte hain.',plan:'all',demo:'shubh-mehendi.html'},
+ {id:'darwaza',n:'Shahi Darwaza',occ:'Nikah',img:'door.webp',one:'Nakkashi wala darwaza khulta hai, chiragh jalte hain',two:'3D darwaza, hara-sunehra card, music, countdown, saare functions, map aur RSVP. Auto scroll ke saath.',plan:'all',demo:'demo-nikah.html'},
+ {id:'ringbox',n:'Ring Box',occ:'Sagai / Proposal',img:'ringq.webp',one:'Dibba khulta hai, anguthi chamakti hai',two:'Paanch chiragh, dil ki baatein, ring box aur "haan" par subah. Sagai ya proposal ke liye.',plan:'all',demo:'demo-manao.html'},
+ {id:'jodi',n:'Jodi Characters',occ:'Shaadi / Sagai',img:'jodi.webp',one:'Aapki jodi, 3D characters mein',two:'Aapke jaise do pyare characters, safed gulab aur chhoti si kahani. Made for you mein.',plan:'custom',demo:'demo-manao.html'},
+ {id:'bday',n:'Pehla Birthday',occ:'Birthday',img:'e-bday.webp',pos:'50% 92%',card:'birthday',one:'Gubbare, cake aur nanhe mehmaan',two:'PNG aur PDF card abhi khud banao. 3D website jaldi aa rahi hai.',plan:'all',demo:''},
+ {id:'ghar',n:'Naya Ghar',occ:'Griha Pravesh',img:'e-ghar.webp',pos:'50% 78%',card:'ghar',one:'Naye ghar ka darwaza, swagat ke saath',two:'PNG aur PDF card abhi khud banao. 3D website jaldi aa rahi hai.',plan:'all',demo:''}];
 const PLANS=[
- {id:'basic',t:'Shuruaat',n:'Basic',p:1499,f:['Ready design, aapke naam aur tareekh','3 function tak','Google Maps aur calendar','WhatsApp RSVP','1 baar badlav']},
- {id:'premium',t:'Sabse zyada pasand',n:'Premium',p:2999,hot:1,f:['Saare function ek hi link mein','Apna rang aur theme','Kisi bhi bhasha mein','Music, auto scroll, countdown','3 baar badlav']},
- {id:'shahi',t:'Made for you',n:'Shahi',p:6999,f:['Sirf aapke liye naya 3D design','Aapki jodi ke 3D characters','Khaas intro aur proposal page','Saari bhashayein, saare functions','Unlimited chhote badlav']}];
+ {id:'all',t:'Launch offer · sab kuch ek daam mein',n:'Har invitation',p:1499,mrp:2199,hot:1,f:['Koi bhi design, aapke naam aur tareekh','Saare function ek hi link mein','Apna rang, theme aur bhasha','Music, auto scroll aur countdown','Google Maps, calendar aur WhatsApp RSVP','48 ghante tak unlimited badlav']},
+ {id:'custom',t:'Made for you',n:'Apna naya design',p:2199,f:['Sirf aapke liye bilkul naya 3D design','Aapki jodi ke 3D characters','Khaas intro: darwaza, ring box ya mandap','Proposal ya manao page bhi','Har invitation wali saari cheezein','48 ghante tak unlimited badlav']}];
 const OCC=[
- ['Shaadi','Pehli rasm se aakhri vidaai tak','door.webp'],
+ ['Shaadi','Pehli rasm se aakhri vidaai tak','p-lagna.webp'],
  ['Sagai / Engagement','Nayi kahani ki pehli angoothi','ringq.webp'],
  ['Birthday','Chhote kadam, badi khushiyan','','#1a3f8f'],
  ['Griha Pravesh','Naye ghar mein apnon ke saath','','#0f5b52'],
@@ -313,6 +333,7 @@ const FEAT=[
  ['Apne aap scroll','Card khulte hi khud dheere dheere chalta hai. Bade-buzurg bhi aaram se dekh lete hain.','M21 6v30|M12 27l9 9 9-9|M12 12l9-6 9 6'],
  ['Har phone par','Android ho ya iPhone, koi app nahi. WhatsApp ka link dabao aur khul gaya.','M13 4h16v34H13z|M19 33h4']];
 const QA=[
+ ['PNG ya PDF card mil sakta hai?','Haan. "Card banao" page par naam aur tareekh bharo, card turant PNG ya PDF mein milta hai. Mehmaanon ke naam likho to har ek ka alag card banta hai. Yeh free hai, aur card par neeche chhota sa InviteGhar likha aata hai.'],
  ['Invitation website kya hoti hai?','Ek chhoti si website jo sirf aapke function ke liye banti hai. Usme animation, aapke naam, saare functions, map aur RSVP hote hain. Mehmaan WhatsApp ke link se khol lete hain.'],
  ['Kya pay karne se pehle dekh sakte hain?','Haan. Hum pehla draft free mein bana kar link bhejte hain. Pasand aaye tabhi order pakka hota hai.'],
  ['Haldi, shaadi aur reception sab ek saath?','Haan, ek hi invitation mein jitne chahe functions, sabki alag tareekh, samay aur jagah.'],
@@ -320,6 +341,7 @@ const QA=[
  ['Kya sirf shaadi ke liye hai?','Nahi. Sagai, birthday, griha pravesh, baby shower, anniversary, office event, har khushi ke liye.'],
  ['Apni bhasha aur rivaaj ke hisaab se?','Bilkul. Hindi, Marathi, Gujarati, Punjabi, Urdu, Bengali, South Indian bhashayein ya English. Har dharm ki rasmon ke hisaab se.'],
  ['Mehmaanon ko sign in karna padega?','Nahi. Woh card mein naam likhkar button dabate hain, aur jawab aapke WhatsApp par aa jaata hai.'],
+ ['Kitni baar badlav kar sakte hain?','Draft milne ke baad 48 ghante tak jitne chahe badlav, naam, tareekh, rang, photo, sab free. Uske baad chhote badlav bhi ho jaate hain, bas WhatsApp kar dena.'],
  ['Card kitne din mein milega?','Ready design 1 se 2 din mein. Made for you mein naya 3D design banta hai, usme 5 se 7 din.'],
  ['Payment kaise hota hai?','UPI se. 50% order pakka karne par, baaki final link se pehle.']];
 /* ============================= */
@@ -330,9 +352,9 @@ const motif='<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4 61 22 
 $('oc').innerHTML=OCC.map(([n,d,img,c])=>`<li><a href="#designs" style="--c:${img?`url(${img})`:c}">${img?'':motif}<span class="ar">→</span><h3>${esc(n)}</h3><p>${esc(d)}</p></a></li>`).join('');
 $('occ2').innerHTML=OCC2.map(o=>`<a class="chip" href="#order" data-occ="${esc(o)}">${esc(o)}</a>`).join('');
 $('lang').innerHTML=LANG.map(l=>`<a class="chip" href="#order" data-lang="${esc(l)}">${esc(l)}</a>`).join('');
-$('dg').innerHTML=DESIGNS.map(d=>{const p=P[d.plan],soon=!d.demo;return`<li class="card${soon?' soon':''}"><a class="pic" ${soon?'':`href="${d.demo}" target="_blank" rel="noopener"`} aria-label="${esc(d.n)} demo">${d.img?`<img src="${d.img}" alt="" loading="lazy">`:mini[d.mc]}<span class="tag${soon?' s':''}">${soon?'Jaldi aa raha hai':'Live demo'}</span></a><div class="b"><p class="m"><span>${esc(d.occ)}</span><span>·</span><span>Invitation website</span></p><h3>${esc(d.n)}</h3><p class="one">${esc(d.one)}</p><p class="two">${esc(d.two)}</p><p class="pr"><strong>${rs(p.p)}</strong><span>${esc(p.n)} plan</span></p><div class="ac">${soon?'<span class="btn">Jaldi aa raha hai</span>':`<a class="btn o" href="${d.demo}" target="_blank" rel="noopener">Demo dekho</a><a class="btn" href="#order" data-des="${d.id}">Mera banao</a>`}</div></div></li>`}).join('');
+$('dg').innerHTML=DESIGNS.map(d=>{const p=P[d.plan],soon=!d.demo;return`<li class="card${soon&&!d.card?' soon':''}"><a class="pic" ${d.card?`href="card.html?occ=${d.card}"`:soon?'':`href="${d.demo}" target="_blank" rel="noopener"`} aria-label="${esc(d.n)} demo">${d.img?`<img src="${d.img}" alt="" loading="lazy" style="object-position:${d.pos||'50% 50%'}">`:mini[d.mc]}<span class="tag${soon?' s':''}">${d.card?'Free card taiyaar':soon?'Jaldi aa raha hai':'Live demo'}</span></a><div class="b"><p class="m"><span>${esc(d.occ)}</span><span>·</span><span>${d.lang?esc(d.lang)+' card':'Invitation website'}</span></p><h3>${esc(d.n)}</h3><p class="one">${esc(d.one)}</p><p class="two">${esc(d.two)}</p><p class="pr">${p.mrp?`<s>${rs(p.mrp)}</s>`:''}<strong>${rs(p.p)}</strong><span>${d.card?'3D website':p.mrp?'sab kuch shaamil':'made for you'}</span></p><div class="ac">${d.card?`<a class="btn" href="card.html?occ=${d.card}">Card abhi banao</a>`:soon?'<span class="btn">Jaldi aa raha hai</span>':`<a class="btn o" href="${d.demo}" target="_blank" rel="noopener">Demo dekho</a><a class="btn" href="#order" data-des="${d.id}">Mera banao</a>`}</div></div></li>`}).join('');
 $('ft').innerHTML=FEAT.map(([h,p,d])=>`<li><svg viewBox="0 0 42 42" fill="none" stroke="#e0a83c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d.split('|').map(x=>`<path d="${x}"/>`).join('')}</svg><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('');
-$('plans').innerHTML=PLANS.map(p=>`<div class="plan${p.hot?' hot':''}"><span class="t">${esc(p.t)}</span><h3>${esc(p.n)}</h3><p class="p">${rs(p.p)} <small>ek baar</small></p><ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn" href="#order" data-plan="${p.id}">${esc(p.n)} chuno</a></div>`).join('');
+$('plans').innerHTML=PLANS.map(p=>`<div class="plan${p.hot?' hot':''}"><span class="t">${esc(p.t)}</span><h3>${esc(p.n)}</h3>${p.mrp?`<p class="was"><s>${rs(p.mrp)}</s> <b>${Math.round((1-p.p/p.mrp)*100)}% OFF</b></p>`:'<p class="was">&nbsp;</p>'}<p class="p">${rs(p.p)} <small>ek baar</small></p><ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn" href="#order" data-plan="${p.id}">Abhi order karo</a></div>`).join('');
 $('qa').innerHTML=QA.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
 $('f-occ').innerHTML=OCC.map(o=>`<li><a href="#designs">${esc(o[0])}</a></li>`).join('');
 $('f-lang').innerHTML=LANG.slice(0,6).map(l=>`<li><a href="#order" data-lang="${esc(l)}">${esc(l)}</a></li>`).join('');
@@ -340,9 +362,9 @@ $('cp').textContent=`© ${new Date().getFullYear()} ${BRAND} · Har khushi ka in
 const allOcc=[...OCC.map(o=>o[0]),...OCC2];
 $('o-occ').innerHTML=allOcc.map(o=>`<option>${esc(o)}</option>`).join('');
 $('o-des').innerHTML=DESIGNS.filter(d=>d.demo).map(d=>`<option value="${d.id}">${esc(d.n)}</option>`).join('')+'<option value="">Abhi pakka nahi</option><option value="naya">Naya design chahiye</option>';
-$('o-plan').innerHTML=PLANS.map(p=>`<option value="${p.id}">${esc(p.n)} (${rs(p.p)})</option>`).join('')+'<option value="">Abhi pakka nahi</option>';
+$('o-plan').innerHTML=PLANS.map(p=>`<option value="${p.id}">${esc(p.n)} (${rs(p.p)})</option>`).join('')+'';
 $('o-lang').innerHTML=['Hindi + English',...LANG,'Kuch aur'].map(l=>`<option>${esc(l)}</option>`).join('');
-$('o-plan').value='premium';$('o-des').value='';
+$('o-plan').value='all';$('o-des').value='';
 $('numtxt').textContent=WHATSAPP?'WhatsApp: +'+WHATSAPP.replace(/^91/,'91 '):'';
 const wa=t=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
 const msg=()=>{const v=i=>$(i).value.trim(),pl=P[$('o-plan').value],de=DESIGNS.find(d=>d.id==$('o-des').value),d=v('o-date');let ds='';if(d){const[y,m,dd]=d.split('-').map(Number);ds=new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'long',year:'numeric'}).format(new Date(y,m-1,dd))}
@@ -352,7 +374,7 @@ $('f').addEventListener('input',upd);$('f').addEventListener('change',upd);$('f'
 document.querySelectorAll('a.wa').forEach(a=>{if(!a.closest('#end')){a.href=wa(`Hello ${BRAND}! Mujhe invitation ke baare mein jaanna hai.`);a.target='_blank';a.rel='noopener'}});
 const setSel=(id,val)=>{const s=$(id);if([...s.options].some(o=>o.value==val||o.text==val))s.value=val};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-plan],[data-des],[data-occ],[data-lang]');if(!b)return;const d=b.dataset;
- if(d.plan)setSel('o-plan',d.plan);if(d.des){setSel('o-des',d.des);const x=DESIGNS.find(q=>q.id==d.des);if(x)setSel('o-plan',x.plan)}if(d.occ)setSel('o-occ',d.occ);if(d.lang)setSel('o-lang',d.lang);upd()});
+ if(d.plan)setSel('o-plan',d.plan);if(d.des){setSel('o-des',d.des);const x=DESIGNS.find(q=>q.id==d.des);if(x){setSel('o-plan',x.plan);setSel('o-lang',x.lang||'Hindi + English')}}if(d.occ)setSel('o-occ',d.occ);if(d.lang)setSel('o-lang',d.lang);upd()});
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<title>आदित्य आणि मीरा · शुभविवाह</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="आदित्य आणि मीरा यांच्या शुभविवाहाचे निमंत्रण. अंतरपाट खाली करा आणि वधू-वरांना पाहा.">
+<meta name="theme-color" content="#7c1420">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Marathi&display=swap">
+<link rel="stylesheet" href="inv.css">
+<style>
+:root{--hf:"Baloo 2",serif;--hw:700;--bg:#fdf4e6;--ink:#33130c;--mut:#6f5145;--acc:#9c1426;--acc2:#0f6b43;--card:#fffbf3;--line:#f0dcb9;--hf:"Baloo 2",serif;--dev:"Tiro Devanagari Marathi",serif}
+body{background:var(--bg)}
+/* paithani border between sections */
+.sec::before{content:"";display:block;height:14px;margin:0 auto 46px;max-width:260px;border-block:3px solid #d9a23c;background:repeating-linear-gradient(90deg,#9c1426 0 10px,#d9a23c 10px 13px,#0f6b43 13px 23px,#d9a23c 23px 26px);border-radius:2px}
+.ev .ic{background:var(--acc2)}.ev{border-top:5px solid #d9a23c}
+#intro{position:relative;height:100svh;min-height:580px;overflow:hidden;background:#b4531f}
+.stage{position:absolute;left:50%;top:50%;width:max(100vw,100svh*.5625);aspect-ratio:9/16;transform:translate(-50%,-50%)}
+.stage img{position:absolute;inset:0;width:100%;height:100%}
+.duo{transform:scale(1.12);transform-origin:50% 62%;transition:transform 5s cubic-bezier(.2,.6,.2,1) .4s}
+.opened .duo{transform:none}
+.pat{position:absolute;inset:-4% -4% 0;transform-origin:50% 0;animation:sway 6s ease-in-out infinite;filter:drop-shadow(0 12px 18px #0006)}
+.pat img{width:100%;height:100%}
+@keyframes sway{50%{transform:skewX(.7deg) scaleY(1.006)}}
+.opened .pat{animation:fall 2.5s cubic-bezier(.55,.02,.75,.5) forwards}
+@keyframes fall{0%{transform:none}18%{transform:translateY(-1.5%)}100%{transform:translateY(112%) skewX(-3deg) scaleY(.82)}}
+.ask{position:absolute;inset:0;z-index:4;display:grid;place-content:center;justify-items:center;text-align:center;gap:14px;padding:0 26px 16vh;color:#7c1420;transition:opacity .35s}
+.ask .g{font:400 18px var(--dev)}
+.ask h1{font:700 clamp(34px,9.4vw,52px)/1.15 "Baloo 2",serif;text-shadow:0 1px 0 #fff8}
+.ask p{font-size:17px;max-width:19em;color:#5c2a1e;font-weight:600}
+.ask button{margin-top:8px;min-height:58px;padding:12px 28px;border-radius:99px;border:2px solid #e9bd5b;background:#9c1426;color:#ffe9b8;font:700 22px "Baloo 2",serif;cursor:pointer;box-shadow:0 10px 24px #7c142055;animation:pu 2s infinite}
+@keyframes pu{50%{transform:scale(1.05)}}
+.opened .ask{opacity:0;pointer-events:none}
+.sav{position:absolute;z-index:6;left:0;right:0;top:24%;text-align:center;font:700 clamp(38px,11vw,64px)/1.1 "Baloo 2",serif;color:#fff1c4;text-shadow:0 3px 0 #7c1420,0 0 26px #ff9b2e;opacity:0;pointer-events:none}
+.opened .sav{animation:sav 3.4s .5s both}
+@keyframes sav{0%{opacity:0;transform:scale(.6)}22%{opacity:1;transform:scale(1.06)}75%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-20px)}}
+.hero{position:absolute;z-index:5;inset:0;pointer-events:none;display:flex;flex-direction:column;align-items:center;text-align:center;padding:max(58px,8svh) 18px 0;opacity:0;transition:opacity 1.3s 3.9s;color:#fff6df;background:linear-gradient(#5a1206d9,#5a120699 26%,#0000 46%)}
+.opened .hero{opacity:1}
+.hero .t{font:400 18px var(--dev);color:#ffd884}
+.hero h2{font:700 clamp(42px,12vw,64px)/1.12 "Baloo 2",serif;text-shadow:0 2px 14px #3a0a04}
+.hero h2 span{font-size:.5em;color:#ffd884;margin:0 .25em}
+.hero .d{font-weight:700;font-size:18px;margin-top:2px}
+.dn{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;color:#7c1420;font-weight:700;font-size:15px}
+canvas.ak{position:absolute;inset:0;z-index:6;pointer-events:none;width:100%;height:100%}
+@media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(a-duo.webp) center/cover;filter:blur(30px) brightness(.6)}.stage{width:calc(100svh*.5625)}.stage{overflow:hidden}}
+</style>
+</head>
+<body>
+<header id="intro">
+  <div class="stage" aria-hidden="true"><img class="duo" src="a-duo.webp" alt=""><div class="pat"><img src="a-pat.webp" alt=""></div></div>
+  <div class="ask"><p class="g">॥ श्री गणेशाय नमः ॥</p><h1>मंगलाष्टका सुरू आहेत…</h1><p>अंतरपाटाच्या पलीकडे वधू-वर वाट पाहत आहेत</p><button id="tap">अंतरपाट खाली करा</button></div>
+  <p class="sav" aria-hidden="true">शुभमंगल<br>सावधान!</p>
+  <div class="hero"><p class="t">॥ शुभविवाह ॥</p><h2>आदित्य<span>आणि</span>मीरा</h2><p class="d">५ डिसेंबर २०२७ · कोल्हापूर</p><p class="dn">खाली पाहा ↓</p></div>
+  <canvas class="ak"></canvas>
+</header>
+<main id="inv"></main>
+<script src="inv.js"></script>
+<script>
+window.INV={
+ demo:true,home:'index.html',lang:'mr',
+ whatsapp:'',             // ghar walon ka number: 91 + number
+ music:'phere.mp3',
+ blessing:'॥ श्री अंबाबाई प्रसन्न ॥',
+ invite:'आमचे येथे श्री अंबाबाईच्या कृपेने शुभविवाहाचे योजिले आहे. या मंगल प्रसंगी आपण सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत, हे आग्रहाचे निमंत्रण.',
+ couple:{groom:'आदित्य',groomFull:'चि. आदित्य',groomP:'सौ. वंदना व श्री. महेश शिंदे यांचे चिरंजीव',groomPhoto:'p-var.webp',bride:'मीरा',brideFull:'चि. सौ. कां. मीरा',brideP:'सौ. स्मिता व श्री. प्रकाश जाधव यांची कन्या',bridePhoto:'p-vadhu.webp'},
+ quote:'अंतरपाट दूर झाला, आणि दोन घरं एक झाली.',
+ events:[
+  {k:'sagai',n:'साखरपुडा',desc:'अंगठी, साखर आणि नव्या नात्याची गोड सुरुवात.',d:'2027-12-03',t:'18:30',v:'शिंदे वाडा, राजारामपुरी, कोल्हापूर'},
+  {k:'haldi',n:'हळद',desc:'हळदीचा रंग आणि घरभर हसू.',d:'2027-12-04',t:'10:00',v:'शिंदे वाडा, राजारामपुरी, कोल्हापूर'},
+  {k:'sangeet',n:'संगीत संध्या',desc:'गाणी, नाच आणि आपली सगळी माणसं.',d:'2027-12-04',t:'19:00',v:'पंचगंगा लॉन्स, कोल्हापूर'},
+  {k:'shaadi',n:'लग्न सोहळा',desc:'अंतरपाट, मंगलाष्टका आणि सप्तपदी.',d:'2027-12-05',t:'12:30',v:'महालक्ष्मी मंगल कार्यालय, कोल्हापूर',main:true},
+  {k:'reception',n:'स्वागत समारंभ',desc:'नवदाम्पत्याला आशीर्वाद देण्यासाठी अवश्य या.',d:'2027-12-05',t:'19:00',v:'पंचगंगा लॉन्स, कोल्हापूर'}],
+ photos:[{src:'p-lagna.webp',cap:'आम्ही दोघे'},{src:'p-sakhar.webp',cap:'साखरपुडा'},{src:'p-haldi.webp',cap:'हळद'},{src:'p-haar.webp',cap:'कायम सोबत'}],
+ family:'शिंदे आणि जाधव परिवार',
+ petals:{colors:['#e2462a','#f59e1b','#fff3d6'],count:9}
+};
+INVITE.mount();
+/* akshata: rice grains and petals thrown when the cloth drops */
+function akshata(){const cv=document.querySelector('.ak'),b=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);cv.width=b.width*d;cv.height=b.height*d;const g=cv.getContext('2d'),W=cv.width,H=cv.height,A=[];
+ for(let i=0;i<240;i++){const s=i%2?1:-1,t=Math.random()*2.2;A.push({t,x:s>0?-10:W+10,y:H*(.10+Math.random()*.45),vx:s*(160+Math.random()*420)*d,vy:-(120+Math.random()*330)*d,r:Math.random()*6,w:(Math.random()-.5)*10,p:i%6==0,c:i%6==0?['#d8162c','#f59e1b','#ff7d92'][i%3]:['#fff1c9','#ffd97a','#f7c545'][i%3]})}
+ let t0;const f=t=>{t0??=t;const T=(t-t0)/1e3;g.clearRect(0,0,W,H);let live=0;for(const a of A){const u=T-a.t;if(u<0){live=1;continue}const x=a.x+a.vx*u,y=a.y+a.vy*u+430*d*u*u;if(y>H+20)continue;live=1;g.save();g.translate(x,y);g.rotate(a.r+a.w*u);g.fillStyle=a.c;g.beginPath();a.p?g.ellipse(0,0,7*d,4.5*d*Math.abs(Math.cos(u*4))+1,0,0,7):g.ellipse(0,0,4.6*d,1.5*d,0,0,7);g.fill();g.restore()}
+  if(live&&T<8)requestAnimationFrame(f);else g.clearRect(0,0,W,H)};requestAnimationFrame(f)}
+document.getElementById('tap').onclick=()=>{INVITE.go({delay:7500,speed:105});if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setTimeout(akshata,700)};
+</script>
+</body>
+</html>

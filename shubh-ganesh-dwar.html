@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<title>रोहन आणि अनन्या · शुभविवाह</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="रोहन आणि अनन्या यांच्या शुभविवाहाचे निमंत्रण. १४ फेब्रुवारी २०२७, नाशिक.">
+<meta name="theme-color" content="#1c0806">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vesper+Libre:wght@700&family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Marathi&display=swap">
+<link rel="stylesheet" href="inv.css">
+<style>
+:root{--hf:"Vesper Libre",serif;--hw:700;--bg:#fbf3e6;--ink:#2b120a;--mut:#6f5140;--acc:#8e1018;--acc2:#c98a1e;--card:#fffaf1;--line:#ecd8b6}
+body{background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23c98a1e' stroke-opacity='.13' stroke-width='1.2'%3E%3Ccircle cx='60' cy='60' r='22'/%3E%3Cpath d='M60 30c8 10 8 50 0 60M30 60c10-8 50-8 60 0M60 30c-8 10-8 50 0 60M30 60c10 8 50 8 60 0'/%3E%3C/g%3E%3C/svg%3E")}
+/* ---------- intro: temple door */
+.clip{position:absolute;left:50%;top:0;width:max(100vw,100svh*.5625);height:100%;transform:translateX(-50%)}
+@media(min-aspect-ratio:3/4){.clip{width:calc(100svh*.5625)}}
+#intro{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#120504;display:grid;place-items:center}
+.stage{position:absolute;left:50%;top:50%;width:max(100vw,100svh*.5625);aspect-ratio:9/16;transform:translate(-50%,-50%);perspective:1600px;transition:transform 3.2s cubic-bezier(.6,0,.2,1)}
+.stage>img,.stage>.leaf{position:absolute;inset:0;width:100%;height:100%}
+.leaf{width:50%!important;background:url(g-leaves.webp) 0 0/200% 100% no-repeat;transition:transform 2.6s cubic-bezier(.55,0,.15,1);will-change:transform;backface-visibility:hidden}
+.leaf.R{left:50%;background-position:100% 0}
+.leaf.L{transform-origin:25% 50%}.leaf.R{transform-origin:75% 50%}
+.opened .leaf.L{transform:rotateY(104deg)}.opened .leaf.R{transform:rotateY(-104deg)}
+.stage .fr{pointer-events:none}
+.om{position:absolute;left:50%;top:7.7%;line-height:1;transform:translate(-50%,-50%);font:400 clamp(20px,4.2vw,34px) "Tiro Devanagari Marathi",serif;color:#ffd27a;text-shadow:0 0 12px #ff9b2e}
+.halo-t{position:absolute;left:50%;top:50.6%;transform:translate(-50%,-50%) scale(.9);width:28%;text-align:center;font:400 clamp(13px,2.5vw,22px)/1.35 "Tiro Devanagari Marathi",serif;color:#fff1c8;text-shadow:0 0 10px #ff8a1e,0 0 24px #ff6a00;opacity:0;transition:opacity 1.6s 2.2s,transform 2s 2.2s}
+.opened .halo-t{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.opened .stage{transform:translate(-50%,-67%) scale(1.42)}
+.tap{position:absolute;z-index:5;left:50%;top:62%;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:10px;padding:0;border:0;background:none;color:#fff3d6;cursor:pointer;font:600 17px Mukta,sans-serif;text-shadow:0 2px 8px #000}
+.tap i{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#ffd98ad9,#c98a1e99 60%,#0000 72%);animation:pulse 1.8s infinite}
+.tap i::after{content:"";width:30px;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235a1404' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M9 11V5a2 2 0 0 1 4 0v5M13 10V8a2 2 0 0 1 4 0v4c0 5-3 8-7 8-3 0-5-2-6-4l-2-4a2 2 0 0 1 3-2l2 3'/%3E%3C/svg%3E") center/contain no-repeat}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.opened .tap{opacity:0;pointer-events:none;transition:opacity .4s}
+.hero{pointer-events:none;position:absolute;z-index:4;left:0;right:0;bottom:0;padding:0 20px max(40px,env(safe-area-inset-bottom));text-align:center;color:#fff4dc;opacity:0;transform:translateY(20px);transition:opacity 1.4s 3.4s,transform 1.4s 3.4s;background:linear-gradient(#0000,#1a0705b0 34%,#120504f0);padding-top:90px}
+.opened .hero{opacity:1;transform:none}
+.hero .t{font:400 16px "Tiro Devanagari Marathi",serif;color:#ffcf6e}
+.hero h1{font:700 clamp(44px,12vw,72px)/1.05 "Vesper Libre",serif;margin-top:6px}
+.hero h1 span{display:block;font-size:.5em;color:#ffcf6e;margin:2px 0}
+.hero .d{margin-top:10px;font-weight:600;letter-spacing:.08em}
+.hero .sc{margin-top:18px;font-size:14px;opacity:.8}.hero .sc::after{content:"";display:block;width:12px;height:12px;margin:8px auto 0;border-right:2px solid;border-bottom:2px solid;transform:rotate(45deg);animation:bob 1.6s infinite}
+@keyframes bob{50%{transform:translateY(6px) rotate(45deg)}}
+@media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(g-inside.webp) center/cover;filter:blur(34px) brightness(.55)}#intro::after{content:"";position:absolute;inset:0;z-index:0}.stage{width:calc(100svh*.5625)}#intro .clip{overflow:hidden}}
+</style>
+</head>
+<body>
+<header id="intro">
+  <div class="clip"><div class="stage" aria-hidden="true">
+    <img class="bg" src="g-inside.webp" alt="">
+    <div class="leaf L"></div><div class="leaf R"></div>
+    <img class="fr" src="g-frame.webp" alt="">
+    <p class="om">ॐ</p>
+    <p class="halo-t">॥ श्री गणेशाय नमः ॥</p>
+  </div></div>
+  <button class="tap" id="tap"><i></i>दार उघडा</button>
+  <div class="hero">
+    <p class="t">॥ शुभविवाह ॥</p>
+    <h1>रोहन<span>आणि</span>अनन्या</h1>
+    <p class="d">१४ फेब्रुवारी २०२७ · नाशिक</p>
+    <p class="sc">खाली पाहा</p>
+  </div>
+</header>
+<main id="inv"></main>
+<script src="inv.js"></script>
+<script>
+window.INV={
+ demo:true, home:'index.html',
+ whatsapp:'',             // ghar walon ka number: 91 + number
+ music:'ganesh.mp3',
+ lang:'mr',blessing:'॥ श्री कुलस्वामिनी प्रसन्न ॥',
+ invite:'श्री गणरायाच्या कृपेने आमचे येथे शुभविवाहाचे योजिले आहे. तरी या मंगल प्रसंगी आपण सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत, हे आग्रहाचे निमंत्रण.',
+ couple:{groom:'रोहन',groomFull:'चि. रोहन',groomPhoto:'p-var.webp',groomP:'सौ. सुनीता व श्री. राजेश पाटील यांचे चिरंजीव',bride:'अनन्या',brideFull:'चि. सौ. कां. अनन्या',bridePhoto:'p-vadhu.webp',brideP:'सौ. नीता व श्री. आलोक कुलकर्णी यांची कन्या'},
+ quote:'सात पावले सोबतीची, साथ आयुष्यभराची.',
+ events:[
+  {k:'puja',n:'मुहूर्तमेढ व गणेश पूजन',desc:'गणरायाच्या आशीर्वादाने शुभकार्याचा श्रीगणेशा.',d:'2027-02-11',t:'09:30',v:'पाटील निवास, गंगापूर रोड, नाशिक'},
+  {k:'mehendi',n:'मेहंदी',desc:'मेहंदीचा रंग आणि मैत्रिणींची गाणी.',d:'2027-02-12',t:'16:00',v:'पाटील निवास, गंगापूर रोड, नाशिक'},
+  {k:'haldi',n:'हळद',desc:'हळदीचा पिवळा रंग आणि झेंडूचा सुगंध.',d:'2027-02-13',t:'10:00',v:'गोदावरी लॉन्स, नाशिक'},
+  {k:'sangeet',n:'संगीत संध्या',desc:'ढोल-ताशा, नाच आणि आपली सगळी माणसं.',d:'2027-02-13',t:'19:00',v:'गोदावरी लॉन्स, नाशिक'},
+  {k:'shaadi',n:'लग्न सोहळा',desc:'अंतरपाट, मंगलाष्टका आणि सप्तपदी.',d:'2027-02-14',t:'12:15',v:'गोदावरी मंगल कार्यालय, नाशिक',main:true},
+  {k:'reception',n:'स्वागत समारंभ',desc:'नवदाम्पत्याला आशीर्वाद देण्यासाठी अवश्य या.',d:'2027-02-14',t:'19:00',v:'गोदावरी लॉन्स, नाशिक'}],
+ photos:[{src:'p-lagna.webp',cap:'आम्ही दोघे'},{src:'p-sakhar.webp',cap:'साखरपुडा'},{src:'p-haldi.webp',cap:'हळद'},{src:'p-haar.webp',cap:'कायम सोबत'}],
+ family:'पाटील आणि कुलकर्णी परिवार',
+ petals:{colors:['#f59e1b','#ffb52e','#e2462a','#fff3d6'],count:9}
+};
+INVITE.mount();
+const tap=document.getElementById('tap');
+tap.onclick=()=>{document.documentElement.classList.add('opened');INVITE.go({delay:7500,speed:105})};
+</script>
+</body>
+</html>

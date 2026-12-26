@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<title>विक्रम आणि सई · लग्नपत्रिका</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="विक्रम आणि सई यांच्या शुभविवाहाची लग्नपत्रिका. मोहोर उघडा आणि निमंत्रण वाचा.">
+<meta name="theme-color" content="#3a1c10">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Laila:wght@700&family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<style>
+:root{--bg:#f6e5c2;--ink:#3a130c;--mut:#6e4433;--acc:#a3121f;--acc2:#1d5a35;--card:#fbefd3;--line:#d9b98a;--hf:"Laila",serif;--hw:700;--bf:"Mukta",sans-serif;--dev:"Tiro Devanagari Marathi",serif}
+body{background:var(--bg) url(c-kagad.webp)}
+/* printed strip between sections */
+.sec::before{content:"";display:block;height:24.4px;margin:0 auto 44px;width:min(300px,100%);background:url(c-patti.svg) center/60px 24.4px repeat-x}
+.lead{font-family:var(--dev);font-size:20px;line-height:1.75}
+.orn{color:var(--acc)}
+.ev{border:1.5px solid var(--acc);border-radius:4px;outline:1px solid var(--acc);outline-offset:-6px;padding:24px 20px;box-shadow:none;background:#fbefd3b0}
+.ev .ic{border-radius:50%;background:none;color:var(--acc);border:1.5px solid var(--acc)}
+.cd div,.scr-in,.scr,.rs{border-radius:4px}.cd div{border-color:var(--acc)}
+.btn{border-radius:6px}.pc .ph{border-radius:6px;aspect-ratio:4/5;border:7px solid #fffaf0;outline:1px solid #c9a874;outline-offset:0}
+.pc .ph img,.pol img{filter:sepia(.42) contrast(.97) saturate(.92)}
+.pol button{background:#fdf6e6;padding-bottom:36px}
+.quote{font:400 18.5px/1.7 var(--dev);color:var(--acc);white-space:pre-line}
+/* opening */
+#intro{--u:min(100vw,56.25svh);position:relative;height:100svh;min-height:600px;overflow:hidden;background:#2a140b}
+.mez{position:absolute;left:50%;top:50%;width:max(100vw,100svh*.5625);aspect-ratio:9/16;transform:translate(-50%,-50%);background:url(c-mez.webp) center/100% 100%;transition:filter 1.4s 2.6s}
+.opened .mez{filter:brightness(.55) blur(2px)}
+.env{position:absolute;left:50%;top:50%;width:calc(var(--u)*.94);aspect-ratio:1000/680;transform:translate(-50%,-50%) rotate(-3deg);filter:drop-shadow(0 16px 18px #000a);transition:transform 1.3s cubic-bezier(.6,0,.8,.5) 2.9s,opacity .6s 3.5s}
+.env>img{position:absolute;inset:0;width:100%;height:100%}
+.env .bk{z-index:0}.env .fr{z-index:3}
+.let{position:absolute;z-index:1;left:9%;right:9%;top:9%;bottom:8%;background:url(c-kagad.webp);box-shadow:0 0 6px #0006;border:2px solid var(--acc);outline:1px solid var(--acc);outline-offset:-7px;display:grid;place-content:center;font:700 calc(var(--u)*.06) var(--hf);color:var(--acc);transition:transform 1.3s cubic-bezier(.3,0,.2,1) 1.6s}
+.fl{position:absolute;inset:0;z-index:4;perspective:1400px}
+.fl img{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden;transform-origin:50% 4.3%;transition:transform 1s cubic-bezier(.5,0,.3,1) .7s}
+.fl .in{transform:rotateX(180deg) scaleY(-1)}
+.opened .fl{animation:zz .01s 1.25s forwards}@keyframes zz{to{z-index:0}}
+.opened .fl .ot{transform:rotateX(180deg)}.opened .fl .in{transform:rotateX(360deg) scaleY(-1)}
+.opened .let{transform:translateY(-72%)}
+.opened .env{transform:translate(-50%,90%) rotate(4deg);opacity:0}
+.seal{position:absolute;z-index:6;left:50%;top:57.5%;width:25%;aspect-ratio:1;transform:translate(-50%,-50%);border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.seal::before{content:"";position:absolute;inset:-26%;border-radius:50%;background:radial-gradient(#ffd98a99,#0000 68%);animation:pu 1.7s ease-in-out infinite}@keyframes pu{50%{transform:scale(1.18);opacity:.5}}
+.seal i{position:absolute;inset:0;background:url(c-seal.webp) center/100%;filter:drop-shadow(0 4px 4px #0008)}
+.seal .l{clip-path:polygon(0 0,46% 0,55% 20%,43% 38%,57% 58%,46% 78%,53% 100%,0 100%)}.seal .r{clip-path:polygon(46% 0,100% 0,100% 100%,53% 100%,46% 78%,57% 58%,43% 38%,55% 20%)}
+.opened .seal{pointer-events:none}.opened .seal::before{display:none}
+.opened .seal .l{animation:sl 1s .12s cubic-bezier(.4,0,.8,.6) both}.opened .seal .r{animation:sr 1s .12s cubic-bezier(.4,0,.8,.6) both}
+@keyframes sl{12%{transform:translate(-5%,0) rotate(-3deg)}100%{transform:translate(-120%,190%) rotate(-80deg);opacity:0}}@keyframes sr{12%{transform:translate(5%,0) rotate(3deg)}100%{transform:translate(120%,170%) rotate(70deg);opacity:0}}
+.ask{position:absolute;z-index:7;left:0;right:0;text-align:center;color:#ffecc4;text-shadow:0 2px 8px #000,0 0 3px #000;transition:opacity .4s;pointer-events:none}
+.ask.a{top:21.5%;font:400 clamp(19px,5.4vw,25px)/1.45 var(--dev)}.ask.b{top:73%;font:700 21px var(--bf)}
+.ask span{display:inline-block;padding:8px 24px;background:radial-gradient(closest-side,#1c0c06e6 55%,#1c0c0699 80%,#0000)}.ask.b span{padding:8px 26px;border-radius:99px;border:1.5px solid #f0c777;background:#8d101b;text-shadow:none}
+.opened .ask{opacity:0}
+.sheet{position:absolute;z-index:8;left:50%;top:50%;width:min(calc(100vw - 14px),51svh);height:calc(100svh - 14px);max-height:calc(var(--u)*1.98);transform:translate(-50%,-50%) scale(.80);opacity:0;pointer-events:none;background:url(c-kagad.webp);box-shadow:0 12px 40px #000b;clip-path:inset(34% 0 34% 0)}
+.sheet .bd{position:absolute;inset:0;background:url(c-border.svg) center/100% 100% no-repeat}
+.sheet::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 0 0,#e8a800cc 0 14px,#e8a80055 26px,#0000 44px),radial-gradient(circle at 100% 0,#c0101ecc 0 12px,#c0101e55 24px,#0000 42px),radial-gradient(circle at 0 100%,#c0101ecc 0 12px,#c0101e55 24px,#0000 42px),radial-gradient(circle at 100% 100%,#e8a800cc 0 14px,#e8a80055 26px,#0000 44px),linear-gradient(#0000 33.1%,#6b3a1a30 33.3%,#fff6 33.6%,#0000 34.4%,#0000 66.1%,#6b3a1a30 66.3%,#fff6 66.6%,#0000 67.4%);mix-blend-mode:multiply}
+.opened .sheet{opacity:1;transform:translate(-50%,-50%);clip-path:inset(0);pointer-events:auto;transition:opacity .45s 3s,transform 1.5s cubic-bezier(.2,.7,.2,1) 3s,clip-path 1.5s cubic-bezier(.6,0,.2,1) 3.3s}
+.tx{position:absolute;inset:14% 11% 20%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;color:var(--ink);font:400 calc(var(--u)*.040)/1.5 var(--dev)}
+.tx .r{color:var(--acc)}.tx .gr{color:var(--acc2)}
+.tx h1{font:700 calc(var(--u)*.082)/1.3 var(--hf);color:var(--acc)}
+.tx .nm{font:700 calc(var(--u)*.088)/1.25 var(--hf);color:var(--acc)}.tx .nm small{font:400 .5em var(--dev);color:var(--acc2)}
+.tx .sm{font-size:.86em;color:var(--mut)}.tx .an{font:400 calc(var(--u)*.05)/1.2 var(--dev);color:var(--acc2)}
+.tx .mu{border-block:1.5px solid var(--acc);padding:.35em .6em;font-weight:700}
+.sheet .dn{position:absolute;left:0;right:0;bottom:15.4%;text-align:center;font:700 14px var(--bf);color:var(--acc2)}
+@media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(c-mez.webp) center/cover;filter:blur(34px) brightness(.5)}.mez{width:var(--u)}.ask.a{font-size:calc(var(--u)*.054)}}
+</style>
+</head>
+<body>
+<header id="intro">
+  <div class="mez" aria-hidden="true"></div>
+  <p class="ask a"><span>एक खास पत्र आलंय,<br>तुमच्याच नावाने…</span></p>
+  <div class="env">
+    <img class="bk" src="c-back.webp" alt=""><div class="let" aria-hidden="true">शुभविवाह</div><img class="fr" src="c-front.webp" alt="">
+    <div class="fl" aria-hidden="true"><img class="in" src="c-flapin.webp" alt=""><img class="ot" src="c-flap.webp" alt=""></div>
+    <button class="seal" id="tap" aria-label="मोहोर उघडा आणि पत्रिका वाचा"><i class="l"></i><i class="r"></i></button>
+  </div>
+  <p class="ask b"><span>लाल मोहोर उघडा</span></p>
+  <div class="sheet"><div class="bd"></div><div class="tx">
+    <p class="r">॥ श्री गणेशाय नमः ॥</p>
+    <h1>शुभविवाह</h1>
+    <p class="gr">सप्रेम नमस्कार, विनंती विशेष</p>
+    <div><p class="nm"><small>चि.</small> विक्रम</p><p class="sm">सौ. अलका व श्री. दिलीप पवार यांचे चिरंजीव</p></div>
+    <p class="an">आणि</p>
+    <div><p class="nm"><small>चि. सौ. कां.</small> सई</p><p class="sm">सौ. मेधा व श्री. अनिल गोखले यांची कन्या</p></div>
+    <p class="mu r">रविवार, २३ मे २०२७ · दुपारी १२:०५</p>
+    <p>कृष्णामाई मंगल कार्यालय, सांगली</p>
+  </div><p class="dn">खाली पाहा ↓</p></div>
+</header>
+<main id="inv"></main>
+<script src="inv.js"></script>
+<script>
+window.INV={
+ demo:true,home:'index.html',lang:'mr',
+ whatsapp:'',             // ghar walon ka number: 91 + number
+ music:'patrika.mp3',
+ blessing:'॥ श्री कुलदैवत प्रसन्न ॥',title:'आग्रहाचे निमंत्रण',
+ invite:'आमचे येथे श्री कुलदैवताच्या कृपेने शुभविवाहाचे योजिले आहे. तरी या मंगल प्रसंगी आपण सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत, ही नम्र विनंती.',
+ couple:{groom:'विक्रम',groomFull:'चि. विक्रम',groomP:'सौ. अलका व श्री. दिलीप पवार यांचे चिरंजीव',groomPhoto:'p-var2.webp',bride:'सई',brideFull:'चि. सौ. कां. सई',brideP:'सौ. मेधा व श्री. अनिल गोखले यांची कन्या',bridePhoto:'p-vadhu2.webp'},
+ quote:'“आमच्या काकाच्या लग्नाला\nयायचं हं!”\nतुमचेच लाडके, आर्या आणि विहान',
+ events:[
+  {k:'sagai',n:'साखरपुडा',desc:'अंगठी, साखर आणि नव्या नात्याची गोड सुरुवात.',d:'2027-05-21',t:'18:00',v:'गोखले वाडा, विश्रामबाग, सांगली'},
+  {k:'haldi',n:'हळद',desc:'हळदीचा रंग आणि घरभर हसू.',d:'2027-05-22',t:'09:30',v:'पवार निवास, सांगली'},
+  {k:'puja',n:'सीमांत पूजन',desc:'वरपक्षाचे स्वागत आणि व्याहीभेट.',d:'2027-05-22',t:'19:00',v:'कृष्णामाई मंगल कार्यालय, सांगली'},
+  {k:'shaadi',n:'लग्न सोहळा',desc:'अंतरपाट, मंगलाष्टका आणि सप्तपदी.',d:'2027-05-23',t:'12:05',v:'कृष्णामाई मंगल कार्यालय, सांगली',main:true},
+  {k:'reception',n:'स्वागत समारंभ',desc:'स्नेहभोजन आणि नवदाम्पत्याला आशीर्वाद.',d:'2027-05-23',t:'19:00',v:'कृष्णामाई मंगल कार्यालय, सांगली'}],
+ photos:[{src:'p-sakhar.webp',cap:'साखरपुडा'},{src:'p-haldi.webp',cap:'हळद'},{src:'p-haar.webp',cap:'पहिली भेट'},{src:'p-lagna.webp',cap:'कायम सोबत'}],
+ family:'पवार आणि गोखले परिवार',
+ petals:{colors:['#c0141e','#e79a1e','#f3c9b0'],count:6}
+};
+INVITE.mount();
+document.getElementById('tap').onclick=()=>{
+ try{const ac=new(window.AudioContext||webkitAudioContext)(),t=ac.currentTime;for(const[o,v,f]of[[0,.9,2600],[.035,.6,1500],[.09,.35,3400]]){const b=ac.createBuffer(1,ac.sampleRate*.05,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.exp(-i/d.length*9);const s=ac.createBufferSource(),q=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;q.type='bandpass';q.frequency.value=f;g.gain.value=v;s.connect(q).connect(g).connect(ac.destination);s.start(t+o)}}catch(_){}
+ navigator.vibrate?.(30);INVITE.go({delay:10500,speed:105})};
+</script>
+</body>
+</html>

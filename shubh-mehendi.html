@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<title>कुणाल आणि रिया · शुभविवाह</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="कुणाल आणि रिया यांच्या शुभविवाहाचे निमंत्रण. मेहंदीत लपलेले नाव शोधा.">
+<meta name="theme-color" content="#f6dcc2">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Laila:wght@700&family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Marathi&family=Kalam:wght@400;700&display=swap">
+<link rel="stylesheet" href="inv.css">
+<style>
+:root{--hf:"Laila",serif;--hw:700;--bg:#fbeee0;--ink:#3a1707;--mut:#7a5441;--acc:#8a2f0c;--acc2:#3f7d3a;--card:#fffaf3;--line:#efd5bd;--hf:"Laila",serif}
+body{background:var(--bg) radial-gradient(#e8c3a233 1.2px,#0000 1.4px) 0 0/22px 22px}
+#intro{position:relative;height:100svh;min-height:600px;overflow:hidden;background:#dfb99b}
+.stage{position:absolute;left:50%;top:50%;width:max(100vw,100svh*.5625);aspect-ratio:9/16;transform:translate(-50%,-50%);background:url(m-phool.webp) center/100% 100%;transition:transform 3s cubic-bezier(.3,0,.2,1)}
+.found .stage{transform:translate(-50%,-50%) scale(1.06)}
+.wrap{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:min(88vw,50svh,520px);aspect-ratio:1}
+#mh{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 1px .6px #3a120288)}
+#mh path,#mh circle,#mh ellipse{fill:none;stroke:#6a2006;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#mh .f{fill:#6a2006;stroke:none}
+#mh .d{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw var(--t) cubic-bezier(.4,0,.2,1) var(--w) forwards}
+#mh .pop{opacity:0;animation:pop .4s var(--w) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes pop{to{opacity:1}}
+#mh text{font:700 13px Kalam,cursive;fill:#7a2a08;letter-spacing:.02em}
+.hid{cursor:pointer}
+.hid rect{fill:#0000}
+.found .hid text{fill:#c0141e;font-size:15px}
+.found .hid circle.ring{stroke:#c0141e;stroke-width:2.5;animation:ring 1.2s ease-out forwards}
+@keyframes ring{from{r:4;opacity:1}to{r:40;opacity:0}}
+.q{position:absolute;left:50%;bottom:max(26px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(92vw,440px);text-align:center;padding:14px 18px;border-radius:18px;background:#fffaf3e6;box-shadow:0 10px 30px #7a2a0826;color:var(--ink);opacity:0;animation:pop .6s 5.2s forwards}
+.q b{display:block;font:700 22px "Laila",serif;color:var(--acc)}
+.q small{display:block;color:var(--mut);font-size:14px;margin-top:2px}
+.q button{margin-top:10px;border:0;background:none;color:var(--acc);font:600 14px Mukta,sans-serif;text-decoration:underline;cursor:pointer;min-height:40px}
+.top{position:absolute;top:19.5%;left:0;right:0;text-align:center;font:400 18px "Tiro Devanagari Marathi",serif;color:#7a2a08;opacity:0;animation:pop 1s .6s forwards}
+.hero{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none;opacity:0;transition:opacity 1.2s .8s}
+.found .hero{opacity:1}
+.found #mh{transition:opacity 1s,transform 1.6s;opacity:.13;transform:scale(1.25) rotate(8deg)}
+.found .q{opacity:0!important;transition:opacity .4s;pointer-events:none}
+.hero p{font:400 17px "Tiro Devanagari Marathi",serif;color:var(--acc2)}
+.hero h1{font:700 clamp(50px,14vw,84px)/1 "Laila",serif;color:var(--acc);margin:8px 0}
+.hero h1 span{display:block;font:700 .38em Kalam,cursive;color:var(--acc2);margin:6px 0}
+.hero .d{font-weight:700;letter-spacing:.12em;color:var(--ink)}
+.hero .sc{margin-top:22px;font-size:14px;color:var(--mut)}
+.ev .ic{background:var(--acc2)}
+@media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(m-phool.webp) center/cover;filter:blur(34px)}.stage{width:calc(100svh*.5625)}}
+</style>
+</head>
+<body>
+<header id="intro">
+  <div class="stage" aria-hidden="true"></div>
+  <p class="top">॥ शुभविवाह ॥</p>
+  <div class="wrap"><svg id="mh" viewBox="-288 -288 576 576" role="img" aria-label="मेहंदीची नक्षी, तिच्यात नवरदेवाचे नाव लपले आहे"></svg>
+    <div class="hero"><p>मेहंदीत लपलेले नाव सापडले!</p><h1>कुणाल<span>आणि</span>रिया</h1><p class="d">२१ नोव्हेंबर २०२७ · पुणे</p><p class="sc">खाली पाहा ↓</p></div>
+  </div>
+  <div class="q" id="q"><b>नवरदेवाचे नाव शोधा!</b><small>नवरीच्या मेहंदीत नवरदेवाचे नाव लपवलेले असते. ते शोधा आणि त्यावर टॅप करा.</small><button id="hint">सापडत नाही? मदत करा</button></div>
+</header>
+<main id="inv"></main>
+<script src="inv.js"></script>
+<script>
+window.INV={
+ demo:true,home:'index.html',whatsapp:'',music:'mehendi.mp3',
+ lang:'mr',blessing:'॥ श्री गणेशाय नमः ॥',
+ invite:'आमचे येथे श्री कुलस्वामिनीच्या कृपेने शुभविवाहाचे योजिले आहे. या मंगल प्रसंगी आपण सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत, ही नम्र विनंती.',
+ couple:{groom:'कुणाल',groomFull:'चि. कुणाल',groomPhoto:'p-var2.webp',groomP:'सौ. आशा व श्री. विनय देशपांडे यांचे चिरंजीव',bride:'रिया',brideFull:'चि. सौ. कां. रिया',bridePhoto:'p-vadhu2.webp',brideP:'सौ. माधुरी व श्री. संजय जोशी यांची कन्या'},
+ quote:'जितका गडद मेहंदीचा रंग, तितकी घट्ट मनांची गाठ.',
+ events:[
+  {k:'sagai',n:'साखरपुडा',desc:'अंगठी, साखर आणि नव्या नात्याची गोड सुरुवात.',d:'2027-11-18',t:'18:30',v:'जोशी वाडा, कोथरूड, पुणे'},
+  {k:'mehendi',n:'मेहंदी',desc:'हातावर नाव, ओठांवर गाणी.',d:'2027-11-19',t:'16:00',v:'जोशी वाडा, कोथरूड, पुणे'},
+  {k:'haldi',n:'हळद',desc:'उष्टी हळद, हिरवा चुडा आणि भरपूर धमाल.',d:'2027-11-20',t:'10:00',v:'जोशी वाडा, कोथरूड, पुणे'},
+  {k:'shaadi',n:'लग्न सोहळा',desc:'अंतरपाट, मंगलाष्टका आणि सप्तपदी.',d:'2027-11-21',t:'11:30',v:'शुभंकर मंगल कार्यालय, पुणे',main:true},
+  {k:'reception',n:'स्वागत समारंभ',desc:'नवदाम्पत्याला आशीर्वाद देण्यासाठी अवश्य या.',d:'2027-11-21',t:'19:30',v:'शुभंकर मंगल कार्यालय, पुणे'}],
+ photos:[{src:'p-sakhar.webp',cap:'पहिली भेट'},{src:'p-haar.webp',cap:'होकार'},{src:'p-haldi.webp',cap:'हळद'},{src:'p-lagna.webp',cap:'आमची गोष्ट'}],
+ family:'देशपांडे आणि जोशी परिवार',
+ petals:{colors:['#3f7d3a','#6aa84f','#f2a93b','#c0141e'],count:8}
+};
+INVITE.mount();
+/* ---- generative mehendi mandala, drawn stroke by stroke */
+(()=>{
+const svg=document.getElementById('mh'),NS='http://www.w3.org/2000/svg';let w=0,parts=[];
+const el=(t,a,cls='d')=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(cls)e.setAttribute('class',cls);svg.append(e);parts.push(e);return e};
+const pol=(r,a)=>[r*Math.cos(a),r*Math.sin(a)];
+const P=(pts)=>pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join('');
+const ring=r=>el('circle',{cx:0,cy:0,r});
+// centre flower
+for(let i=0;i<8;i++){const a=i*Math.PI/4;const[x1,y1]=pol(18,a-.35),[x2,y2]=pol(48,a),[x3,y3]=pol(18,a+.35);el('path',{d:`M0 0Q${x1} ${y1} ${x2} ${y2}Q${x3} ${y3} 0 0`})}
+el('circle',{cx:0,cy:0,r:7,class:'f'},'pop');ring(54);ring(60);
+// dotted ring
+for(let i=0;i<36;i++){const[x,y]=pol(67,i*Math.PI/18);el('circle',{cx:x,cy:y,r:2.2,class:'f'},'pop')}
+// petals ring with inner veins
+for(let i=0;i<16;i++){const a=i*Math.PI/8,b=Math.PI/16;const p0=pol(74,a-b),p1=pol(112,a-b*.6),pt=pol(124,a),p2=pol(112,a+b*.6),p3=pol(74,a+b);
+ el('path',{d:`M${p0}Q${p1} ${pt}Q${p2} ${p3}`});const q0=pol(82,a),q1=pol(110,a);el('path',{d:`M${q0}L${q1}`});
+ for(const k of[-1,1]){for(const r of[86,94,102]){const c0=pol(r,a),c1=pol(r+9,a+k*b*.42);el('path',{d:`M${c0}L${c1}`})}}
+ const o=pol(120,a+b);el('circle',{cx:o[0],cy:o[1],r:3.2,class:'f'},'pop')}
+ring(128);
+// lattice band
+const L=[];for(let i=0;i<48;i++){const a=i*Math.PI/24;L.push(`M${pol(132,a)}L${pol(156,a+Math.PI/24)}`,`M${pol(156,a)}L${pol(132,a+Math.PI/24)}`)}el('path',{d:L.join('')});
+ring(160);ring(128);for(let i=0;i<48;i++){const[x,y]=pol(144,(i+.5)*Math.PI/24);el('circle',{cx:x,cy:y,r:1.7,class:'f'},'pop')}
+// paisley (mango) ring
+for(let i=0;i<12;i++){const a=i*Math.PI/6;const g=document.createElementNS(NS,'g');const[x,y]=pol(190,a);g.setAttribute('transform',`translate(${x} ${y}) rotate(${a*180/Math.PI+90})`);svg.append(g);
+ const add=(t,at,c='d')=>{const e=document.createElementNS(NS,t);for(const k in at)e.setAttribute(k,at[k]);if(c)e.setAttribute('class',c);g.append(e);parts.push(e)};
+ add('path',{d:'M0 22C-18 18-22-2-10-14C0-24 16-20 14-6C12 4 2 6-2 0'});add('path',{d:'M0 15C-10 12-13 0-6-8C0-14 9-11 8-4'});add('circle',{cx:2,cy:-3,r:2.4,class:'f'},'pop')}
+for(let i=0;i<12;i++){const a=(i+.5)*Math.PI/6;const[x,y]=pol(196,a);el('circle',{cx:x,cy:y,r:5});el('circle',{cx:x,cy:y,r:1.8,class:'f'},'pop')}
+ring(222);ring(217);for(let i=0;i<60;i++){const[x,y]=pol(228,(i+.5)*Math.PI/30);el('circle',{cx:x,cy:y,r:1.9,class:'f'},'pop')}
+for(let i=0;i<12;i++){const a=i*Math.PI/6,q=.12,p0=pol(238,a-q),p1=pol(262,a-q*.5),pt=pol(276,a),p2=pol(262,a+q*.5),p3=pol(238,a+q);el('path',{d:`M${p0}Q${p1} ${pt}Q${p2} ${p3}`});const u=pol(243,a),v=pol(262,a);el('path',{d:`M${u}L${v}`});const w1=pol(281,a);el('circle',{cx:w1[0],cy:w1[1],r:2.4,class:'f'},'pop')}
+for(let i=0;i<60;i++){const a=i*Math.PI/30,p0=pol(222,a),p1=pol(236,a+Math.PI/60),p2=pol(222,a+Math.PI/30);el('path',{d:`M${p0}Q${p1} ${p2}`})}
+// hidden name, tucked into the lattice at a random-ish spot
+const ha=-2.25,[hx,hy]=pol(144,ha);const g=document.createElementNS(NS,'g');g.setAttribute('class','hid');g.setAttribute('transform',`translate(${hx} ${hy}) rotate(${ha*180/Math.PI+90})`);g.setAttribute('role','button');g.setAttribute('aria-label','लपलेले नाव');g.tabIndex=0;
+g.innerHTML='<rect x="-34" y="-16" width="68" height="30"/><text text-anchor="middle" y="5" class="pop" style="animation-delay:4.6s">कुणाल</text><circle class="ring" r="4" fill="none" stroke="none"/>';svg.append(g);
+// stagger the drawing
+parts.forEach((e,i)=>{let l=40;try{l=e.getTotalLength?e.getTotalLength():40}catch(_){}e.style.setProperty('--l',l+1);e.style.setProperty('--t',(0.5+Math.min(1.2,l/400))+'s');e.style.setProperty('--w',(i*4.2/parts.length)+'s')});
+const intro=document.getElementById('intro');
+const found=()=>{if(intro.classList.contains('found'))return;intro.classList.add('found');INVITE.go({delay:5000,speed:105});const b=g.getBoundingClientRect();for(let i=0;i<40;i++){const p=document.createElement('i');p.className='cf';p.style.cssText=`left:${b.left+b.width/2}px;top:${b.top+b.height/2}px;--dx:${(Math.random()-.5)*360}px;--dy:${-60-Math.random()*240}px;background:${['#c0141e','#f2a93b','#3f7d3a','#fff'][i%4]}`;document.body.append(p);setTimeout(()=>p.remove(),1600)}};
+g.addEventListener('click',found);g.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' ')found()});
+let tries=0;svg.addEventListener('click',e=>{if(!e.target.closest('.hid')&&++tries==3)document.getElementById('hint').click()});
+document.getElementById('hint').onclick=()=>{g.querySelector('text').style.cssText+='fill:#c0141e;font-size:17px';g.querySelector('.ring').setAttribute('stroke','#c0141e');g.querySelector('.ring').style.animation='ring 1.2s ease-out infinite'};
+})();
+</script>
+</body>
+</html>

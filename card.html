@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<title>InviteGhar Card Banao</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Shaadi, sagai, nikah, birthday aur griha pravesh ka card khud banao. PNG ya PDF mein, har mehmaan ke naam ke saath, free.">
+<meta name="theme-color" content="#3d0b22">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=Alegreya+Sans:wght@400;500;700&family=Laila:wght@700&family=Baloo+2:wght@700&family=Vesper+Libre:wght@700&family=Mukta:wght@400;600;700&family=Great+Vibes&family=Amiri:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--m:#3d0b22;--gold:#e0a83c;--gold2:#9c6a18;--iv:#fbf5ec;--iv2:#f3e8d8;--ink:#22161a;--mut:#665a52;--line:#e2d0b6}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--iv);color:var(--ink);font:500 17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"El Messiri",serif;margin:0;line-height:1.12;text-wrap:balance}p{margin:0}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(4vw,16px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:9px;font:600 24px/1 "El Messiri",serif;color:var(--m);text-decoration:none}.logo svg{width:32px;height:32px}
+header a.bk{font-weight:700;color:var(--m);padding:10px 0}
+.top{padding:26px max(4vw,16px) 8px;max-width:1240px;margin:auto}
+.top h1{font-size:clamp(32px,5vw,52px);color:var(--m)}.top p{color:var(--mut);max-width:44em;margin-top:8px;font-size:18px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,430px);gap:clamp(22px,4vw,56px);max-width:1240px;margin:auto;padding:18px max(4vw,16px) 120px;align-items:start}
+.pv{position:sticky;top:16px;order:2;display:grid;gap:12px}
+.pv .fr{position:relative;border-radius:20px;overflow:hidden;background:#d9c9b2;box-shadow:0 22px 50px #3d0b2233;aspect-ratio:9/16;margin:auto;width:min(100%,calc((100vh - 300px)*.5625))}
+.pv canvas{width:100%;height:100%;display:block}
+.pg{display:flex;justify-content:center;gap:8px}.pg button{min-height:42px;padding:4px 16px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font:700 15px "Alegreya Sans";cursor:pointer;color:var(--ink)}
+section{padding:22px 0;border-bottom:1px solid var(--line)}section:first-child{padding-top:4px}
+h2{font-size:25px;color:var(--m);margin-bottom:12px}h2+.hint{margin:-6px 0 12px}
+.hint{color:var(--mut);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips button{min-height:44px;padding:6px 17px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font:700 16px "Alegreya Sans","Mukta";cursor:pointer;color:var(--ink)}
+.chips [aria-pressed=true],.pg [aria-pressed=true]{background:var(--m);border-color:var(--m);color:#fbe7c0}
+.ds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ds button{padding:0;border:3px solid #0000;border-radius:16px;overflow:hidden;background:#fff;cursor:pointer;font:700 15px/1.2 "Alegreya Sans";color:var(--ink);box-shadow:0 2px 10px #3d0b2218}
+.ds img{display:block;width:100%;aspect-ratio:9/13;object-fit:cover;object-position:50% 40%}.ds span{display:block;padding:7px 4px 9px}
+.ds [aria-pressed=true]{border-color:var(--gold);box-shadow:0 6px 18px #9c6a1855}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;align-items:end}.w{grid-column:1/-1}
+label{display:grid;gap:5px;font-weight:700;font-size:15.5px}
+input,textarea{font:500 17px/1.4 "Alegreya Sans","Mukta",sans-serif;color:var(--ink);background:#fffdf9;border:1.5px solid #d3bd98;border-radius:12px;padding:10px 13px;min-height:48px;width:100%}
+textarea{min-height:78px;resize:vertical}input[type=file]{padding:9px;font-size:15px}
+.fn{display:grid;gap:12px}.fn article{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:13px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 20px;border-radius:99px;border:0;font:700 16.5px/1.2 "Alegreya Sans";cursor:pointer;background:var(--m);color:#fbe7c0;text-decoration:none}
+.btn.wa{background:#157a40;color:#fff}.btn.o{background:none;border:1.5px solid var(--m);color:var(--m)}.btn.y{background:linear-gradient(#f3d692,#c9953e);color:#2a1606}.btn[disabled]{opacity:.6;cursor:wait}
+.lk{border:0;background:none;padding:8px 0;font:700 15px "Alegreya Sans";color:#a3211f;cursor:pointer;text-align:left;min-height:42px}
+.bar{position:fixed;z-index:20;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:10px;padding:10px 12px max(10px,env(safe-area-inset-bottom));background:#fbf5ecf5;border-top:1px solid var(--line);box-shadow:0 -8px 24px #3d0b2214}
+.bar .btn{flex:0 1 220px}.mt{margin-top:12px}
+#gl{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px;max-height:420px;overflow:auto}
+#gl li{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 14px;border-radius:14px;background:#fff;border:1px solid var(--line)}#gl b{flex:1;overflow-wrap:anywhere}#gl .btn{min-height:42px;padding:5px 14px;font-size:15px}
+#gl li.ok{background:#eef7ef}#gl li.ok b::after{content:" ✓";color:#157a40}
+#msg{position:fixed;z-index:30;left:50%;bottom:92px;transform:translateX(-50%);width:max-content;max-width:min(92vw,460px);padding:12px 18px;border-radius:14px;background:#22161a;color:#fff;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s}#msg.on{opacity:1}
+.up{margin-top:26px;padding:22px;border-radius:20px;background:var(--m);color:#f6e6cc}.up h2{color:#ffe3a6}.up .btn{margin-top:14px}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr);padding-bottom:104px}.pv{order:0;position:static}.pv .fr{width:min(72vw,300px)}.ds{display:flex;overflow-x:auto;margin:0 -16px;padding:4px 16px 12px;scroll-snap-type:x proximity}.ds button{flex:0 0 118px;scroll-snap-align:start}.bar .btn{flex:1;padding:8px 10px}}
+@media(max-width:420px){.g{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 37 17V37H3V17Z" fill="#e0a83c"/><path d="M20 3 37 17h-4L20 7 7 17H3Z" fill="#f6d488"/><rect x="10" y="19" width="20" height="14" rx="2" fill="#3d0b22"/><path d="M10 20 20 27 30 20" fill="none" stroke="#e0a83c" stroke-width="1.6"/></svg>InviteGhar</a><a class="bk" href="index.html">Saare designs</a></header>
+<div class="top"><h1>Card banao, sabko bhejo</h1><p>Naam aur tareekh bharo. Card PNG ya PDF mein milega, aur chaho to har mehmaan ke naam ka alag card.</p></div>
+<main>
+ <div class="pv"><div class="fr"><canvas id="cv" width="1080" height="1920" role="img" aria-label="Aapka card"></canvas></div><div class="pg" id="pg" hidden><button data-p="0">Card</button><button data-p="1">Functions</button></div></div>
+ <div>
+  <section><h2>Kis mauke ka card?</h2><div class="chips" id="occ"></div></section>
+  <section><h2>Card ki bhasha</h2><div class="chips" id="lang"></div></section>
+  <section><h2>Design chuno</h2><div class="ds" id="ds"></div></section>
+  <section><h2>Card par kya likhna hai</h2><div class="g">
+   <label><span id="l1"></span><input id="n1" autocomplete="off"></label><label id="w2"><span id="l2"></span><input id="n2" autocomplete="off"></label>
+   <label><span id="l3"></span><input id="p1" autocomplete="off"></label><label id="w4"><span id="l4"></span><input id="p2" autocomplete="off"></label>
+   <label>Tareekh<input id="d" type="date"></label><label>Samay<input id="t" type="time"></label>
+   <label class="w">Jagah ka naam aur shehar<input id="v" autocomplete="off"></label>
+   <label class="w">Card ka title<input id="ti" autocomplete="off"></label>
+   <label class="w">Upar ki line (chaho to khaali chhodo)<input id="b" autocomplete="off"></label>
+   <label class="w">Nimantran ki line<textarea id="i"></textarea></label>
+   <label>RSVP ke liye phone number (chaho to)<input id="ph" type="tel" autocomplete="tel"></label><label>Photo (chaho to)<input id="im" type="file" accept="image/*"></label>
+  </div><button class="lk" id="imx" hidden>Photo hatao</button></section>
+  <section><h2>Aur functions</h2><p class="hint">Haldi, Mehendi, Reception jaise functions jodo. Yeh card ke doosre page par aayenge.</p><div class="fn" id="fn"></div><button class="btn o mt" id="fa">Function jodo</button></section>
+  <section><h2>Har mehmaan ke naam ka card</h2><p class="hint">Ek line mein ek naam likho. Har naam ka alag card banega.</p><label>Mehmaanon ke naam<textarea id="gs" rows="5" placeholder="Verma parivaar&#10;Sunita Maushi&#10;Rahul aur Neha"></textarea></label>
+   <ul id="gl"></ul><button class="btn y mt" id="zip" hidden>Sabke card ek ZIP mein lo</button></section>
+  <div class="up"><h2>Isse bhi khaas chahiye?</h2><p>3D animated invitation website: darwaza khulta hai, dhol bajta hai, aur mehmaan wahin se RSVP bhejte hain.</p><a class="btn y" href="index.html#designs">Live demo dekho</a></div>
+ </div>
+</main>
+<div class="bar"><button class="btn o" id="png">PNG lo</button><button class="btn o" id="pdf">PDF lo</button><button class="btn wa" id="send">Bhejo</button></div>
+<p id="msg" role="status"></p>
+<script>
+/* ======== DESIGNS: photo, kis mauke ke liye, likhne ki jagah z:[x,y,w,h] (1080 x 1920 par) ======== */
+const V='Vesper Libre',L='Laila',BA='Baloo 2',GV='Great Vibes';
+const DS=[
+ {id:'jodi',n:'Marathi Jodi',src:'k-jodi.webp',occ:['shaadi'],z:[90,84,900,900],off:250,dark:1,row:1,f:[BA,GV],c:{h:'#ffdf97',n:'#ffffff',t:'#fff0da',a:'#ffd070'},scrim:[[0,'#5a1206f2'],[.40,'#5a1206cc'],[.56,'#5a120600']]},
+ {id:'phool',n:'Phoolon Ki Mehfil',src:'k-phool.webp',occ:['shaadi','sagai','ghar','other'],z:[165,392,750,1090],f:[L,GV],c:{h:'#8a1018',n:'#8a1018',t:'#46200f',a:'#28602f'}},
+ {id:'chhapai',n:'Juni Patrika',src:'k-chhapai.webp',occ:['shaadi','ghar','other','sagai'],z:[140,262,800,1250],f:[L,L],c:{h:'#a3121f',n:'#a3121f',t:'#3a130c',a:'#1d5a35'}},
+ {id:'varat',n:'Dhol Tasha',src:'k-varat.webp',occ:['shaadi','other'],z:[80,60,920,800],dark:1,row:1,f:[BA,GV],c:{h:'#ffcf70',n:'#ffffff',t:'#ffeccb',a:'#ffc65a'},scrim:[[0,'#070a1cd9'],[.34,'#070a1cc4'],[.52,'#070a1c00']]},
+ {id:'nikah',n:'Shahi Nikah',src:'k-nikah.webp',occ:['nikah'],z:[290,632,500,736],dark:1,f:[L,GV],c:{h:'#f3d188',n:'#ffe9b4',t:'#f7ecd2',a:'#f3d188'}},
+ {id:'sagai',n:'Gulabi Baag',src:'k-sagai.webp',occ:['sagai','shaadi','nikah','other'],z:[165,392,750,1030],f:[V,GV],c:{h:'#8c2549',n:'#9a2450',t:'#4c2836',a:'#7d5312'}},
+ {id:'bday',n:'Balloon Party',src:'k-bday.webp',occ:['birthday'],z:[232,440,616,740],f:[BA,BA],c:{h:'#123f63',n:'#b0143f',t:'#173349',a:'#b0143f'}},
+ {id:'ghar',n:'Naya Ghar',src:'k-ghar.webp',occ:['ghar'],z:[110,452,860,545],f:[V,V],c:{h:'#7a1a10',n:'#7a1a10',t:'#40200d',a:'#7a3208'}}];
+const OCC=[['shaadi','Shaadi'],['sagai','Sagai'],['nikah','Nikah'],['birthday','Birthday'],['ghar','Griha Pravesh'],['other','Kuch aur']];
+const LG=[['mr','मराठी'],['hi','हिंदी'],['hl','Hinglish'],['en','English']];
+const G='॥ श्री गणेशाय नमः ॥',BIS='بسم الله الرحمن الرحيم';
+/* [upar ki line, title, nimantran] */
+const TX={
+mr:{shaadi:[G,'शुभविवाह','या मंगल प्रसंगी आपण सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांस शुभाशीर्वाद द्यावेत, ही नम्र विनंती.'],sagai:[G,'साखरपुडा','आमच्या नव्या नात्याच्या सुरुवातीला आपली उपस्थिती आणि आशीर्वाद हवेत.'],nikah:[BIS,'निकाह','या मुबारक प्रसंगी आपण सहकुटुंब येऊन दुआ द्याव्यात, ही विनंती.'],birthday:['','वाढदिवसाचे निमंत्रण','केक, मजा आणि खूप साऱ्या आठवणी! वाढदिवसाला नक्की या.'],ghar:[G,'गृहप्रवेश','आमच्या नव्या घरी आपले स्वागत आहे. पूजा आणि स्नेहभोजनास अवश्य यावे.'],other:['','आग्रहाचे निमंत्रण','या आनंदाच्या क्षणी आपली उपस्थिती हवीच.']},
+hi:{shaadi:[G,'शुभ विवाह','इस मंगल अवसर पर आप सपरिवार पधारकर वर-वधू को अपना आशीर्वाद दें।'],sagai:[G,'सगाई समारोह','हमारे नए रिश्ते की शुरुआत पर आपका साथ और आशीर्वाद चाहिए।'],nikah:[BIS,'निकाह','इस मुबारक मौके पर आप तशरीफ़ लाएँ और अपनी दुआओं से नवाज़ें।'],birthday:['','जन्मदिन का न्योता','केक, मस्ती और ढेर सारी यादें! जन्मदिन पर ज़रूर आइए।'],ghar:[G,'गृह प्रवेश','हमारे नए घर में आपका स्वागत है। पूजा और भोजन के लिए सपरिवार पधारें।'],other:['','सादर निमंत्रण','इस खुशी के मौके पर आपकी मौजूदगी हमारे लिए खास है।']},
+hl:{shaadi:[G,'Shubh Vivah','Is khushi ke mauke par aap saparivaar aaiye aur hamein apna aashirwad dijiye.'],sagai:[G,'Hamari Sagai','Hamare naye rishte ki shuruaat par aapka saath chahiye.'],nikah:[BIS,'Nikah','Is mubarak mauke par tashreef laaiye aur apni duaon se nawaziye.'],birthday:['','Birthday Party','Cake, masti aur dher saari yaadein! Zaroor aana.'],ghar:[G,'Griha Pravesh','Hamare naye ghar mein aapka swagat hai. Pooja aur khane par saparivaar padhariye.'],other:['','Aap Aamantrit Hain','Is khushi ke mauke par aapka hona zaroori hai.']},
+en:{shaadi:['','We are getting married','Together with our families, we invite you to celebrate our wedding day with us.'],sagai:['','We are engaged','Join us as we exchange rings and begin our journey together.'],nikah:[BIS,'Nikah Ceremony','With the blessings of Allah, we invite you to join us and keep us in your prayers.'],birthday:['','Birthday Party','Cake, games and lots of fun. Come and celebrate with us!'],ghar:['','Housewarming','We have a new home and we would love to welcome you to it.'],other:['','You are invited','We would love to have you with us on this special day.']}};
+const EM=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const LO={
+mr:{and:'आणि',g:g=>`${g} यांस सप्रेम निमंत्रण`,fn:'मंगल सोहळे',map:'नकाशा पाहा',rs:'संपर्क',day:['रविवार','सोमवार','मंगळवार','बुधवार','गुरुवार','शुक्रवार','शनिवार'],mon:['जानेवारी','फेब्रुवारी','मार्च','एप्रिल','मे','जून','जुलै','ऑगस्ट','सप्टेंबर','ऑक्टोबर','नोव्हेंबर','डिसेंबर'],part:['सकाळी','दुपारी','सायंकाळी','रात्री'],b:'वाजता',dev:1},
+hi:{and:'और',g:g=>`${g} को सादर निमंत्रण`,fn:'शुभ कार्यक्रम',map:'नक्शा देखें',rs:'संपर्क',day:['रविवार','सोमवार','मंगलवार','बुधवार','गुरुवार','शुक्रवार','शनिवार'],mon:['जनवरी','फ़रवरी','मार्च','अप्रैल','मई','जून','जुलाई','अगस्त','सितंबर','अक्टूबर','नवंबर','दिसंबर'],part:['सुबह','दोपहर','शाम','रात'],b:'बजे'},
+hl:{and:'&',g:g=>`${g} ko pyaar bhara nyota`,fn:'Saare Functions',map:'Map dekho',rs:'RSVP',day:['Ravivar','Somvar','Mangalvar','Budhvar','Guruvar','Shukravar','Shanivar'],mon:EM,part:['Subah','Dopahar','Shaam','Raat'],b:'baje'},
+en:{and:'&',g:g=>`Dear ${g}`,fn:'The Celebrations',map:'Open map',rs:'RSVP',day:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],mon:EM}};
+const SAMPLE={mr:{two:['आदित्य','मीरा'],nk:['आयान','झोया'],kid:'आरव',fam:'शिंदे परिवार',v:'महालक्ष्मी मंगल कार्यालय, कोल्हापूर'},hi:{two:['रोहन','अनन्या'],nk:['अयान','ज़ोया'],kid:'आरव',fam:'शर्मा परिवार',v:'आनंद भवन, इंदौर'},hl:{two:['Rohan','Ananya'],nk:['Ayaan','Zoya'],kid:'Aarav',fam:'Sharma Parivaar',v:'Anand Bhavan, Indore'},en:{two:['Rohan','Ananya'],nk:['Ayaan','Zoya'],kid:'Aarav',fam:'The Sharma Family',v:'The Garden Hall, Mumbai'}};
+const LAB={shaadi:['Dulhe ka naam','Dulhan ka naam','Dulhe ke mata-pita (chaho to)','Dulhan ke mata-pita (chaho to)'],sagai:['Ladke ka naam','Ladki ka naam','Ladke ke mata-pita (chaho to)','Ladki ke mata-pita (chaho to)'],nikah:['Dulhe ka naam','Dulhan ka naam','Dulhe ke walidain (chaho to)','Dulhan ke walidain (chaho to)'],birthday:['Kiska birthday hai','','Kaun bula raha hai (chaho to)',''],ghar:['Parivaar ka naam','','Ek aur line (chaho to)',''],other:['Naam ya parivaar','','Ek aur line (chaho to)','']};
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const F=['n1','n2','p1','p2','d','t','v','ti','b','i','ph'],one=o=>['birthday','ghar','other'].includes(o),W=1080,H=1920;
+const S={occ:'shaadi',lang:'mr',ds:'jodi',fns:[]},auto={},LINKS=[[],[]];let photo=null,page=0,seeG='';
+const vals=()=>Object.fromEntries(F.map(k=>[k,$(k).value.trim()])),DD=()=>DS.find(d=>d.id==S.ds);
+/* ---------- text helpers */
+const dig=(s,l)=>LO[l].dev?String(s).replace(/\d/g,x=>'०१२३४५६७८९'[x]):String(s);
+const fD=(d,l)=>{if(!d)return'';const[y,m,q]=d.split('-').map(Number),o=LO[l];return`${o.day[new Date(y,m-1,q).getDay()]}, ${dig(q,l)} ${o.mon[m-1]} ${dig(y,l)}`};
+const fT=(t,l)=>{if(!t)return'';const[h,m]=t.split(':').map(Number),h2=h%12||12,mm=String(m).padStart(2,'0');return l=='en'?`${h2}:${mm} ${h<12?'AM':'PM'}`:`${LO[l].part[h<12?0:h<16?1:h<20?2:3]} ${dig(h2,l)}${m?':'+dig(mm,l):''} ${LO[l].b}`};
+const mapU=v=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(v),telU=p=>{let n=p.replace(/\D/g,'');if(n.length==10)n='91'+n;return n.length>10?'https://wa.me/'+n:''};
+const latin=s=>/^[\u0000-\u024f\s]*$/.test(s);
+const IMG={},load=u=>IMG[u]??=new Promise((r,j)=>{const i=new Image;i.onload=()=>r(i);i.onerror=()=>{delete IMG[u];j(new Error(u))};i.src=u});
+const font=(b,D,q)=>{const gv=b.k=='n'&&latin(b.x)&&D.f[1]==GV,z=(b.s*q*(gv?1.28:1)).toFixed(1)+'px';return gv?`400 ${z} "${GV}",serif`:b.k=='n'||b.k=='h'?`700 ${z} "${D.f[0]}","El Messiri",serif`:b.k=='s'?`600 ${z} Mukta,Amiri,sans-serif`:`400 ${z} Mukta,Amiri,sans-serif`};
+function wrap(g,s,w){const o=[];for(const par of s.split('\n')){let l='';for(const x of par.split(/\s+/)){const t=l?l+' '+x:x;if(l&&g.measureText(t).width>w){o.push(l);l=x}else l=t}o.push(l)}
+ if(o.length>1&&g.measureText(o.at(-1)).width<w*.28){const p=o.at(-2).split(' ');if(p.length>2){const m=p.pop();o[o.length-2]=p.join(' ');o[o.length-1]=m+' '+o.at(-1)}}return o}
+const fonts=(bs,D)=>Promise.all(bs.filter(b=>b.x).map(b=>document.fonts.load(font(b,D,1),b.x).catch(()=>{})));
+function bg(g,D,im){g.fillStyle='#04201a';g.fillRect(0,0,W,H);if(D.off){g.save();g.translate(0,D.off);g.scale(1,-1);g.drawImage(im,0,0,W,H);g.restore();g.drawImage(im,0,D.off,W,H)}else g.drawImage(im,0,0,W,H);
+ if(D.scrim){const q=g.createLinearGradient(0,0,0,H);D.scrim.forEach(([a,c])=>q.addColorStop(a,c));g.fillStyle=q;g.fillRect(0,0,W,H)}}
+function orn(g,x,y,c){g.save();g.fillStyle=g.strokeStyle=c;g.lineWidth=3;g.beginPath();g.moveTo(x-150,y);g.lineTo(x-42,y);g.moveTo(x+42,y);g.lineTo(x+150,y);g.stroke();for(const[d,s]of[[0,13],[-27,5],[27,5]]){g.beginPath();g.moveTo(x+d,y-s);g.lineTo(x+d+s*.8,y);g.lineTo(x+d,y+s);g.lineTo(x+d-s*.8,y);g.fill()}g.restore()}
+function mark(g,D){g.save();g.shadowColor=D.dark?'#000':'#fff';g.shadowBlur=8;g.font='700 21px "Alegreya Sans",sans-serif';g.textAlign='center';g.textBaseline='alphabetic';g.fillStyle=D.dark?'#ffffffd0':'#3d0b22c8';g.fillText('Card by InviteGhar',W/2,H-(['chhapai','nikah'].includes(D.id)?4:16));g.restore()}
+/* ---------- page 1: card */
+function blocks(v,guest){const l=S.lang,o=LO[l],B=[],a=(k,x,s,c,m=0,e={})=>x&&B.push({k,x,s,c,m,...e});
+ if(photo)B.push({k:'img',s:250,m:0});
+ a('s',v.b,36,'a',10);a('h',v.ti,64,'h',8);B.push({k:'orn',m:14,s:30,c:'a'});
+ if(guest)a('s',o.g(guest),37,'a',14,{box:1});
+ a('p',v.i,35,'t',14);
+ if(DD().row&&!one(S.occ)&&v.n1&&v.n2){a('n',`${v.n1} ${o.and} ${v.n2}`,96,'n',14);a('p',v.p1,33,'t',2);a('p',v.p2,33,'t',0)}
+ else{a('n',v.n1,96,'n',18);a('p',v.p1,33,'t',2)}
+ if(!one(S.occ)&&!(DD().row&&v.n1&&v.n2)){a('s',v.n1&&v.n2&&o.and,36,'a',6);a('n',v.n2,96,'n',4);a('p',v.p2,33,'t',2)}
+ a('s',[fD(v.d,l),fT(v.t,l)].filter(Boolean).join(' · '),38,'h',20,{rule:1});
+ a('s',v.v,37,'t',12,{url:v.v&&mapU(v.v)});a('p',v.ph&&`${o.rs}: ${dig(v.ph,l)}`,33,'a',8,{url:v.ph&&telU(v.ph)});return B}
+async function draw(cv,guest){const D=DD(),B=blocks(vals(),guest),im=await load(D.src);await fonts(B,D);
+ const g=cv.getContext('2d');bg(g,D,im);const[zx,zy,zw,zh]=D.z,cx=zx+zw/2;let q=1.22,tot;
+ const lay=()=>{tot=0;for(const b of B){tot+=b.m*q;if(b.k=='img'||b.k=='orn'){b.h=b.s*q;tot+=b.h;continue}g.font=font(b,D,q);let k=q;if(b.k=='n'||b.k=='h'){const w=g.measureText(b.x).width,mw=zw*.98;if(w>mw){k=q*Math.max(.55,mw/w);g.font=font(b,D,k)}}b.q=k;b.ls=wrap(g,b.x,zw-(b.box?60:0));b.lh=b.s*k*(b.k=='n'?1.22:b.k=='h'?1.28:1.42);b.h=b.ls.length*b.lh+(b.rule?26*q:0)+(b.box?16*q:0);tot+=b.h}};
+ for(;q>.42;q-=.02){lay();if(tot<=zh)break}
+ let y=zy+(zh-tot)*.5;g.textAlign='center';g.textBaseline='middle';LINKS[0]=[];
+ for(const b of B){y+=b.m*q;const c=D.c[b.c||'a'];g.shadowColor='#000a';g.shadowBlur=D.dark&&b.k!='img'?14:0;
+  if(b.k=='img'){const r=b.h/2,s=b.h/Math.min(photo.width,photo.height),w=photo.width*s,h=photo.height*s;g.save();g.beginPath();g.arc(cx,y+r,r,0,7);g.clip();g.drawImage(photo,cx-w/2,y-(h-b.h)*.3,w,h);g.restore();g.lineWidth=8*q;g.strokeStyle=c;g.beginPath();g.arc(cx,y+r,r,0,7);g.stroke()}
+  else if(b.k=='orn')orn(g,cx,y+b.h/2,c);
+  else{g.font=font(b,D,b.q);g.fillStyle=c;let yy=y+(b.rule?13*q:0)+(b.box?8*q:0);const mw=Math.max(...b.ls.map(s=>g.measureText(s).width));
+   if(b.box){g.save();g.shadowBlur=0;g.globalAlpha=.16;g.beginPath();g.roundRect(cx-mw/2-30*q,y,mw+60*q,b.h,Math.min(b.h/2,40));g.fill();g.globalAlpha=.9;g.lineWidth=2.5;g.strokeStyle=c;g.stroke();g.restore()}
+   if(b.rule){g.save();g.strokeStyle=D.c.a;g.lineWidth=2.5;const r=Math.min(zw,mw+50)/2;for(const u of[y+2,y+b.h-2]){g.beginPath();g.moveTo(cx-r,u);g.lineTo(cx+r,u);g.stroke()}g.restore()}
+   for(const s of b.ls){g.fillText(s,cx,yy+b.lh*.52);yy+=b.lh}
+   if(b.url)LINKS[0].push([cx-mw/2-10,y,mw+20,b.h,b.url])}
+  y+=b.h}
+ mark(g,D)}
+/* ---------- page 2: functions */
+async function draw2(cv){const D0=DD(),l=S.lang,o=LO[l],im=await load(D0.src),X=S.fns.filter(f=>f.n),D={...D0,c:D0.dark?{h:'#8a1018',t:'#40200d',a:'#7a3208'}:D0.c};
+ await fonts([{k:'h',x:o.fn+X.map(f=>f.n).join(' '),s:60},{k:'s',x:o.map+X.map(f=>f.v+fD(f.d,l)+fT(f.t,l)).join(' '),s:34},{k:'p',x:X.map(f=>f.v).join(' ')||'a',s:34}],D);
+ const g=cv.getContext('2d'),s=document.createElement('canvas');s.width=27;s.height=48;s.getContext('2d').drawImage(im,0,0,27,48);g.imageSmoothingQuality='high';g.drawImage(s,0,0,W,H);
+ g.fillStyle='#fffaf0';g.beginPath();g.roundRect(64,70,W-128,H-150,34);g.fill();g.strokeStyle='#d0a04a';g.lineWidth=4;g.beginPath();g.roundRect(84,90,W-168,H-190,24);g.stroke();g.lineWidth=1.5;g.beginPath();g.roundRect(94,100,W-188,H-210,18);g.stroke();
+ g.textAlign='center';g.textBaseline='middle';g.fillStyle=D.c.h;g.font=font({k:'h',x:o.fn,s:70},D,1);g.fillText(o.fn,W/2,200);orn(g,W/2,272,D.c.a);LINKS[1]=[];
+ const y0=330,rh=Math.min(290,(H-y0-150)/Math.max(1,X.length)),q=Math.min(1.12,rh/238);let y=y0+Math.max(0,(H-y0-150-rh*X.length)/2.6);
+ X.forEach((f,i)=>{if(i){g.strokeStyle='#d0a04a88';g.lineWidth=2;g.beginPath();g.moveTo(250,y);g.lineTo(W-250,y);g.stroke()}let yy=y+20*q;
+  for(const[k,x,z,col,h]of[['h',f.n,50,D.c.h,64],['s',[fD(f.d,l),fT(f.t,l)].filter(Boolean).join(' · '),34,D.c.t,48],['p',f.v,32,D.c.t,46]]){if(!x)continue;const b={k,x,s:z};g.fillStyle=col;g.font=font(b,D,q);const w=g.measureText(x).width;if(w>W-250)g.font=font(b,D,q*(W-250)/w);g.fillText(x,W/2,yy+h*q/2);yy+=h*q}
+  if(f.v){g.font=font({k:'s',x:o.map,s:26},D,q);const w=g.measureText(o.map).width+52*q,h=44*q;yy+=4*q;g.fillStyle=D.c.h;g.beginPath();g.roundRect(W/2-w/2,yy,w,h,h/2);g.fill();g.fillStyle='#fff';g.fillText(o.map,W/2,yy+h*.54);LINKS[1].push([W/2-w/2,yy,w,h,mapU(f.v)])}y+=rh});
+ g.font='700 21px "Alegreya Sans",sans-serif';g.fillStyle='#3d0b22c8';g.textBaseline='alphabetic';g.fillText('Card by InviteGhar',W/2,H-112)}
+/* ---------- files: PNG, PDF, ZIP banane ka kaam yahin phone mein hota hai */
+const mk=async(p,guest)=>{const c=document.createElement('canvas');c.width=W;c.height=H;await(p?draw2(c):draw(c,guest));return c};
+const blob=(c,t='image/png',q)=>new Promise(r=>c.toBlob(r,t,q)),has2=()=>S.fns.some(f=>f.n);
+async function pdf(guest){const P=[await blob(await mk(0,guest),'image/jpeg',.95)],LK=[LINKS[0].slice()];if(has2()){P.push(await blob(await mk(1),'image/jpeg',.95));LK.push(LINKS[1].slice())}
+ const E=new TextEncoder,out=[],off=[];let n=0;const w=x=>{const u=typeof x=='string'?E.encode(x):x;out.push(u);n+=u.length},ob=(i,...f)=>{off[i]=n;w(i+' 0 obj\n');f.forEach(w);w('\nendobj\n')},PW=540,PH=960,k=PW/W;let id=3;
+ w('%PDF-1.4\n%\u00e2\u00e3\n');const plan=P.map((_,i)=>({pg:id++,ct:id++,im:id++,an:LK[i].map(()=>id++)}));
+ ob(1,'<</Type/Catalog/Pages 2 0 R>>');ob(2,`<</Type/Pages/Count ${P.length}/Kids[${plan.map(p=>p.pg+' 0 R').join(' ')}]>>`);
+ for(let i=0;i<P.length;i++){const o=plan[i],d=new Uint8Array(await P[i].arrayBuffer()),ct=`q ${PW} 0 0 ${PH} 0 0 cm /I Do Q`;
+  ob(o.pg,`<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${PW} ${PH}]/Resources<</XObject<</I ${o.im} 0 R>>>>/Contents ${o.ct} 0 R/Annots[${o.an.map(a=>a+' 0 R').join(' ')}]>>`);ob(o.ct,`<</Length ${ct.length}>>\nstream\n${ct}\nendstream`);
+  ob(o.im,`<</Type/XObject/Subtype/Image/Width ${W}/Height ${H}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${d.length}>>\nstream\n`,d,'\nendstream');
+  LK[i].forEach(([x,y,a,b,u],j)=>ob(o.an[j],`<</Type/Annot/Subtype/Link/Border[0 0 0]/Rect[${[x*k,PH-(y+b)*k,(x+a)*k,PH-y*k].map(z=>z.toFixed(1)).join(' ')}]/A<</S/URI/URI(${u.replace(/[()\\]/g,c=>'\\'+c)})>>>>`))}
+ const xr=n;w(`xref\n0 ${id}\n0000000000 65535 f \n`);for(let i=1;i<id;i++)w(String(off[i]).padStart(10,'0')+' 00000 n \n');w(`trailer\n<</Size ${id}/Root 1 0 R>>\nstartxref\n${xr}\n%%EOF`);return new Blob(out,{type:'application/pdf'})}
+const CT=Array.from({length:256},(_,i)=>{for(let k=0;k<8;k++)i=i&1?0xEDB88320^(i>>>1):i>>>1;return i>>>0}),crc=u=>{let c=-1;for(const b of u)c=CT[(c^b)&255]^(c>>>8);return(c^-1)>>>0};
+function zipB(fs){const E=new TextEncoder,o=[],cd=[];let n=0;for(const[name,u]of fs){const nm=E.encode(name),c=crc(u),h=ex=>{const a=new DataView(new ArrayBuffer(ex?46:30));let p=0;const w2=x=>{a.setUint16(p,x,true);p+=2},w4=x=>{a.setUint32(p,x,true);p+=4};w4(ex?0x02014b50:0x04034b50);if(ex)w2(20);w2(20);w2(0x800);w2(0);w2(0);w2(0x5a21);w4(c);w4(u.length);w4(u.length);w2(nm.length);w2(0);if(ex){w2(0);w2(0);w2(0);w4(0);w4(n)}return new Uint8Array(a.buffer)};cd.push(h(1),nm);o.push(h(0),nm,u);n+=30+nm.length+u.length}
+ const e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,fs.length,true);e.setUint16(10,fs.length,true);e.setUint32(12,cd.reduce((a,b)=>a+b.length,0),true);e.setUint32(16,n,true);return new Blob([...o,...cd,e.buffer],{type:'application/zip'})}
+const clean=s=>s.normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu,'-').replace(/^-|-$/g,'').slice(0,40),base=g=>['card',clean(g||''),clean(vals().n1),one(S.occ)?'':clean(vals().n2)].filter(Boolean).join('-');
+let mt;const say=(t,ms=3800)=>{const m=$('msg');m.textContent=t;m.classList.add('on');clearTimeout(mt);mt=setTimeout(()=>m.classList.remove('on'),ms)};
+const hosted=!!(window.claude&&window.claude.use),DL=hosted?window.claude.use('downloads'):null;
+async function save(b,name){if(hosted){const d=await DL;if(!d){say('Yahan download band hai. Website kholkar try karo.');return false}try{await d.save({filename:name,data:b});return true}catch(e){say('Card save nahi hua. Dobara try karo.');return false}}
+ const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);return true}
+async function share(bs){const fs=bs.map(([b,n])=>new File([b],n,{type:b.type}));if(!hosted&&navigator.canShare&&navigator.canShare({files:fs})){try{await navigator.share({files:fs});return true}catch(e){if(e.name=='AbortError')return false}}
+ for(const[b,n]of bs)if(!await save(b,n))return false;say('Card save ho gaya. Ab WhatsApp mein photo ki tarah bhej do.',5200);return true}
+async function busy(b,f){if(b.disabled)return;b.disabled=true;const t=b.textContent;b.textContent='Ban raha hai…';try{await f()}catch(e){console.error(e);say('Card nahi bana. Internet dekhkar dobara try karo.')}b.disabled=false;b.textContent=t}
+const pngs=async g=>{const o=[[await blob(await mk(0,g)),base(g)+'.png']];if(has2())o.push([await blob(await mk(1)),base(g)+'-functions.png']);return o};
+/* ---------- form */
+const press=(root,a,v)=>root.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset[a]==v));
+function preset(){const l=S.lang,o=S.occ,[b,ti,i]=TX[l][o],s=SAMPLE[l],nm=o=='nikah'?s.nk:o=='birthday'?[s.kid,'']:one(o)?[s.fam,'']:s.two,N={b,ti,i,n1:nm[0],n2:nm[1],v:s.v};
+ for(const k in N)if(!$(k).value.trim()||$(k).value==auto[k]){$(k).value=N[k];auto[k]=N[k]}
+ LAB[o].forEach((t,j)=>$('l'+(j+1)).textContent=t);$('w2').hidden=$('w4').hidden=one(o)}
+function pics(){const A=DS.filter(d=>d.occ.includes(S.occ));if(!A.some(d=>d.id==S.ds))S.ds=A.toSorted?.((a,b)=>(b.occ[0]==S.occ)-(a.occ[0]==S.occ))[0].id??A[0].id;$('ds').innerHTML=A.map(d=>`<button data-d="${d.id}"><img src="${d.src.replace('.webp','-s.webp')}" alt=""><span>${esc(d.n)}</span></button>`).join('');press($('ds'),'d',S.ds)}
+function fns(){$('fn').innerHTML=S.fns.map((f,i)=>`<article data-i="${i}"><label class="w">Function<input data-k="n" value="${esc(f.n)}" placeholder="Haldi"></label><label>Tareekh<input type="date" data-k="d" value="${esc(f.d)}"></label><label>Samay<input type="time" data-k="t" value="${esc(f.t)}"></label><label class="w">Jagah<input data-k="v" value="${esc(f.v)}"></label><button class="lk" data-x="${i}">Hatao</button></article>`).join('');$('fa').hidden=S.fns.length>5}
+const names=()=>[...new Set($('gs').value.split('\n').map(s=>s.trim()).filter(Boolean))].slice(0,300);
+function guests(){const A=names();$('gl').innerHTML=A.map((n,i)=>`<li data-g="${i}"><b>${esc(n)}</b><button class="btn o" data-a="see">Dekho</button><button class="btn wa" data-a="go">Bhejo</button></li>`).join('');$('zip').hidden=A.length<2}
+const keep=()=>{try{localStorage.setItem('ig-card',JSON.stringify({...S,guests:$('gs').value,v:vals(),auto}))}catch(_){}};
+let rq=0,rt;function render(){clearTimeout(rt);rt=setTimeout(async()=>{const me=++rq,two=has2();$('pg').hidden=!two;if(!two)page=0;press($('pg'),'p',page);const c=await mk(page,seeG).catch(e=>{console.error(e)});if(c&&me==rq)$('cv').getContext('2d').drawImage(c,0,0)},90);keep()}
+$('occ').innerHTML=OCC.map(([k,n])=>`<button data-o="${k}">${n}</button>`).join('');$('lang').innerHTML=LG.map(([k,n])=>`<button data-l="${k}">${n}</button>`).join('');
+const pick=(id,f)=>$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(b)f(b)});
+pick('occ',b=>{S.occ=b.dataset.o;press($('occ'),'o',S.occ);S.ds='';pics();preset();page=0;render()});
+pick('lang',b=>{S.lang=b.dataset.l;press($('lang'),'l',S.lang);preset();render()});
+pick('ds',b=>{S.ds=b.dataset.d;press($('ds'),'d',S.ds);render()});
+pick('pg',b=>{page=+b.dataset.p;render()});
+F.forEach(k=>$(k).addEventListener('input',()=>{page=0;render()}));
+$('fa').onclick=()=>{S.fns.push({n:'',d:$('d').value,t:'',v:$('v').value});fns();$('fn').lastElementChild.querySelector('input').focus()};
+$('fn').addEventListener('input',e=>{S.fns[e.target.closest('article').dataset.i][e.target.dataset.k]=e.target.value;page=1;render()});
+$('fn').addEventListener('click',e=>{const x=e.target.dataset.x;if(x!=null){S.fns.splice(+x,1);fns();render()}});
+$('im').onchange=e=>{const f=e.target.files[0];if(f)createImageBitmap(f,{imageOrientation:'from-image'}).then(b=>{photo=b;$('imx').hidden=false;page=0;render()}).catch(()=>say('Yeh photo nahi khuli. JPG ya PNG try karo.'))};
+$('imx').onclick=()=>{photo=null;$('im').value='';$('imx').hidden=true;render()};
+$('gs').addEventListener('input',()=>{seeG='';guests();render()});
+pick('gl',b=>{const li=b.closest('li'),n=names()[li.dataset.g];if(b.dataset.a=='see'){seeG=n;page=0;render();$('cv').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else busy(b,async()=>{if(await share(await pngs(n)))li.classList.add('ok')})});
+$('zip').onclick=()=>busy($('zip'),async()=>{const A=names(),fs=[],put=async(c,n)=>fs.push([n,new Uint8Array(await(await blob(c,'image/jpeg',.92)).arrayBuffer())]);for(let i=0;i<A.length;i++){$('zip').textContent=`${i+1} / ${A.length} ban rahe hain…`;await put(await mk(0,A[i]),`${String(i+1).padStart(3,'0')}-${clean(A[i])||'card'}.jpg`)}if(has2())await put(await mk(1),'functions.jpg');if(await save(zipB(fs),'mehmaan-cards.zip'))say(`${A.length} card taiyaar!`)});
+$('png').onclick=()=>busy($('png'),async()=>{for(const[b,n]of await pngs(seeG))if(!await save(b,n))return;say('PNG card save ho gaya')});
+$('pdf').onclick=()=>busy($('pdf'),async()=>{if(await save(await pdf(seeG),base(seeG)+'.pdf'))say('PDF save ho gaya. Isme jagah par dabane se map khulta hai.')});
+$('send').onclick=()=>busy($('send'),async()=>share(await pngs(seeG)));
+/* ---------- start */
+{let old;try{old=JSON.parse(localStorage.getItem('ig-card')||'null')}catch(_){}const q=new URLSearchParams(location.search).get('occ')||location.hash.slice(1),known=OCC.some(o=>o[0]==q);
+ if(old&&TX[old.lang]?.[old.occ]&&!known){S.occ=old.occ;S.lang=old.lang;S.ds=old.ds;S.fns=Array.isArray(old.fns)?old.fns:[];F.forEach(k=>$(k).value=old.v?.[k]||'');Object.assign(auto,old.auto);$('gs').value=old.guests||''}
+ else{if(known){S.occ=q;S.ds=''}const n=new Date(Date.now()+60*864e5);n.setDate(n.getDate()+(7-n.getDay())%7);$('d').value=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;$('t').value=S.occ=='birthday'?'17:00':'12:30'}
+ press($('occ'),'o',S.occ);press($('lang'),'l',S.lang);pics();preset();fns();guests();render()}
+</script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<title>अर्जुन आणि श्रावणी · शुभविवाह</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="अर्जुन आणि श्रावणी यांच्या शुभविवाहाचे निमंत्रण. ढोल वाजवा आणि वरात बोलवा.">
+<meta name="theme-color" content="#0c1130">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Marathi&display=swap">
+<link rel="stylesheet" href="inv.css">
+<style>
+:root{--bg:#10143a;--ink:#fff3dc;--mut:#c9c2dc;--acc:#ffc65a;--acc2:#ff8a3d;--card:#1b2053;--line:#3a3f7c;--hf:"Baloo 2",sans-serif;--hw:800;--dev:"Tiro Devanagari Marathi",serif;color-scheme:dark}
+body{background:linear-gradient(#0c1130,#1a1548 40%,#2a1240)}
+.btn{color:#2b1204}.btn.o{color:var(--acc)}
+.rs input,.rs .yn button,.rs .chk label,.rs .gst button{background:#282d68;color:var(--ink);border-color:#4a509a}
+.rs input::placeholder{color:#aaa4cc}.rs .yn [aria-checked=true]{background:var(--acc);color:#2b1204}
+.ev .ic{background:linear-gradient(#ff9a3c,#d62f2f)}
+.pol small{color:#4a2a16}
+/* string of bulbs above every section */
+.sec::before{content:"";display:block;height:44px;margin:-30px -22px 40px;background:radial-gradient(circle at 50% 50%,#fff3c4 0 2.6px,#ffb73a 3.2px 4.2px,#ff9a2a55 5px,#0000 12px) 0 0/34px 34px repeat-x,linear-gradient(#5a4a7a,#5a4a7a) 0 13px/100% 1px no-repeat;animation:tw 2.2s ease-in-out infinite}
+@keyframes tw{50%{filter:brightness(.72)}}
+#intro{--u:min(100vw,56.25svh);position:relative;height:100svh;min-height:580px;overflow:hidden;background:#070a1c;user-select:none;-webkit-user-select:none}
+.stage{position:absolute;left:50%;top:50%;width:max(100vw,100svh*.5625);aspect-ratio:9/16;transform:translate(-50%,-50%)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage .off{transition:opacity .5s}
+canvas.fw{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
+.troupe{position:absolute;left:50%;bottom:0;width:var(--u);height:100%;transform:translateX(-50%);pointer-events:none}
+.sp{position:absolute;background-repeat:no-repeat;will-change:transform}
+.sp::before{content:"";position:absolute;left:14%;right:14%;bottom:1%;height:7%;border-radius:50%;background:radial-gradient(#000a,#0000 70%);z-index:-1}
+.gh{width:96%;aspect-ratio:1;left:4%;bottom:14%;transform:translateX(-135%)}
+.dh,.ta{width:40%;aspect-ratio:420/476}
+.dh{left:-3%;bottom:8.5%;transform:translateX(-190%)}.ta{right:9%;bottom:6.5%;transform:translateX(150%)}
+.gh i,.dh i,.ta i{position:absolute;inset:0;display:block}
+.gh i{background:url(v-ghoda.webp) 0 0/400% 100%;animation:walk .86s steps(4) infinite,bob .43s ease-in-out infinite}
+.dh i{background:url(v-dhol.webp) 0 0/200% 100%;animation:two .536s steps(2) infinite,bob .536s ease-in-out infinite}
+.ta i{background:url(v-tasha.webp) 0 0/200% 100%;animation:two .268s steps(2) infinite,bob .536s .13s ease-in-out infinite}
+@keyframes walk{to{background-position:133.333% 0}}
+@keyframes two{to{background-position:200% 0}}
+@keyframes bob{50%{translate:0 -1.6%}}
+.opened .gh{transform:none;transition:transform 5.2s cubic-bezier(.2,.5,.3,1) .3s}
+.opened .dh{transform:none;transition:transform 3s cubic-bezier(.2,.6,.3,1) 1.2s}
+.opened .ta{transform:none;transition:transform 3s cubic-bezier(.2,.6,.3,1) 2.2s}
+/* the dhol the guest plays */
+.play{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:0 20px;transition:opacity .5s,transform .7s cubic-bezier(.6,-.2,.8,.6)}
+.opened .play{opacity:0;transform:translateY(40%) scale(.7);pointer-events:none}
+.play .g{font:400 17px var(--dev);color:#ffd884}
+.play h1{font:800 clamp(38px,10.5vw,56px)/1.15 var(--hf);color:#fff3dc;text-shadow:0 3px 18px #000}
+.play button{position:relative;width:min(74vw,42svh);aspect-ratio:1;border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.play button img{width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 18px 30px #000c)}
+.play button::before{content:"";position:absolute;inset:-12%;border-radius:50%;background:radial-gradient(#ffb04055,#0000 65%);animation:pl 1.07s ease-in-out infinite}
+@keyframes pl{50%{transform:scale(1.12);opacity:.55}}
+.hit img{animation:hit .26s ease-out}@keyframes hit{25%{transform:scale(.93) rotate(-2.5deg)}60%{transform:scale(1.04) rotate(1deg)}}
+.ring{position:absolute;left:42%;top:42%;width:40%;aspect-ratio:1;margin:-20%;border:4px solid #ffd884;border-radius:50%;pointer-events:none;animation:rg .7s ease-out forwards}@keyframes rg{to{transform:scale(3.2);opacity:0}}
+.play .c{font:700 22px var(--bf);color:#ffd884;min-height:1.6em}
+.dots{display:flex;gap:12px}.dots b{width:16px;height:16px;border-radius:50%;border:2px solid #ffd884;transition:.25s}.dots b.on{background:#ffb02e;box-shadow:0 0 16px #ffb02e}
+.hero{position:absolute;z-index:4;left:0;right:0;top:0;height:38%;padding:max(26px,3.4svh) 16px 0;text-align:center;opacity:0;transition:opacity 1.2s 4.6s;pointer-events:none;background:linear-gradient(#070a1cc4 30%,#070a1c59 62%,#0000)}
+.opened .hero{opacity:1}
+.hero .t{font:400 18px var(--dev);color:#ffd884}
+.hero h2{font:800 clamp(44px,12.5vw,66px)/1.08 var(--hf);color:#fff6e2;text-shadow:0 0 26px #ff9b2e99}
+.hero h2 span{display:inline-block;font-size:.46em;color:#ffc65a;margin:0 .3em;vertical-align:.12em}
+.hero .d{font-weight:700;font-size:18px;color:#ffe3a8;margin-top:2px}
+.dn{position:absolute;z-index:4;bottom:max(12px,env(safe-area-inset-bottom));left:0;right:0;text-align:center;font-weight:700;font-size:15px;color:#ffe3a8;text-shadow:0 1px 6px #000;opacity:0;transition:opacity 1s 6s}.opened .dn{opacity:1}
+@media(min-aspect-ratio:3/4){#intro::before{content:"";position:absolute;inset:-40px;background:url(v-wada.webp) center/cover;filter:blur(34px) brightness(.4)}.stage{width:var(--u);overflow:hidden}.troupe{overflow:hidden}.hero{left:50%;right:auto;width:var(--u);transform:translateX(-50%)}.hero h2{font-size:calc(var(--u)*.125)}}
+@media(prefers-reduced-motion:reduce){.gh i,.dh i,.ta i{animation:none!important}}
+</style>
+</head>
+<body>
+<header id="intro">
+  <div class="stage" aria-hidden="true"><img src="v-wada.webp" alt=""><img class="off" src="v-andhar.webp" alt=""></div>
+  <canvas class="fw" aria-hidden="true"></canvas>
+  <div class="troupe" aria-hidden="true"><div class="sp gh"><i></i></div><div class="sp dh"><i></i></div><div class="sp ta"><i></i></div></div>
+  <div class="play"><p class="g">॥ श्री गणेशाय नमः ॥</p><h1>ढोल वाजवा,<br>वरात बोलवा!</h1><button id="tap" aria-label="ढोल वाजवा"><img src="v-bigdhol.webp" alt=""></button><p class="c" id="cnt" aria-live="polite">ढोलावर टॅप करा</p><div class="dots" aria-hidden="true"><b></b><b></b><b></b><b></b></div></div>
+  <div class="hero"><p class="t">॥ शुभविवाह ॥</p><h2>अर्जुन<span>आणि</span>श्रावणी</h2><p class="d">१९ डिसेंबर २०२७ · सातारा</p></div>
+  <p class="dn">खाली पाहा ↓</p>
+</header>
+<main id="inv"></main>
+<script src="inv.js"></script>
+<script>
+window.INV={
+ demo:true,home:'index.html',lang:'mr',
+ whatsapp:'',             // ghar walon ka number: 91 + number
+ music:'varat.mp3',
+ blessing:'॥ श्री भैरवनाथ प्रसन्न ॥',
+ invite:'ढोल-ताशांच्या गजरात, फुलांच्या वर्षावात आमच्या अर्जुनची वरात निघणार आहे. या आनंद सोहळ्यात नाचायला, हसायला आणि वधू-वरांना आशीर्वाद द्यायला सहकुटुंब, सहपरिवार नक्की या!',
+ couple:{groom:'अर्जुन',groomFull:'चि. अर्जुन',groomP:'सौ. कविता व श्री. सुरेश मोरे यांचे चिरंजीव',groomPhoto:'p-var.webp',bride:'श्रावणी',brideFull:'चि. सौ. कां. श्रावणी',brideP:'सौ. रेखा व श्री. विजय भोसले यांची कन्या',bridePhoto:'p-vadhu.webp'},
+ quote:'वाजत गाजत येतोय, तुम्हीही नाचायला या!',
+ events:[
+  {k:'mehendi',n:'मेहंदी',desc:'हातावर नक्षी, मनात गाणी.',d:'2027-12-17',t:'16:00',v:'भोसले वाडा, शाहूपुरी, सातारा'},
+  {k:'haldi',n:'हळद',desc:'हळदीचा रंग आणि भरपूर धमाल.',d:'2027-12-18',t:'10:00',v:'मोरे वाडा, करंजे, सातारा'},
+  {k:'varat',n:'वरात',desc:'ढोल-ताशा, फटाके आणि घोडीवर नवरदेव. नाचायची तयारी ठेवा!',d:'2027-12-18',t:'19:00',v:'मोरे वाडा ते राजधानी लॉन्स, सातारा',map:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('राजधानी लॉन्स, सातारा')},
+  {k:'shaadi',n:'लग्न सोहळा',desc:'अंतरपाट, मंगलाष्टका आणि सप्तपदी.',d:'2027-12-19',t:'12:20',v:'राजधानी लॉन्स, सातारा',main:true},
+  {k:'reception',n:'स्वागत समारंभ',desc:'नवदाम्पत्याला आशीर्वाद देण्यासाठी अवश्य या.',d:'2027-12-19',t:'19:00',v:'राजधानी लॉन्स, सातारा'}],
+ photos:[{src:'p-varat.webp',cap:'आमची वरात'},{src:'p-lagna.webp',cap:'आम्ही दोघे'},{src:'p-haldi.webp',cap:'हळद'},{src:'p-sakhar.webp',cap:'साखरपुडा'}],
+ family:'मोरे आणि भोसले परिवार',
+ petals:{colors:['#ffb02e','#ff7a2e','#ffe3a0'],count:8}
+};
+INVITE.mount();
+(()=>{
+const root=document.getElementById('intro'),off=root.querySelector('.off'),btn=document.getElementById('tap'),cnt=document.getElementById('cnt'),dots=[...root.querySelectorAll('.dots b')];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* fireworks */
+const cv=root.querySelector('.fw'),g=cv.getContext('2d');let W,H,D,P=[],R=[],run=0,vis=1,last=0,next=0,show=0;
+const size=()=>{D=Math.min(2,devicePixelRatio||1);W=cv.width=root.clientWidth*D;H=cv.height=root.clientHeight*D};size();addEventListener('resize',size);
+const HUE=[[255,196,84],[255,110,70],[255,236,190],[120,220,255],[255,120,190],[140,255,170]];
+const rocket=(x,y)=>{R.push({x:x??W*(.15+Math.random()*.7),y:H*.72,ty:y??H*(.08+Math.random()*.26),c:HUE[Math.random()*HUE.length|0]});if(!run){run=1;last=0;requestAnimationFrame(fr)}};
+const boom=r=>{const n=70,s=(110+Math.random()*90)*D;for(let i=0;i<n;i++){const a=i/n*6.283,v=s*(i%3?1:.55)*(.85+Math.random()*.25);P.push({x:r.x,y:r.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:i%3?r.c:HUE[2]})}};
+function fr(t){const dt=Math.min(.04,(t-(last||t))/1e3);last=t;g.clearRect(0,0,W,H);g.lineCap='round';
+ R=R.filter(r=>{const y0=r.y;r.y-=H*.95*dt;g.strokeStyle=`rgba(${r.c},.9)`;g.lineWidth=2.4*D;g.beginPath();g.moveTo(r.x,y0+H*.03);g.lineTo(r.x,r.y);g.stroke();if(r.y<=r.ty){boom(r);return 0}return 1});
+ P=P.filter(p=>{p.vx*=1-1.5*dt;p.vy=p.vy*(1-1.5*dt)+60*D*dt;const x=p.x,y=p.y;p.x+=p.vx*dt;p.y+=p.vy*dt;p.l-=dt*.75;if(p.l<=0)return 0;g.strokeStyle=`rgba(${p.c},${Math.min(1,p.l*1.4)})`;g.lineWidth=2.2*D*p.l+.5;g.beginPath();g.moveTo(x-p.vx*.045,y-p.vy*.045);g.lineTo(p.x,p.y);g.stroke();return 1});
+ if(show&&vis&&t>next){rocket();next=t+700+Math.random()*1300}
+ if(R.length||P.length||(show&&vis))requestAnimationFrame(fr);else{run=0;g.clearRect(0,0,W,H)}}
+new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&show&&!run){run=1;last=0;requestAnimationFrame(fr)}}).observe(root);
+/* dhol stroke, made in the browser */
+let ac;const thump=k=>{try{ac??=new(window.AudioContext||webkitAudioContext)();ac.resume();const t=ac.currentTime,o=ac.createOscillator(),a=ac.createGain();o.frequency.setValueAtTime(k%2?150:120,t);o.frequency.exponentialRampToValueAtTime(48,t+.16);a.gain.setValueAtTime(.95,t);a.gain.exponentialRampToValueAtTime(.001,t+.55);o.connect(a).connect(ac.destination);o.start(t);o.stop(t+.6);
+ const b=ac.createBuffer(1,ac.sampleRate*.09,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.exp(-i/d.length*7);const s=ac.createBufferSource(),f=ac.createBiquadFilter(),q=ac.createGain();s.buffer=b;f.type='bandpass';f.frequency.value=1700;q.gain.value=.5;s.connect(f).connect(q).connect(ac.destination);s.start(t)}catch(_){}};
+const SAY=['ढम्! अजून जोरात…','ढम् ढम्! दिवे लागले…','ढम् ढम् ढम्! एकदा अजून…','वरात आली रे आली!'];let n=0;
+btn.onclick=()=>{if(n>=4)return;thump(n);navigator.vibrate?.(35);btn.classList.remove('hit');void btn.offsetWidth;btn.classList.add('hit');const r=document.createElement('i');r.className='ring';btn.append(r);setTimeout(()=>r.remove(),700);
+ dots[n].classList.add('on');cnt.textContent=SAY[n];n++;off.style.opacity=[1,.74,.46,.20,0][n];if(!calm)rocket(W*[0,.25,.75,.4,.6][n],H*[0,.14,.12,.09,.16][n]);
+ if(n==4)setTimeout(()=>{INVITE.go({delay:9000,speed:105});if(!calm){show=1;rocket()}},520)};
+})();
+</script>
+</body>
+</html>
