@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://invitemahal.github.io/sitemap.xml
