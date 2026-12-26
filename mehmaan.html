@@ -56,6 +56,7 @@ const copy=async(t,b)=>{const o=b.textContent;try{await navigator.clipboard.writ
 function draw(){$('ol').hidden=!!d.value;const R=rows(),ok=!!link('a');$('s').textContent=R[0]?R[0].n:'Rohan Patil';$('c').textContent=!ok?'First paste the link to your card':R.length?R.length+(R.length==1?' link ready':' links ready'):'Links will appear here';$('all').hidden=!R.length||!ok;$('ls').replaceChildren(...(ok?R:[]).map(r=>{const l=document.createElement('li'),b=document.createElement('b'),s=document.createElement('span');b.textContent=r.n;const w=document.createElement('a');w.className='btn w s';w.target='_blank';w.rel='noopener';w.href=`https://wa.me/${r.p}?text=${encodeURIComponent(msg(r))}`;w.textContent=sent.has(r.n)?'Send again':'WhatsApp';w.onclick=()=>{sent.add(r.n);l.classList.add('d');w.textContent='Phir bhejo'};const v=document.createElement('a');v.className='btn o s';v.target='_blank';v.rel='noopener';v.href=link(r.n);v.textContent='View';const c=document.createElement('button');c.type='button';c.className='btn o s';c.textContent='Copy';c.onclick=()=>copy(link(r.n),c);if(sent.has(r.n))l.className='d';s.append(v,c,w);l.append(b,s);return l}))}
 $('all').onclick=e=>copy(rows().map(r=>r.n+': '+link(r.n)).join('\n'),e.target);for(const i of['d','u','n','t'])$(i).addEventListener('input',draw);draw();
 </script>
+<p style="text-align:center;padding:0 18px 28px;font-size:16px"><a href="policies.html" style="color:#ffd57a">Terms, privacy and refunds</a></p>
 <script src="raksha.js"></script>
 </body>
 </html>
