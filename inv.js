@@ -143,7 +143,6 @@ function mount(){
  <div class="lb" id="lb" role="dialog" aria-label="Photo"><img alt=""><button aria-label="${T.shut}">×</button></div>
  <div class="ctl hide" id="ctl">
   <button id="b-mu" aria-pressed="true" aria-label="${T.music}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button>
-  ${C.demo?`<button id="b-ch" aria-label="Change music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h11M4 11h11M4 16h6"/><path d="M16 19V9l4-1"/><circle cx="14.2" cy="19" r="2"/></svg></button>`:''}
   <button id="b-as" aria-pressed="false" aria-label="${T.scroll}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg></button>
  </div>`;
  if(C.demo){const d=document.createElement('p');d.className='demo';d.textContent=T.dig?'नमुना · InviteMahal':window.INV.lang=='hi'?'नमूना · InviteMahal':'Demo · InviteMahal';document.body.append(d)}
@@ -168,18 +167,12 @@ function mount(){
  scratch();petals();naam();rasm();tarikh();
  // music
  const qm=C.demo&&new URLSearchParams(location.search).get('m');if(qm&&/^[a-z-]{2,12}$/.test(qm))C.music=qm+'.mp3';
- if($('#b-ch'))$('#b-ch').onclick=()=>gaane();
  if(C.music){AUD=new Audio(C.music);AUD.loop=true;AUD.volume=.7;AUD.preload='auto'}
  $('#b-mu').onclick=()=>{if(!AUD)return;const on=AUD.paused;on?AUD.play().catch(()=>{}):AUD.pause();$('#b-mu').setAttribute('aria-pressed',on)};
  $('#b-as').onclick=()=>{auto?stop():start(true)};
  for(const ev of['pointerdown','wheel','touchstart','keydown'])addEventListener(ev,e=>{if(e.target.closest&&e.target.closest('.ctl'))return;if(auto){pause()}},{passive:true});
 }
-/* demo mein music badalne ki list */
-function gaane(){pause();const C=window.INV,go=()=>{let b=$('#gn');if(b){b.remove();return}b=document.createElement('div');b.id='gn';const cur=()=>(C.music||'').replace('.mp3','');
-  b.innerHTML=`<div class="gb" role="dialog" aria-label="Choose music"><h3>Choose your music<button class="gx" aria-label="${T.shut}">×</button></h3><ul>${window.MUSIC.map(m=>`<li><button data-m="${m[0]}" aria-pressed="${m[0]==cur()}"><b>${m[1]}</b><span>${m[2]}</span></button></li>`).join('')}</ul><p>Have your own song? Tell us on WhatsApp.</p><a class="go">Order with this music</a></div>`;document.body.append(b);
-  const lk=()=>b.querySelector('.go').href=`${C.home||'index.html'}?design=${encodeURIComponent(location.pathname.split('/').pop())}&music=${cur()}#order`;lk();b.querySelector('[aria-pressed=true]')?.scrollIntoView({block:'center'});
-  b.onclick=e=>{if(e.target==b||e.target.closest('.gx'))return b.remove();const x=e.target.closest('[data-m]');if(!x)return;C.music=x.dataset.m+'.mp3';b.querySelectorAll('[data-m]').forEach(y=>y.setAttribute('aria-pressed',y==x));const v=AUD?AUD.volume:.7;AUD&&AUD.pause();AUD=new Audio(C.music);AUD.loop=true;AUD.volume=v;AUD.play().catch(()=>{});$('#b-mu').setAttribute('aria-pressed',true);lk()}};
- if(window.MUSIC)return go();const k=document.createElement('script');k.src='gaane.js';k.onload=go;document.head.append(k)}
+
 function loop(t){if(!auto)return;const dt=Math.min(.05,(t-(last||t))/1e3);last=t;acc+=SPEED*dt;const s=acc|0;if(s){acc-=s;scrollBy(0,s)}
  if(innerHeight+scrollY>=document.documentElement.scrollHeight-2){stop();return}raf=requestAnimationFrame(loop)}
 function start(user){if(matchMedia('(prefers-reduced-motion: reduce)').matches&&!user)return;auto=true;last=0;$('#b-as').setAttribute('aria-pressed','true');cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}
