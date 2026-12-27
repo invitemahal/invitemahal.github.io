@@ -318,7 +318,7 @@ form .btn{grid-column:1/-1}form small{grid-column:1/-1;color:var(--mut);font-siz
     <label>Date of the function<input id="o-date" type="date"></label>
     <label>Language<select id="o-lang"></select></label>
     <label class="w">City<input id="o-city" autocomplete="address-level2"></label>
-    
+    <label>Background music<select id="o-mus"></select></label>
     <label>Reference link (optional)<input id="o-ref" type="url" inputmode="url" placeholder="A design you like"></label>
     <label class="w"><span id="nl">Anything else? (colours, theme, special wishes)</span><textarea id="o-note"></textarea></label>
     <div class="w" id="up"><b>Your photos, song and reference <small>(optional)</small></b>
@@ -444,6 +444,7 @@ html{scroll-padding-top:104px!important}.hx{top:max(124px,14.5svh)}header .in{mi
  addEventListener('DOMContentLoaded',()=>document.querySelectorAll('#oc a,.card .pic,.big,.plan,#ft li').forEach(e=>io.observe(e)));
 })();
 </script>
+<script src="gaane.js"></script>
 <script>
 {
 /* ======== YAHAN BADLO ======== */
@@ -642,21 +643,23 @@ $('o-plan').value='all';$('o-des').value='';
 $('numtxt').textContent=WHATSAPP?'WhatsApp: +'+WHATSAPP.replace(/^91/,'91 '):'';
 const wa=t=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
 const msg=()=>{const v=i=>$(i).value.trim(),pl=P[$('o-plan').value],de=DESIGNS.find(d=>d.id==$('o-des').value),d=v('o-date');let ds='';if(d){const[y,m,dd]=d.split('-').map(Number);ds=new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'long',year:'numeric'}).format(new Date(y,m-1,dd))}
- return[`Hello ${BRAND}!`,'I want an invitation made.',`Occasion: ${v('o-occ')}`,`Design: ${de?de.n:$('o-des').value=='naya'?'Not in the list, please make it for me':'Not sure yet'}`,`Plan: ${pl?pl.n+' ('+rs(pl.p)+')':'Not sure yet'}`,ds&&`Date: ${ds}`,`Language: ${v('o-lang')}`,v('o-ref')&&`Reference: ${v('o-ref')}`,v('o-city')&&`City: ${v('o-city')}`,window.FILES&&FILES()&&`I am sending: ${FILES()}`,v('o-note')&&`${$('o-des').value=='naya'?'My idea':'Note'}: ${v('o-note')}`,v('o-name')&&`Name: ${v('o-name')}`].filter(Boolean).join('\n')};
+ return[`Hello ${BRAND}!`,'I want an invitation made.',`Occasion: ${v('o-occ')}`,`Design: ${de?de.n:$('o-des').value=='naya'?'Not in the list, please make it for me':'Not sure yet'}`,`Plan: ${pl?pl.n+' ('+rs(pl.p)+')':'Not sure yet'}`,ds&&`Date: ${ds}`,`Language: ${v('o-lang')}`,`Music: ${v('o-mus')}`,v('o-ref')&&`Reference: ${v('o-ref')}`,v('o-city')&&`City: ${v('o-city')}`,window.FILES&&FILES()&&`I am sending: ${FILES()}`,v('o-note')&&`${$('o-des').value=='naya'?'My idea':'Note'}: ${v('o-note')}`,v('o-name')&&`Name: ${v('o-name')}`].filter(Boolean).join('\n')};
 const upd=()=>$('o-send').href=wa(msg());
 $('f').addEventListener('input',upd);$('f').addEventListener('change',upd);$('f').addEventListener('submit',e=>e.preventDefault());upd();
 document.querySelectorAll('a.wa').forEach(a=>{if(!a.closest('#end')){a.href=wa(`Hello ${BRAND}! I want to know more about your invitations.`);a.target='_blank';a.rel='noopener'}});
 const setSel=(id,val)=>{const s=$(id);if([...s.options].some(o=>o.value==val||o.text==val))s.value=val};
-(()=>{const r=()=>{$('rs').href=wa(['Hello '+BRAND+'!','I have a reference and want my own invitation in that style.',$('rl').value.trim()&&'Reference: '+$('rl').value.trim(),'I am sending the photo or video here.'].filter(Boolean).join('\n'));$('o-ref').value=$('rl').value;upd()};$('rl').oninput=r;r();
-const q=new URLSearchParams(location.search),d=DESIGNS.find(x=>x.demo&&x.demo==q.get('design'));if(d){setSel('o-des',d.id);setSel('o-plan',d.plan);setSel('o-lang',d.lang||'Hindi + English')}upd()})();
+(()=>{const M=window.MUSIC||[];
+$('o-mus').innerHTML='<option>The one in the demo</option>'+M.map(m=>`<option value="${esc(m[1])}">${esc(m[1])} (${m[2]})</option>`).join('')+'<option>My own song (I will send it)</option>';
+const r=()=>{$('rs').href=wa(['Hello '+BRAND+'!','I have a reference and want my own invitation in that style.',$('rl').value.trim()&&'Reference: '+$('rl').value.trim(),'I am sending the photo or video here.'].filter(Boolean).join('\n'));$('o-ref').value=$('rl').value;upd()};$('rl').oninput=r;r();
+const q=new URLSearchParams(location.search),d=DESIGNS.find(x=>x.demo&&x.demo==q.get('design')),m=M.find(x=>x[0]==q.get('music'));if(m)$('o-mus').value=m[1];if(d){setSel('o-des',d.id);setSel('o-plan',d.plan);setSel('o-lang',d.lang||'Hindi + English')}upd()})();
 /* client ki files: photo, gaana, reference. Kahin store nahi hoti, seedha WhatsApp par jaati hain */
 (()=>{const F={ph:[],mu:[],re:[]},NM={ph:'Photo',mu:'Song',re:'Reference'},all=()=>[...F.ph,...F.mu,...F.re],mb=n=>(n/1048576).toFixed(1)+' MB',note=t=>{$('un').textContent=t;$('un').hidden=!t};let au;
 window.FILES=()=>{const o=[];if(F.ph.length)o.push(F.ph.length+(F.ph.length>1?' photos':' photo'));if(F.mu.length)o.push('my song ('+F.mu[0].name+')');if(F.re.length)o.push(F.re.length+(F.re.length>1?' references':' reference'));return o.join(', ')};
 const can=()=>{try{return!!(navigator.canShare&&navigator.canShare({files:all()}))}catch(e){return false}};
-const draw=()=>{$('ul').innerHTML='';for(const k in F)F[k].forEach((f,i)=>{const d=document.createElement('div');d.className='f';if(f.type.startsWith('image/')){const m=new Image;m.alt='';m.src=URL.createObjectURL(f);m.onload=()=>URL.revokeObjectURL(m.src);d.append(m)}else{const s=document.createElement('span');s.textContent=f.name.slice(0,26);d.append(s)}const t=document.createElement('i');t.textContent=NM[k];const x=document.createElement('button');x.type='button';x.textContent='×';x.setAttribute('aria-label','Remove '+f.name);x.onclick=()=>{F[k].splice(i,1);draw()};d.append(t,x);$('ul').append(d)});
+const draw=()=>{$('ul').innerHTML='';for(const k in F)F[k].forEach((f,i)=>{const d=document.createElement('div');d.className='f';if(f.type.startsWith('image/')){const m=new Image;m.alt='';m.src=URL.createObjectURL(f);m.onload=()=>URL.revokeObjectURL(m.src);d.append(m)}else{const s=document.createElement('span');s.textContent=f.name.slice(0,26);d.append(s)}const t=document.createElement('i');t.textContent=NM[k];const x=document.createElement('button');x.type='button';x.textContent='×';x.setAttribute('aria-label','Remove '+f.name);x.onclick=()=>{F[k].splice(i,1);if(k=='mu')$('o-mus').value='The one in the demo';draw()};d.append(t,x);$('ul').append(d)});
  if(au)URL.revokeObjectURL(au),au='';$('ua').hidden=!F.mu.length;if(F.mu.length)$('ua').src=au=URL.createObjectURL(F.mu[0]);else{$('ua').pause();$('ua').removeAttribute('src')}
  const n=all().length;$('u-go').hidden=!n;$('uh').hidden=!n;$('s1').textContent=n&&can()?'1. Send order on WhatsApp':'Send on WhatsApp';if(n)$('uh').textContent=can()?'First send the order. Then come back here, press "Send my files", choose WhatsApp and pick the InviteMahal chat at the top.':'First send the order. When the InviteMahal chat opens, attach these files there.';if(!can())$('u-go').hidden=true;upd()};
-const add=(k,l,max)=>{note('');for(const f of l){if(f.size>(k=='mu'?16:60)*1048576){note(f.name+' is '+mb(f.size)+'. Please choose a file under '+(k=='mu'?16:60)+' MB.');continue}if(k=='mu')F.mu=[f];else if(F[k].length<max){if(!F[k].some(g=>g.name==f.name&&g.size==f.size))F[k].push(f)}else note('You can add up to '+max+' here. Send the rest in the chat.')}if(k=='re'&&F.re.length&&$('o-plan').value=='all'&&!$('o-des').value)$('o-plan').value='custom';draw()};
+const add=(k,l,max)=>{note('');for(const f of l){if(f.size>(k=='mu'?16:60)*1048576){note(f.name+' is '+mb(f.size)+'. Please choose a file under '+(k=='mu'?16:60)+' MB.');continue}if(k=='mu')F.mu=[f];else if(F[k].length<max){if(!F[k].some(g=>g.name==f.name&&g.size==f.size))F[k].push(f)}else note('You can add up to '+max+' here. Send the rest in the chat.')}if(k=='mu'&&F.mu.length)$('o-mus').value='My own song (I will send it)';if(k=='re'&&F.re.length&&$('o-plan').value=='all'&&!$('o-des').value)$('o-plan').value='custom';draw()};
 for(const[k,m]of[['ph',10],['mu',1],['re',5]])$('u-'+k).onchange=e=>{add(k,[...e.target.files],m);e.target.value=''};
 $('u-go').onclick=async()=>{try{await navigator.share({files:all(),text:'InviteMahal order files'})}catch(e){if(e.name!='AbortError')$('uh').textContent='Your phone could not share these files. Please attach them in the InviteMahal WhatsApp chat.'}};
 const naya=()=>{const n=$('o-des').value=='naya';$('nl').textContent=n?'Describe the design you want':'Anything else? (colours, theme, special wishes)'},idea=()=>{$('o-des').value='naya';$('o-plan').value='custom';const t=$('it').value.trim();if(t)$('o-note').value=t;naya();upd()};$('o-des').addEventListener('change',()=>{if($('o-des').value=='naya')$('o-plan').value='custom';naya();upd()});document.addEventListener('click',e=>{if(e.target.closest('[data-des],[data-plan]'))setTimeout(naya)});$('ig').onclick=()=>{idea();$('order').scrollIntoView({behavior:'smooth'})};$('ir').onclick=()=>{idea();jump('re')};const jump=k=>{$('up').scrollIntoView({behavior:'smooth',block:'center'});$('u-'+k).click()};$('rf').onclick=()=>{$('o-plan').value='custom';jump('re')};draw()})();
