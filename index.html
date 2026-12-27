@@ -381,7 +381,7 @@ form{background:#0a1a2ed9;border-color:#f0c1694d}input,select,textarea{backgroun
 @media(max-width:700px){
  body{font-size:17px}.band{padding-block:46px}.head{margin-bottom:22px;gap:10px}h2{font-size:31px}
  #occ2,#lang{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding:2px 18px 6px}#occ2>*,#lang>*{flex:none}
- #how ol{gap:12px}#custom .pic{aspect-ratio:16/11}footer{padding-block:40px 96px}footer .in>div:nth-child(3){display:none}
+ #how ol{gap:12px}#custom .pic{aspect-ratio:16/11}footer{padding-block:40px 96px}
  .hx .btn.o,header.on,#ft li{backdrop-filter:none}#top .hx h1 em,.logo em,.wide h3,.btn.g{animation:none!important;background-position:62% 0}.lit::after{display:none}
  .hx .go{flex-wrap:nowrap}.hx .btn{flex:1 1 0;padding:10px 12px}
  .fab{width:56px;height:56px;right:14px}
@@ -404,8 +404,8 @@ html{scroll-padding-top:104px!important}.hx{top:max(124px,14.5svh)}header .in{mi
 </style>
 <footer><div class="in">
   <div><a class="logo" href="#top"><img src="w-logo.svg" alt="" width="42" height="42"><span>Invite<em>Mahal</em></span></a><p style="margin-top:12px;max-width:24em">3D animated invitation websites, from weddings to birthdays, ready for WhatsApp.</p></div>
-  <div><h3>Occasions</h3><ul id="f-occ"></ul></div>
-  <div><h3>Language</h3><ul id="f-lang"></ul></div>
+  <div><h3>Weddings</h3><ul><li><a href="wedding-invitation.html">Wedding Invitation</a></li><li><a href="hindu-wedding-invitation.html">Hindu Wedding</a></li><li><a href="nikah-invitation.html">Nikah Invitation</a></li><li><a href="buddhist-wedding-invitation.html">Buddhist Wedding</a></li><li><a href="sikh-wedding-invitation.html">Sikh Wedding</a></li><li><a href="christian-wedding-invitation.html">Christian Wedding</a></li><li><a href="marathi-wedding-invitation.html">Marathi Lagna Patrika</a></li></ul></div>
+  <div><h3>Occasions</h3><ul><li><a href="engagement-invitation.html">Engagement Invitation</a></li><li><a href="birthday-invitation.html">Birthday Invitation</a></li><li><a href="mehndi-haldi-sangeet-invitation.html">Mehndi, Haldi, Sangeet</a></li><li><a href="festival-invitation.html">Festival and Party</a></li><li><a href="card.html">Wedding Card Maker</a></li><li><a href="biodata.html">Marriage Biodata</a></li></ul></div>
   <div><h3>Help</h3><ul><li><a href="card.html">Make a card yourself</a></li><li><a href="biodata.html">Marriage biodata</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">Questions and answers</a></li><li><a class="wa" href="#order">24/7 WhatsApp support</a></li><li><a href="tel:+919967860091">Call +91 99678 60091</a></li></ul></div>
   <p class="lg"><a href="policies.html#terms">Terms and conditions</a><a href="policies.html#privacy">Privacy policy</a><a href="policies.html#refunds">Refunds and cancellation</a><a href="policies.html#delivery">Delivery</a><a href="policies.html#contact">Complaints</a></p>
   <p class="cp" id="cp"></p>
@@ -618,7 +618,7 @@ const QA=[
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const rs=n=>'₹'+n.toLocaleString('en-IN'),P=Object.fromEntries(PLANS.map(p=>[p.id,p]));
 const mini={hv:'<div class="mc hv"><i class="fr"></i><i class="gd"></i><span class="k">शुभ विवाह</span><b>Rohan</b><em>weds</em><b>Ananya</b></div>',bd:'<div class="mc bd"><i class="fr"></i><span class="k">Happy</span><span class="big">1st</span><b>Aarav</b><span class="bl"><i></i><i></i><i></i></span></div>',gh:'<div class="mc gh"><i class="fr"></i><i class="roof"></i><span class="k" style="margin-top:30%">गृह प्रवेश</span><b>Sharma Parivaar</b></div>'};
-$('oc').innerHTML=OCC.map(([n,d,img,p])=>`<li><a href="#designs"><img src="${img}" alt="" loading="lazy" style="--p:${p}"><span class="ar">→</span><h3>${esc(n)}</h3><p>${esc(d)}</p></a></li>`).join('');
+const PG={"Wedding": "wedding-invitation", "Engagement": "engagement-invitation", "Birthday": "birthday-invitation", "Housewarming": "festival-invitation", "Office event": "festival-invitation", "Proposal": "engagement-invitation"};$('oc').innerHTML=OCC.map(([n,d,img,p])=>`<li><a href="${PG[n]}.html"><img src="${img}" alt="" loading="lazy" style="--p:${p}"><span class="ar">→</span><h3>${esc(n)}</h3><p>${esc(d)}</p></a></li>`).join('');
 $('occ2').innerHTML=OCC2.map(o=>`<a class="chip" href="#order" data-occ="${esc(o)}">${esc(o)}</a>`).join('');
 $('lang').innerHTML=LANG.map(l=>`<a class="chip" href="#order" data-lang="${esc(l)}">${esc(l)}</a>`).join('');
 const FAITH=(()=>{const m={Muslim:'f27 f29 f30 f33 f17 f19 f31 f51 f54 f07 mpa dmh nwl nec3 xmu darwaza dei xks',Buddhist:'f08 f41 f43 f05 f25 f23 f40 f04 nbo xbd',Sikh:'f20 f66 f21 f69 mcu njg nec4 xpb',Christian:'f42 f37 f12 f59 f48 f06 f13 f24 dbk ngn xcr nec0',Jain:'f26 f38 njn',Parsi:'npr','Any faith':'mjr mka msz nec6 nec7 nec8 nec9 dgx xbd1 xfw xof nnyr xdk vck vch vbp vnw vrn vtr van nfm nmd nbc npt dud dag ringbox jodi mpk mmn'},o={};for(const k in m)m[k].split(' ').forEach(i=>o[i]=k);o.mmn='Hindu';return d=>o[d.id]||'Hindu'})(),
@@ -632,8 +632,6 @@ $('df').innerHTML=dgs.map(f=>`<button type="button" class="chip" data-f="${f}">$
 $('dn').onclick=e=>{const v=e.target.dataset.s;if(v)$('dg').scrollBy({left:v*$('dg').clientWidth*.7,behavior:'smooth'})};
 $('ft').innerHTML=FEAT.map(([h,p,d])=>`<li><svg viewBox="0 0 42 42" fill="none" stroke="#e0a83c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d.split('|').map(x=>`<path d="${x}"/>`).join('')}</svg><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('');
 $('qa').innerHTML=QA.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
-$('f-occ').innerHTML=OCC.map(o=>`<li><a href="#designs">${esc(o[0])}</a></li>`).join('');
-$('f-lang').innerHTML=LANG.slice(0,6).map(l=>`<li><a href="#order" data-lang="${esc(l)}">${esc(l)}</a></li>`).join('');
 $('cp').textContent=`© ${new Date().getFullYear()} ${BRAND} · Royal invitations, for everyone`;
 const allOcc=[...OCC.map(o=>o[0]),...OCC2];
 $('o-occ').innerHTML=allOcc.map(o=>`<option>${esc(o)}</option>`).join('');
@@ -669,6 +667,6 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-plan],[dat
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
-<script src="raksha.js"></script>
+<script src="raksha.js"></script><script src="ga.js" defer></script>
 </body>
 </html>

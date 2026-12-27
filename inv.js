@@ -146,6 +146,7 @@ function mount(){
   ${C.demo?`<button id="b-ch" aria-label="Change music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h11M4 11h11M4 16h6"/><path d="M16 19V9l4-1"/><circle cx="14.2" cy="19" r="2"/></svg></button>`:''}
   <button id="b-as" aria-pressed="false" aria-label="${T.scroll}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M6 14l6 6 6-6"/></svg></button>
  </div>`;
+ if(C.demo){const k=document.createElement('script');k.src='ga.js';document.head.append(k)}
  if(C.demo){const d=document.createElement('p');d.className='demo';d.textContent=T.dig?'नमुना · InviteMahal':window.INV.lang=='hi'?'नमूना · InviteMahal':'Demo · InviteMahal';document.body.append(d)}
  // countdown
  const tick=()=>{let s=Math.max(0,(M-Date.now())/1e3|0);$('#cd-d').textContent=N(s/86400|0);$('#cd-h').textContent=N((s%86400)/3600|0);$('#cd-m').textContent=N((s%3600)/60|0);$('#cd-s').textContent=N(s%60)};tick();setInterval(tick,1000);

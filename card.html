@@ -259,5 +259,5 @@ $('send').onclick=()=>TAALA.ask()&&busy($('send'),async()=>share(await pngs(seeG
   lines:()=>{const v=vals(),G=names(),o=S.occ;return['I want this card (₹249).','',`Occasion: ${OCC.find(x=>x[0]==o)[1]}`,`Design: ${DD().n}`,`Language: ${LG.find(x=>x[0]==S.lang)[1]}`,...['n1','n2','p1','p2'].map((k,i)=>v[k]&&LAB[o][i]&&`${LAB[o][i].replace(' (optional)','')}: ${v[k]}`),v.d&&`Date: ${v.d.split('-').reverse().join('/')}${v.t?' '+v.t:''}`,v.v&&`Venue: ${v.v}`,v.ti&&`Title: ${v.ti}`,v.b&&`Top line: ${v.b}`,v.i&&`Invitation line: ${v.i}`,v.ph&&`RSVP phone: ${v.ph}`,S.fns.some(f=>f.n)&&'\n*Functions*',...S.fns.filter(f=>f.n).map(f=>[f.n,f.d&&f.d.split('-').reverse().join('/'),f.t,f.v].filter(Boolean).join(', ')),G.length&&`\nGuests: ${G.length} names (in the link)`,photo&&'I will send the photo in this chat.']}});render()}
 </script>
 <script src="raksha.js"></script>
-</body>
+<script src="ga.js" defer></script></body>
 </html>
