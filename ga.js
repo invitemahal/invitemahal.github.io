@@ -7,6 +7,7 @@ g('js',new Date());g('config',ID,{page_location:u,page_referrer:rf,allow_google_
 const go=()=>{const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.append(s)};
 document.readyState=='complete'?setTimeout(go,1200):addEventListener('load',()=>setTimeout(go,1200));
 addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(!a)return;const h=a.href,pg=location.pathname.split('/').pop()||'home';
+if(/^https:\/\/www\.instagram\.com/.test(h))g('event','instagram',{from_page:pg});
 if(/^https:\/\/(wa\.me|api\.whatsapp\.com)/.test(h)){const d=document.getElementById('o-des');g('event',a.id=='o-send'?'whatsapp_order':'whatsapp_chat',{from_page:pg,design:a.id=='o-send'&&d?(d.selectedOptions[0]?.text||''):''})}
 else if(h.startsWith('tel:'))g('event','call_click',{from_page:pg});
 else if(a.dataset.des)g('event','make_mine',{design:a.dataset.des,from_page:pg})},true)})();
