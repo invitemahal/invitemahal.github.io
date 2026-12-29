@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://invitemahal.github.io/sitemap.xml
+Sitemap: https://invitemahal.github.io/sitemap-pages.xml
