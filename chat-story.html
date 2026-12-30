@@ -19,6 +19,7 @@
 <body>
 <section id="st" class="w"><div class="col"><div class="ph"><i><img src="w-logo.svg" alt=""></i><span><b>Shaadi Committee</b><small id="on">Mummy, Papa, Bua ji, Chachu, +43</small></span></div><div id="ms" aria-live="polite"></div><div class="bx"><p id="hp">Group mein kuch pak raha hai...</p><button class="vb" id="go">Chat kholo</button></div></div></section>
 <script src="inv.js"></script><script src="x.js"></script><script src="mahal.js"></script>
+<script src="andar.js"></script><script src="andar1.js"></script>
 <script>
 /* Yahan se naam, tareekh, jagah aur WhatsApp number badlo */
 window.INV={wide:'w-ch',demo:true,
@@ -83,6 +84,8 @@ window.SHOW={stage:"#st",
  done:"Sabne dekh liya! Aur?",
  fx:"rose"}};
 MAHAL.start();
+/* ANDAR */SHOW.an={"k":"gappa","group":"Yash Tanvi ki Shaadi","who":"Bua ji, Mummy, Chacha aur aap","chat":[["Mummy","47 log, 2,300 message aur 11 bahas ke baad tareekh pakki ho gayi!"],["Chacha","Main left karne hi wala tha."],["Mummy","Ab koi left nahi karega."],["Bua ji","Maine playlist bana li hai."],["Mummy",{"ev":0}],["Yash","Bua ji, please, sirf naye gaane."],["Bua ji",{"voice":"Purane hi bajenge, beta."}],["Mummy",{"ev":1}],["Tanvi","Practice wali video yahan mat daalna!"],["Mummy",{"ev":2}],["Dadi","Sab aana. Screenshot nahi, khud."]],"ask":[["Kab hai?","when","Mummy"],["Kahan aana hai?","where","Mummy"],["Hum aa rahe hain!","rsvp","Mummy"]],"css":".an-gappa{background:linear-gradient(#0a2a3aee,#061a26f7)}.gp-h,.gp-q{background:#0d4258}.gp-m>div{background:#14506a}.gp-m>.me{background:#0f7a78}"};
+ANDAR.start();/* . */
 (()=>{const $=(s,r=document)=>r.querySelector(s),st=$('#st'),wait=t=>new Promise(r=>setTimeout(r,t)),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,A=n=>{const a=new Audio(n);a.preload='auto';a.volume=.6;return a},play=a=>{a.currentTime=0;a.play().catch(()=>{})};
 const D=INVITE.when(INV.events.find(e=>e.main));const im=(XI['ch-1']||{}).f||'x-ch-1.webp',M=[['Bua ji','Suna hai Yash ke liye ladki dekh li?','#c2410c'],['Mummy','Dekh li nahi, usne khud dhoondh li','#b0186a'],['Papa','Mujhe sabse aakhir mein bataya jaata hai is ghar mein','#0f6b5c'],['Chachu','Party kab hai? Baaki baatein baad mein','#8a4b08'],['me','Mummy!!! Abhi toh bola tha kisi ko mat batana'],['Mummy',`<img src="${im}" alt="Poora parivaar phone dekh raha hai">Itni si toh baat batayi hai`,'#b0186a'],['Dadi','<span class="vn"><span></span><svg viewBox="0 0 130 30" stroke="#d1467a" stroke-width="4" stroke-linecap="round"><path d="M4 12v6M13 7v16M22 10v10M31 4v22M40 9v12M49 12v6M58 5v20M67 8v14M76 11v8M85 3v24M94 8v14M103 11v8M112 6v18M121 12v6"/></svg></span>Voice message: "Pehle ladki ki photo bhejo"','#5a3fd6'],['poll'],['Tanvi','Namaste sabko! Main Tanvi','#d1467a'],['sys','Tanvi ko group mein add kiya gaya'],['Bua ji','Are wah! Swagat hai beta','#c2410c'],['Papa',`Pakka ho gaya: <b style="font-size:22px;line-height:1.25">${D[0]}</b>Sab chhutti le lo`,'#0f6b5c'],['sys','Papa ne message pin kiya']];
 const ms=$('#ms'),pop=A('kh-pop.mp3');let fast=0,done=0;const add=(h,c)=>{const d=document.createElement('div');d.className=c;d.innerHTML=h;ms.append(d);return d};const nap=async t=>{for(let i=0;i<t&&!fast;i+=60)await wait(60);fast=0};
