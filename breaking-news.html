@@ -21,6 +21,7 @@
 <body>
 <section id="st" class="w"><div id="tv"><svg id="gl" viewBox="0 0 400 400" fill="none" stroke="#9cc4ff" stroke-width="1.6"><circle cx="200" cy="200" r="190"/><ellipse cx="200" cy="200" rx="60" ry="190"/><ellipse cx="200" cy="200" rx="125" ry="190"/><path d="M10 200h380M200 10v380M36 105h328M36 295h328"/></svg></div><div class="col"><div class="tb"><span class="lg"><img src="w-logo.svg" alt="">Khabar Mahal</span><span class="ck" id="ck"></span><span class="lv">LIVE</span></div><div class="vis"><img class="on" data-i="nw-1" alt="Reporter shaadi ke ghar ke bahar"><img data-i="nw-s" alt=""><img data-i="nw-m" alt=""><b id="loc">Delhi</b><i id="rep">Khabar Mahal, mauke se</i></div><div class="l3"><span class="bk">BREAKING NEWS</span><div class="hl" id="hl"><span></span></div></div><div class="tk"><div>Mausi ji ne naye kapde silwaye<em>◆</em>Halwai ne gulab jamun ki maatra double ki<em>◆</em>Joota chori par saaliyon ki aapaat baithak<em>◆</em>DJ ko raat 10 baje ka notice<em>◆</em>Phoopha ji abhi tak naaraz nahi hue<em>◆</em></div></div><button id="nx" class="vs">Poori khabar neeche ↓</button></div><div id="off"><canvas></canvas><p>Sabse badi khabar<br>aane wali hai...</p><button class="vb" id="on">TV chalu karo</button></div></section>
 <script src="inv.js"></script><script src="x.js"></script><script src="mahal.js"></script>
+<script src="andar.js"></script><script src="andar1.js"></script>
 <script>
 /* Yahan se naam, tareekh, jagah aur WhatsApp number badlo */
 window.INV={wide:'w-nw',demo:true,
@@ -88,6 +89,8 @@ window.SHOW={stage:"#st",
  done:"Janta ne badhai di! Phir se?",
  fx:"petal"}};
 MAHAL.start();
+/* ANDAR */SHOW.an={"k":"akhbaar","name":"Khabar Mahal","ed":"Shaadi Visheshank","head":"Is baar shaadi pakki hai, sutron ne ki pushti","cap":"Kabir aur Naina, mauke se tasveer.","story":["Hamare samvaddata ke mutabik, dono pehli mulaqat mein hi sharma gaye the.","Phoopha ji ka dance bina kisi break ke dikhaya jayega."],"ads":"Aage ki khabrein","weather":["Mausam","Halki phulki hansi, shaam tak aansu aur mithai ke aasaar."]};
+ANDAR.start();/* . */
 (()=>{const $=(s,r=document)=>r.querySelector(s),st=$('#st'),wait=t=>new Promise(r=>setTimeout(r,t)),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,A=n=>{const a=new Audio(n);a.preload='auto';a.volume=.6;return a},play=a=>{a.currentTime=0;a.play().catch(()=>{})};
 const D=INVITE.when(INV.events.find(e=>e.main));const X=window.XI||{};document.querySelectorAll('.vis img').forEach(i=>i.src=(X[i.dataset.i]||{}).f||`x-${i.dataset.i}.webp`);
 const H=[['Kabir aur Naina ne kar di "haan"!',0,'Delhi','Khabar Mahal, mauke se'],['Dono parivaron mein mithai baantne ki hod',0,'Mehra House','Laddoo ke daam badhe'],[`Sutron ka daava: ${D[0]} ko phere`,2,'Mandap','Pushti ho gayi'],['Mausi ji ka bada bayaan: "Mujhe toh pehle se pata tha"',1,'Exclusive','Mausi ji, sutra'],['Janta se apeel: aap sabko aana hai!',0,'Aapke naam','Khabar Mahal']];

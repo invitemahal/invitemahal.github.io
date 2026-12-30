@@ -15,6 +15,7 @@
 <script src="inv.js"></script>
 <script src="x.js"></script>
 <script src="mahal.js"></script>
+<script src="andar.js"></script><script src="andar2.js"></script>
 <script>
 /* Yahan se naam, tareekh, jagah aur WhatsApp number badlo */
 window.INV={wide:'w-fw',demo:true,
@@ -101,6 +102,8 @@ window.SHOW={open:"lock",
  n:90}};
 const go=t=>window.open(INVITE.wa(t),'_blank','noopener');SHOW.ready=()=>{document.querySelectorAll('.mood button').forEach(b=>b.onclick=()=>document.querySelectorAll('.mood button').forEach(x=>x.setAttribute('aria-pressed',x==b)));document.getElementById('sl-s').onclick=e=>{const v=i=>document.getElementById(i).value.trim();INVITE.burst(e.target);go(`Slam Book\nNaam: ${v('sl-n')||'-'}\nTera naam: ${v('sl-k')||'-'}\nYaad: ${v('sl-d')||'-'}\nMood: ${document.querySelector('.mood [aria-pressed=true]').textContent}`)}};
 MAHAL.start();
+/* ANDAR */SHOW.an={"k":"thaal","img":"an-school.webp","sp":[[31.47,18.9,13.12],[69.49,31.46,13.12],[36.76,50.0,13.12],[68.82,67.72,13.12],[32.99,81.92,13.19]],"hint":"Gole ko chhuiye, baat khulegi"};
+ANDAR.start();/* . */
 </script>
 <script src="raksha.js" defer></script>
 </body>
