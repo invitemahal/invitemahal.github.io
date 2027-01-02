@@ -83,9 +83,9 @@ const setT=()=>{T=Object.assign({},LANGS[window.INV.lang]||LANGS.mr,window.INV.T
 /* mehmaan ka naam: link ke aakhir mein #m=Naam. Naam server par nahi jaata, sirf phone par dikhta hai */
 const guest=(()=>{try{return decodeURIComponent((/[#&]m=([^&]*)/.exec(location.hash)||[])[1]||'').replace(/\+/g,' ').trim().slice(0,60)}catch(e){return''}})();
 function naam(){if(!guest)return;const L={mr:['सप्रेम निमंत्रण','खास तुमच्यासाठी एक निमंत्रण आले आहे'],hi:['सादर निमंत्रण','ख़ास आपके नाम एक बुलावा आया है'],en:['Specially for you','An invitation has arrived in your name'],hl:['Khaas aapke liye','Aapke naam ek bulawa aaya hai']}[window.INV.lang]||['',''];
- const d=document.createElement('div');d.id='naam';d.innerHTML='<svg viewBox="0 0 300 40" aria-hidden="true"><path d="M0 20h118M182 20h118" stroke="currentColor" stroke-width="1.6"/><path d="M150 4l12 16-12 16-12-16Z" fill="currentColor"/><circle cx="128" cy="20" r="4" fill="currentColor"/><circle cx="172" cy="20" r="4" fill="currentColor"/></svg><p></p><h1></h1><small></small>';
- d.querySelector('p').textContent=L[0];d.querySelector('small').textContent=L[1];const h=d.querySelector('h1');const seg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter().segment(guest)].map(x=>x.segment):[guest];const lat=/^[\x20-\x7e]+$/.test(guest);(lat?seg:guest.split(/(\s+)/)).forEach((c,i)=>{const b=document.createElement('span');b.textContent=c;b.style.animationDelay=(.35+i*(lat?.055:.3))+'s';h.append(b)});
- document.body.append(d);const off=()=>{d.classList.add('x');setTimeout(()=>d.remove(),900)};d.onclick=off;setTimeout(off,matchMedia('(prefers-reduced-motion: reduce)').matches?1800:3900)}
+ const d=document.createElement('div');d.id='naam';d.className='n'+[...(location.pathname.split('/').pop()||'x')].reduce((a,c)=>(a*33+c.charCodeAt(0)*7)%9973,7)%4;d.innerHTML='<svg viewBox="0 0 300 40" aria-hidden="true"><path d="M0 20h118M182 20h118" stroke="currentColor" stroke-width="1.6"/><path d="M150 4l12 16-12 16-12-16Z" fill="currentColor"/><circle cx="128" cy="20" r="4" fill="currentColor"/><circle cx="172" cy="20" r="4" fill="currentColor"/></svg><p></p><h1></h1><small></small>';
+ d.querySelector('p').textContent=L[0];d.querySelector('small').textContent=L[1];const h=d.querySelector('h1');const seg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter().segment(guest)].map(x=>x.segment):[guest];const lat=/^[\x20-\x7e]+$/.test(guest);(lat?seg:guest.split(/(\s+)/)).forEach((c,i)=>{const b=document.createElement('span');b.textContent=c;b.style.animationDelay=(.12+i*(lat?.035:.16))+'s';h.append(b)});
+ document.body.append(d);const off=()=>{d.classList.add('x');setTimeout(()=>d.remove(),500)};d.onclick=off;setTimeout(off,matchMedia('(prefers-reduced-motion: reduce)').matches?1500:2200)}
 function mount(){
  C=window.INV;setT();const c=C.couple||{groom:C.solo.name,bride:''},main=C.events.find(e=>e.main)||C.events[C.events.length-1],M=pd(main.d,main.t);
  // computer par: poori screen ka background
@@ -189,6 +189,6 @@ function pause(){stop();clearTimeout(idleT);idleT=setTimeout(()=>{const f=docume
 function go(opt={}){ // called by intro after the opening moment (a user tap)
  document.documentElement.classList.add('opened');$('#ctl').classList.remove('hide');
  if(AUD){AUD.play().catch(()=>{});}
- if(opt.speed)SPEED=opt.speed;clearTimeout(idleT);idleT=setTimeout(()=>start(),opt.delay??2200)}
+ if(opt.speed)SPEED=opt.speed;clearTimeout(idleT);idleT=setTimeout(()=>start(),opt.delay??1500)}
 window.INVITE={mount,go,start,stop,burst,when:e=>{setT();const d=pd(e.d,e.t);return[fd(d),ft(d)]},wa:t=>`https://wa.me/${(window.INV.whatsapp||'').replace(/\D/g,'')}?text=${encodeURIComponent(t)}`,set speed(v){SPEED=v}};
 })();

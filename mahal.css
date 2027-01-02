@@ -114,3 +114,37 @@ html:not(.opened){overflow:hidden}html{background:var(--op,#24081c)}
 .ghar{width:100%;height:auto;margin-top:22px;border-radius:22px;overflow:hidden;box-shadow:0 16px 36px #0003}.ghar .rm{cursor:pointer}.ghar .rm rect.w{fill:#22304f;transition:fill .6s}.ghar .rm.on rect.w{fill:#ffd978}.ghar .rm .in{opacity:.18;transition:opacity .6s}.ghar .rm.on .in{opacity:1}
 #gl{min-height:3em;margin-top:12px;font-weight:600;font-size:18px}
 @media(prefers-reduced-motion:reduce){.tx>*{transition:none;filter:none;transform:none}.win img,#op *{animation:none!important}#op,#op *{transition-duration:.01s!important;transition-delay:0s!important}}
+
+/* ---------- TEZ: likhai, tasveer aur button ki chaal har design mein alag ---------- */
+.tx>*{transition:opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1),filter .45s,clip-path .6s cubic-bezier(.3,.7,.2,1);transition-delay:calc(var(--n)*.07s)}
+.rv{transition:opacity .45s ease,transform .55s cubic-bezier(.2,.8,.2,1),filter .45s,clip-path .55s}
+.m1 .tx>:nth-child(odd),.rv.m1{transform:translateX(-64px);filter:none}.m1 .tx>:nth-child(even){transform:translateX(64px);filter:none}
+.m2 .tx>*,.rv.m2{transform:perspective(600px) rotateX(-88deg);transform-origin:50% 0;filter:none}
+.m3 .tx>*,.rv.m3{transform:scale(1.55);filter:blur(9px)}
+.m4 .tx>*,.rv.m4{opacity:1;transform:none;filter:none;clip-path:inset(-20% 102% -20% -2%)}
+.m5 .tx>*,.rv.m5{transform:translateY(-52px);filter:none;transition-timing-function:ease,cubic-bezier(.3,1.7,.5,1),ease,ease}
+.m6 .tx>*,.rv.m6{transform:rotate(-9deg) scale(.55);transform-origin:12% 100%;filter:none}
+.m7 .tx>*,.rv.m7{opacity:1;transform:none;filter:none;clip-path:inset(-20% 51%)}
+.m8 .tx>*,.rv.m8{transform:scaleX(.12);filter:none}
+.m9 .tx>*,.rv.m9{transform:translateY(34px);filter:none;clip-path:inset(-20% -4% 104%)}
+.sc.on.sc .tx>*,.rv.in.in{opacity:1;transform:none;filter:none;clip-path:inset(-30% -12%)}
+.sc.on.dk.sc .tx h2,.sc.on.dk.sc .tx h3{filter:drop-shadow(0 2px 9px #000b)}
+.g1 .win .b{animation-name:t1}.g1 .win .p{animation-name:t1p}@keyframes t1{from{transform:scale(1)}to{transform:scale(1.1)}}@keyframes t1p{from{transform:scale(1)}to{transform:scale(1.05)}}
+.g2 .win .b{animation-name:t2}.g2 .win .p{animation-name:t2p}@keyframes t2{from{transform:translateY(8px) scale(1.03)}to{transform:translateY(-9px) scale(1.03)}}@keyframes t2p{from{transform:translateY(0) scale(1.03)}to{transform:translateY(5px) scale(1.05)}}
+.g3 .win .b{animation-name:t3}.g3 .win .p{animation-name:t3p}@keyframes t3{from{transform:rotate(-.7deg) scale(1.03)}to{transform:rotate(.7deg) scale(1.05)}}@keyframes t3p{from{transform:rotate(.5deg) scale(1.02)}to{transform:rotate(-.5deg) scale(1.04)}}
+.g4 .win .b{animation-name:t4}.g4 .win .p{animation-name:t1p}@keyframes t4{from{transform:scale(1.12)}to{transform:scale(1)}}
+.g5 .win .b{animation-name:t5}.g5 .win .p{animation-name:t5p}@keyframes t5{from{transform:translate(-8px,6px) scale(1.05)}to{transform:translate(8px,-7px) scale(1.02)}}@keyframes t5p{from{transform:translateX(6px) scale(1.02)}to{transform:translateX(-7px) scale(1.04)}}
+.win .b,.win .p{animation-duration:9s}
+#tap.tp1{animation:tp1 1.2s ease-in-out infinite alternate}@keyframes tp1{to{transform:translateY(-8px)}}
+#tap.tp2{animation:tp2 1.9s ease-in-out infinite}@keyframes tp2{0%,62%,100%{transform:none}70%{transform:rotate(-4deg)}78%{transform:rotate(4deg)}86%{transform:rotate(-3deg)}94%{transform:rotate(2deg)}}
+#tap.tp3{animation:tp3 1.3s ease-in-out infinite alternate}@keyframes tp3{to{transform:scale(1.07);box-shadow:0 12px 40px #ffb84a88}}
+#tap.tp4{background-image:linear-gradient(105deg,#0000 40%,#fff9 50%,#0000 60%),linear-gradient(#ffe7a8,#f0a63e);background-size:260% 100%,100% 100%;animation:tp4 1.8s linear infinite}@keyframes tp4{from{background-position:130% 0,0 0}to{background-position:-60% 0,0 0}}
+@media(prefers-reduced-motion:reduce){.sc .tx>*,.rv{clip-path:none!important;transform:none!important;opacity:1!important}#tap{animation:none!important}}
+
+/* ---------- pehle page ka dhaancha: 6 tarah ---------- */
+.L1 .tx{text-align:left;padding:0 20px 0 32px;top:max(8svh,56px)}.L1 .tx::before{content:"";position:absolute;left:16px;top:4px;bottom:4px;width:4px;border-radius:9px;background:linear-gradient(#ffe39c,#d99a3c,#ffe39c0a);transform:scaleY(0);transform-origin:50% 0;transition:transform .8s .1s}.L1.on .tx::before{transform:none}.L1 .tx .o{margin-left:-4px}
+.L2 .tx{left:50%;right:auto;width:min(86%,430px);margin-left:calc(min(86%,430px)/-2);top:max(8.5svh,62px);padding:16px 14px 18px;border-radius:20px;background:#1c0913c4;border:2px solid #e9bd6a;box-shadow:inset 0 0 0 5px #0000,inset 0 0 0 6px #e9bd6a66,0 18px 44px #000a;transform-origin:50% -90px}.L2.lt .tx{background:#fffaf0dc}.L2 .tx::before{content:"";position:absolute;z-index:-1;left:16%;right:16%;bottom:100%;height:160px;border:solid #e9bd6a;border-width:0 3px}.L2.on .tx{animation:jhl 5s ease-in-out infinite alternate}@keyframes jhl{from{transform:rotate(-.9deg)}to{transform:rotate(.9deg)}}
+.L3 .tx{top:max(9svh,64px);padding:15px 16px 17px;background:linear-gradient(90deg,#1c0913f2,#1c091399 50%,#1c0913f2);border:solid #e9bd6a;border-width:2px 0;box-shadow:0 -7px 0 -3px #0000,0 14px 36px #0009}.L3.lt .tx{background:linear-gradient(90deg,#fffaf0f5,#fffaf0c4 50%,#fffaf0f5)}.L3 .tx::before,.L3 .tx::after{content:"";position:absolute;left:0;right:0;height:9px;background:radial-gradient(circle at 50% 0,#e9bd6a 4px,#0000 4.6px) 0 0/18px 9px repeat-x}.L3 .tx::after{top:100%}.L3 .tx::before{bottom:100%;transform:scaleY(-1)}
+.L4.dk:not(#end) .tx:has(h3){top:max(6.5svh,42px);bottom:0;display:flex;flex-direction:column}.L4.dk:not(#end) .tx:has(h3) h3{margin-top:auto;margin-bottom:max(13svh,112px);font-size:clamp(38px,min(12.4vw,7.4svh),70px)}.L4.dk:not(#end) .win:has(h3)::after{background:linear-gradient(var(--s) 8%,#0000 40%),linear-gradient(#0000 58%,#000000d0 92%)}
+.L5 .tx{left:50%;right:auto;width:min(90%,440px);margin-left:calc(min(90%,440px)/-2);top:max(4svh,28px);padding:max(6svh,50px) 24px 22px;border-radius:50% 50% 14px 14px/34% 34% 5% 5%;border:3px solid #e9bd6a;background:linear-gradient(#1c0913d9,#1c091380 70%,#1c091333);box-shadow:inset 0 0 0 6px #1c091355,inset 0 0 0 7px #e9bd6a80}.L5.lt .tx{background:linear-gradient(#fffaf0e6,#fffaf0a6 70%,#fffaf055)}
+.L2.lt .tx h2,.L3.lt .tx h2,.L5.lt .tx h2{text-shadow:none}
